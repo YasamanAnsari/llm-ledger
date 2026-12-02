@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 1994; events: 3135
-- Models: curated 73, corroborated 711, single-source 1210
-- Event confidence: verified 1253, inferred 1876, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 458 of 1734
+- Models: 2000; events: 3151
+- Models: curated 73, corroborated 715, single-source 1212
+- Event confidence: verified 1259, inferred 1886, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 460 of 1738
 
 ## By organization
 
@@ -21,29 +21,29 @@ as settled.
 | Alibaba | 91 | 207 | 2 | 70 | 19 | 51% |
 | OpenAI | 80 | 324 | 19 | 52 | 9 | 73% |
 | MBZUAI | 79 | 79 | 0 | 6 | 73 | 8% |
-| ByteDance | 66 | 88 | 0 | 25 | 41 | 33% |
+| ByteDance | 66 | 87 | 0 | 25 | 41 | 33% |
 | Marin | 66 | 66 | 0 | 0 | 66 | 0% |
-| Mistral | 64 | 126 | 4 | 32 | 28 | 41% |
-| Ant Group | 63 | 76 | 0 | 32 | 31 | 45% |
+| Mistral | 65 | 127 | 4 | 32 | 29 | 41% |
+| Ant Group | 64 | 78 | 0 | 33 | 31 | 45% |
 | EleutherAI | 60 | 60 | 0 | 1 | 59 | 2% |
 | Google | 60 | 171 | 7 | 31 | 22 | 42% |
 | RWKV | 59 | 59 | 0 | 4 | 55 | 7% |
-| Meta | 58 | 124 | 4 | 28 | 26 | 35% |
+| Meta | 58 | 126 | 4 | 29 | 25 | 36% |
 | AI2 | 54 | 54 | 0 | 14 | 40 | 26% |
 | Shanghai AI Lab | 52 | 52 | 0 | 13 | 39 | 25% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
-| DeepSeek | 48 | 109 | 3 | 28 | 17 | 54% |
+| DeepSeek | 48 | 109 | 3 | 28 | 17 | 52% |
 | Zhipu | 41 | 89 | 3 | 18 | 20 | 48% |
 | IBM | 40 | 45 | 0 | 4 | 36 | 9% |
 | Cohere | 39 | 53 | 1 | 10 | 28 | 23% |
 | OpenBMB | 39 | 39 | 0 | 7 | 32 | 18% |
-| NVIDIA | 37 | 58 | 0 | 14 | 23 | 26% |
+| NVIDIA | 38 | 60 | 0 | 14 | 24 | 25% |
 | Tencent | 36 | 48 | 1 | 16 | 19 | 44% |
-| Liquid AI | 35 | 41 | 0 | 25 | 10 | 66% |
+| Liquid AI | 35 | 40 | 0 | 25 | 10 | 68% |
 | Salesforce | 35 | 35 | 0 | 6 | 29 | 17% |
-| Baidu | 32 | 42 | 0 | 25 | 7 | 64% |
+| Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
 | Nous | 31 | 39 | 0 | 8 | 23 | 26% |
-| Arcee | 30 | 33 | 0 | 18 | 12 | 61% |
+| Arcee | 30 | 34 | 0 | 18 | 12 | 59% |
 | Anthropic | 29 | 167 | 25 | 1 | 3 | 71% |
 | Stability | 28 | 28 | 0 | 9 | 19 | 32% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
@@ -52,18 +52,18 @@ as settled.
 | Swiss AI | 24 | 25 | 0 | 5 | 19 | 20% |
 | 01.AI | 23 | 24 | 1 | 8 | 14 | 38% |
 | BigScience | 23 | 23 | 0 | 2 | 21 | 9% |
-| Microsoft | 23 | 37 | 0 | 14 | 9 | 46% |
+| Microsoft | 23 | 40 | 0 | 14 | 9 | 45% |
 | Sakana | 19 | 23 | 0 | 5 | 14 | 22% |
+| StepFun | 18 | 22 | 0 | 11 | 7 | 50% |
 | Apple | 17 | 17 | 0 | 3 | 14 | 18% |
 | SenseTime | 17 | 17 | 0 | 2 | 15 | 12% |
-| StepFun | 17 | 20 | 0 | 10 | 7 | 50% |
 | Writer | 17 | 19 | 0 | 1 | 16 | 5% |
 | Kyutai | 16 | 16 | 0 | 1 | 15 | 6% |
 | MiniMax | 16 | 40 | 1 | 10 | 5 | 55% |
-| Moonshot | 16 | 42 | 0 | 15 | 1 | 60% |
+| Moonshot | 16 | 43 | 0 | 15 | 1 | 60% |
 | rinna | 16 | 16 | 0 | 6 | 10 | 38% |
 | Sber | 16 | 16 | 0 | 4 | 12 | 25% |
-| Upstage | 16 | 20 | 0 | 8 | 8 | 45% |
+| Upstage | 16 | 21 | 0 | 8 | 8 | 48% |
 | xAI | 16 | 49 | 2 | 11 | 3 | 41% |
 | Hugging Face | 15 | 15 | 0 | 4 | 11 | 27% |
 | Skywork | 15 | 15 | 0 | 6 | 9 | 40% |
@@ -75,9 +75,9 @@ as settled.
 | Aleph Alpha | 10 | 10 | 0 | 1 | 9 | 10% |
 | RedNote | 10 | 12 | 0 | 1 | 9 | 17% |
 | AI21 | 9 | 9 | 0 | 1 | 8 | 11% |
+| Amazon | 9 | 18 | 0 | 6 | 3 | 33% |
 | ServiceNow | 9 | 9 | 0 | 1 | 8 | 11% |
 | TinyLlama | 9 | 9 | 0 | 1 | 8 | 11% |
-| Amazon | 8 | 16 | 0 | 5 | 3 | 31% |
 | Motif | 8 | 10 | 0 | 3 | 5 | 30% |
 | Nex | 8 | 12 | 0 | 5 | 3 | 58% |
 | IEIT | 7 | 7 | 0 | 0 | 7 | 0% |
@@ -98,11 +98,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1715 | 435 | 1279 | 1 |
-| platform_availability | 369 | 362 | 5 | 2 |
-| retired | 358 | 213 | 145 | 0 |
-| api_ga | 278 | 65 | 212 | 1 |
-| announced | 270 | 55 | 214 | 1 |
+| weights_released | 1720 | 435 | 1284 | 1 |
+| platform_availability | 372 | 365 | 5 | 2 |
+| retired | 364 | 216 | 148 | 0 |
+| api_ga | 276 | 65 | 210 | 1 |
+| announced | 274 | 55 | 218 | 1 |
 | system_card | 35 | 31 | 4 | 0 |
 | consumer_rollout | 32 | 23 | 9 | 0 |
 | deprecation_announced | 18 | 18 | 0 | 0 |
@@ -116,14 +116,15 @@ as settled.
 
 ## Page-reading agent
 
-- Events it wrote: 54 (verified 10, single-source inferred 44)
-- Models no catalog has listed yet (withdrawn after 60 days unless one does): 15
+- Events it wrote: 55 (verified 10, single-source inferred 45)
+- Models no catalog has listed yet (withdrawn after 60 days unless one does): 16
 
-Declined in the 7 days to 2026-11-28, by reason:
+Declined in the 7 days to 2026-12-02, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 22 |
-| community_lead | 11 |
-| launch_event_required | 3 |
-| already_recorded | 1 |
+| no_dated_event | 14 |
+| community_lead | 10 |
+| launch_event_required | 2 |
+| third_party_claim | 2 |
+| validation_failed | 1 |

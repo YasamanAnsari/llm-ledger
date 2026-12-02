@@ -31,7 +31,7 @@ deepseek-v3,DeepSeek-V3,deepseek,open_weights,open_weights_restricted,2024-12-26
 deepseek-v3-1,DeepSeek-V3.1,deepseek,open_weights,osi_approved,2025-08-21,DeepSeek-V3.1,crosswalk,140.88,137.67,144.04,2025-08-21,Open weights,2026-11-28
 deepseek-v3-2,DeepSeek-V3.2,deepseek,open_weights,osi_approved,2025-12-01,DeepSeek-V3.2,crosswalk,146.24,144.74,147.68,2025-12-01,Open weights,2026-11-28
 deepseek-v3-2-exp,DeepSeek-V3.2-Exp,deepseek,open_weights,osi_approved,2025-09-29,DeepSeek-V3.2-Exp,crosswalk,144.42,142.14,146.77,2025-09-29,Open weights,2026-11-28
-deepseek-v4-1-flash,deepseek-v4.1-flash,deepseek,open_weights,osi_approved,2026-09-10,DeepSeek V4.1 Flash,crosswalk,156.98,155.05,159.13,2026-09-09,Open weights,2026-11-28
+deepseek-v4-1-flash,deepseek-v4.1-flash,deepseek,open_weights,osi_approved,2026-10-17,DeepSeek V4.1 Flash,crosswalk,156.98,155.05,159.13,2026-09-09,Open weights,2026-11-28
 deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017,deepseek,open_weights,osi_approved,2026-10-17,DeepSeek V4.1 Flash 1017,crosswalk,159.39,157.16,161.82,2026-10-17,Open weights,2026-11-28
 deepseek-v4-flash,DeepSeek V4 Flash 0731,deepseek,open_weights,osi_approved,2026-07-31,DeepSeek-V4-Flash,name,146.83,143.48,150.16,2026-04-24,Open weights,2026-11-28
 deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,open_weights,osi_approved,2026-07-31,DeepSeek V4 Flash 0731,crosswalk,154.45,152.54,156.51,2026-07-31,Open weights,2026-11-28
@@ -95,7 +95,7 @@ gpt-oss-120b,gpt-oss-120b,openai,open_weights,osi_approved,2025-08-05,gpt-oss-12
 gpt-oss-20b,gpt-oss-20b,openai,open_weights,osi_approved,2025-08-05,gpt-oss-20b,crosswalk,134.93,132.39,137.31,2025-08-05,Open weights,2026-11-28
 grok-3,Grok 3,xai,api_only,proprietary,2025-02-19,Grok 3,crosswalk,137.49,135.57,139.35,2025-04-09,Closed weights,2026-11-28
 grok-3-mini,Grok-3 mini,xai,api_only,proprietary,,Grok-3 mini,crosswalk,139.86,138.1,141.57,2025-06-24,Closed weights,2026-11-28
-grok-4,Grok 4,xai,api_only,proprietary,2025-07-09,Grok 4,crosswalk,146.97,145.47,148.49,2025-07-09,Closed weights,2026-11-28
+grok-4,Grok 4,xai,api_only,proprietary,,Grok 4,crosswalk,146.97,145.47,148.49,2025-07-09,Closed weights,2026-11-28
 grok-4-20,Grok 4.20,xai,api_only,proprietary,2026-03-31,Grok 4.20,crosswalk,152.34,150.64,154.09,2026-02-17,Closed weights,2026-11-28
 grok-4-5,Grok 4.5,xai,api_only,proprietary,2026-07-08,Grok 4.5,crosswalk,154.97,153.21,156.86,2026-07-08,Closed weights,2026-11-28
 grok-4-6,Grok 4.6,xai,api_only,proprietary,2026-08-12,Grok 4.6,crosswalk,157.75,155.81,159.82,2026-08-12,Closed weights,2026-11-28
@@ -147,7 +147,7 @@ openai-o1,o1,openai,api_only,proprietary,2024-12-05,o1,crosswalk,141.18,139.53,1
 openai-o3,o3,openai,api_only,proprietary,2025-04-16,o3,crosswalk,147.06,145.64,148.53,2025-04-16,Closed weights,2026-11-28
 phi-1-5,phi-1_5,microsoft,open_weights,osi_approved,2023-09-10,Phi-1.5,name,68.97,51.43,83.77,2023-09-11,Open weights,2026-11-28
 phi-2,phi-2,microsoft,open_weights,osi_approved,2023-12-13,Phi-2,name,96.58,86.83,104.87,2023-12-12,Open weights,2026-11-28
-phi-4,Phi-4,microsoft,open_weights,osi_approved,2024-12-11,Phi-4,crosswalk,129.24,126.22,131.92,2024-12-12,Open weights,2026-11-28
+phi-4,Phi-4,microsoft,open_weights,osi_approved,2024-12-12,Phi-4,crosswalk,129.24,126.22,131.92,2024-12-12,Open weights,2026-11-28
 qwen2-5-72b-instruct,Qwen2.5 72B Instruct,alibaba,open_weights,open_weights_restricted,2024-09-19,Qwen2.5-72B,crosswalk,127.19,124.37,129.76,2024-09-19,Open weights,2026-11-28
 qwen2-5-coder-7b-instruct,Qwen2.5-Coder (7B),alibaba,open_weights,osi_approved,2024-09-17,Qwen2.5-Coder (7B),crosswalk,107.8,98.84,115.98,2024-09-18,Open weights,2026-11-28
 qwen3-14b,Qwen3-14B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-14B,crosswalk,136.09,133.32,138.63,2025-04-29,Open weights,2026-11-28

@@ -306,6 +306,7 @@ claude-3-5-sonnet,text_surface_forms,Claude 3.5 Sonnet
 claude-3-5-sonnet,wikipedia,Claude (language model)
 claude-3-7-sonnet,epoch,Claude 3.7 Sonnet
 claude-3-7-sonnet,models_dev,abacus/claude-3-7-sonnet-20250219
+claude-3-7-sonnet,models_dev,helicone/claude-3.7-sonnet
 claude-3-haiku,anthropic_api,claude-3-haiku-20240307
 claude-3-haiku,epoch,Claude 3 Haiku
 claude-3-haiku,models_dev,helicone/claude-3-haiku-20240307
@@ -350,6 +351,7 @@ claude-mythos-5,epoch,Claude Mythos 5
 claude-mythos-5,models_dev,azure/claude-mythos-5
 claude-opus-4,epoch,Claude Opus 4
 claude-opus-4,models_dev,abacus/claude-opus-4-20250514
+claude-opus-4,models_dev,helicone/claude-opus-4
 claude-opus-4,openrouter,anthropic/claude-opus-4
 claude-opus-4-1,epoch,Claude Opus 4.1
 claude-opus-4-1,models_dev,302ai/claude-opus-4-1-20250805
@@ -389,6 +391,7 @@ claude-opus-5-5,models_dev,venice/claude-opus-5-5
 claude-opus-5-5,openrouter,anthropic/claude-opus-5.5
 claude-sonnet-4,epoch,Claude Sonnet 4
 claude-sonnet-4,models_dev,abacus/claude-sonnet-4-20250514
+claude-sonnet-4,models_dev,helicone/claude-sonnet-4
 claude-sonnet-4,models_dev,nano-gpt/anthropic/claude-sonnet-4:thinking:1024
 claude-sonnet-4,openrouter,anthropic/claude-sonnet-4
 claude-sonnet-4-5,anthropic_api,claude-sonnet-4-5
@@ -607,6 +610,7 @@ deepseek-r1,epoch,DeepSeek-R1
 deepseek-r1,huggingface,deepseek-ai/DeepSeek-R1
 deepseek-r1,huggingface,deepseek-ai/DeepSeek-R1-0528
 deepseek-r1,models_dev,alibaba-cn/deepseek-r1
+deepseek-r1,models_dev,concentrate/deepseek-r1
 deepseek-r1,openalex,W4406779522
 deepseek-r1,openrouter,deepseek/deepseek-r1
 deepseek-r1,openrouter,deepseek/deepseek-r1-0528
@@ -621,6 +625,7 @@ deepseek-r1-0528-qwen3-8b,semantic_scholar,2eed1fad9bbf887d4395de40f20144c4fafef
 deepseek-r1-distill-llama-70b,epoch,DeepSeek-R1-Distill-Llama-70B
 deepseek-r1-distill-llama-70b,huggingface,deepseek-ai/DeepSeek-R1-Distill-Llama-70B
 deepseek-r1-distill-llama-70b,models_dev,alibaba-cn/deepseek-r1-distill-llama-70b
+deepseek-r1-distill-llama-70b,models_dev,helicone/deepseek-r1-distill-llama-70b
 deepseek-r1-distill-llama-70b,openalex,W4406779522
 deepseek-r1-distill-llama-70b,openrouter,deepseek/deepseek-r1-distill-llama-70b
 deepseek-r1-distill-llama-70b,semantic_scholar,2eed1fad9bbf887d4395de40f20144c4fafefd7f
@@ -666,6 +671,7 @@ deepseek-v3,epoch,DeepSeek-V3
 deepseek-v3,huggingface,deepseek-ai/DeepSeek-V3
 deepseek-v3,huggingface,deepseek-ai/DeepSeek-V3-0324
 deepseek-v3,models_dev,alibaba-cn/deepseek-v3
+deepseek-v3,models_dev,anonrouter/deepseek/deepseek-v3
 deepseek-v3,openalex,W4405903187
 deepseek-v3,semantic_scholar,e07a7e57745b69c0f08601fbdd19cfdcafbe1152
 deepseek-v3,text_surface_forms,DeepSeek V3
@@ -674,6 +680,7 @@ deepseek-v3,wikipedia,DeepSeek
 deepseek-v3-1,epoch,DeepSeek-V3.1
 deepseek-v3-1,huggingface,deepseek-ai/DeepSeek-V3.1
 deepseek-v3-1,models_dev,alibaba-cn/deepseek-v3-1
+deepseek-v3-1,models_dev,concentrate/deepseek-v3-1
 deepseek-v3-1,models_dev,nano-gpt/deepseek-ai/DeepSeek-V3.1:thinking
 deepseek-v3-1,openalex,W4405903187
 deepseek-v3-1,semantic_scholar,e07a7e57745b69c0f08601fbdd19cfdcafbe1152
@@ -814,6 +821,7 @@ diffusiongemma-26b-a4b-it,epoch,DiffusionGemma 26B-A4B
 diffusiongemma-26b-a4b-it,huggingface,google/diffusiongemma-26B-A4B-it
 diffusiongemma-26b-a4b-it,models_dev,nvidia/google/diffusiongemma-26b-a4b-it
 diffusiongemma-26b-a4b-it,models_dev,pioneer/google/diffusiongemma-26B-A4B-it
+diffusiongemma-26b-a4b-it,models_dev,trustedtokens/google/diffusiongemma-26B-A4B-it
 discopop-zephyr-7b-gemma,huggingface,SakanaAI/DiscoPOP-zephyr-7b-gemma
 discopop-zephyr-7b-gemma,semantic_scholar,899f6c5ee479aa81d66e94812e3fa84a06a8cf7d
 distill-bloom-1b3,huggingface,bigscience/distill-bloom-1b3
@@ -862,6 +870,7 @@ doubao-seed-2-0-lite-260428,epoch,Doubao Seed 2.0 Lite 260428
 doubao-seed-2-0-lite-260428,models_dev,volcengine/doubao-seed-2-0-lite-260428
 doubao-seed-2-0-mini,epoch,Doubao Seed 2.0 Mini
 doubao-seed-2-0-mini,models_dev,ofox/volcengine/doubao-seed-2.0-mini
+doubao-seed-2-0-mini,models_dev,qiniu-ai/doubao-seed-2.0-mini
 doubao-seed-2-0-pro,epoch,Doubao-Seed-2.0 Pro
 doubao-seed-2-0-pro,models_dev,aihubmix/doubao-seed-2-0-pro
 doubao-seed-2-1-pro,epoch,Doubao Seed 2.1 Pro
@@ -875,6 +884,8 @@ doubao-seed-evolving,epoch,Doubao Seed Evolving
 doubao-seed-evolving,models_dev,ofox/volcengine/doubao-seed-evolving
 e1-acereason-14b,huggingface,Salesforce/E1-AceReason-14B
 e1-code-14b,huggingface,Salesforce/E1-Code-14B
+ergo-1-0,models_dev,kilo/amazon/ergo-1.0
+ergo-1-0,openrouter,amazon/ergo-1.0
 ernie-4-5-0-3b,huggingface,baidu/ERNIE-4.5-0.3B-Paddle
 ernie-4-5-0-3b-base,huggingface,baidu/ERNIE-4.5-0.3B-Base-Paddle
 ernie-4-5-0-3b-base-pt,huggingface,baidu/ERNIE-4.5-0.3B-Base-PT
@@ -1121,6 +1132,7 @@ gemini-3-1-pro-preview,google_api,gemini-3.1-pro-preview
 gemini-3-1-pro-preview,models_dev,302ai/gemini-3.1-pro-preview
 gemini-3-1-pro-preview,models_dev,frogbot/gemini-3-1-pro-preview
 gemini-3-1-pro-preview,models_dev,infer/infer/gemini-3.1-pro-preview:low-cost
+gemini-3-1-pro-preview,models_dev,infer/infer/gemini-3.1-pro-preview:official
 gemini-3-1-pro-preview,openrouter,google/gemini-3.1-pro-preview
 gemini-3-1-pro-preview-customtools,google_api,gemini-3.1-pro-preview-customtools
 gemini-3-1-pro-preview-customtools,models_dev,aihubmix/gemini-3.1-pro-preview-customtools
@@ -1171,16 +1183,19 @@ gemini-4-argon,models_dev,llmgateway/gemini-4-argon
 gemini-4-argon,openrouter,google/gemini-4-argon
 gemini-4-carbon,epoch,Gemini 4 Carbon
 gemini-4-carbon,google_api,gemini-4-carbon
+gemini-4-carbon,models_dev,aihubmix/gemini-4-carbon
 gemini-4-carbon,models_dev,cloudflare-ai-gateway/google/gemini-4-carbon
 gemini-4-carbon,models_dev,edenai/google/gemini-4-carbon
 gemini-4-carbon,openrouter,google/gemini-4-carbon
 gemini-4-hydrogen,epoch,Gemini 4 Hydrogen
 gemini-4-hydrogen,google_api,gemini-4-hydrogen
+gemini-4-hydrogen,models_dev,aihubmix/gemini-4-hydrogen
 gemini-4-hydrogen,models_dev,cloudflare-ai-gateway/google/gemini-4-hydrogen
 gemini-4-hydrogen,models_dev,cortecs/gemini-4-hydrogen
 gemini-4-hydrogen,openrouter,google/gemini-4-hydrogen
 gemini-4-neon,epoch,Gemini 4 Neon
 gemini-4-neon,google_api,gemini-4-neon
+gemini-4-neon,models_dev,aihubmix/gemini-4-neon
 gemini-4-neon,models_dev,cloudflare-ai-gateway/google/gemini-4-neon
 gemini-4-neon,models_dev,concentrate/gemini-4-neon
 gemini-4-neon,models_dev,cortecs/gemini-4-neon
@@ -1405,6 +1420,7 @@ glm-5,epoch,GLM-5
 glm-5,huggingface,zai-org/GLM-5
 glm-5,huggingface,zai-org/GLM-5-FP8
 glm-5,models_dev,alibaba-cn/glm-5
+glm-5,models_dev,alibaba-coding-plan/glm-5
 glm-5,openalex,W7130402983
 glm-5,openrouter,z-ai/glm-5
 glm-5,semantic_scholar,e0db747ad65d72559e583ff92f729d68949e9daf
@@ -1582,11 +1598,13 @@ gpt-5-1,openrouter,openai/gpt-5.1
 gpt-5-1,wikipedia,GPT-5.1
 gpt-5-1-codex,epoch,GPT-5.1-Codex
 gpt-5-1-codex,models_dev,abacus/gpt-5.1-codex
+gpt-5-1-codex,models_dev,aihubmix/gpt-5.1-codex
 gpt-5-1-codex,models_dev,helicone/gpt-5.1-codex
 gpt-5-1-codex,openai_api,gpt-5.1-codex
 gpt-5-1-codex,openrouter,openai/gpt-5.1-codex
 gpt-5-1-codex-max,epoch,GPT-5.1-Codex-Max
 gpt-5-1-codex-max,models_dev,abacus/gpt-5.1-codex-max
+gpt-5-1-codex-max,models_dev,aimlapi/openai/gpt-5.1-codex-max
 gpt-5-1-codex-max,openai_api,gpt-5.1-codex-max
 gpt-5-1-codex-max,openrouter,openai/gpt-5.1-codex-max
 gpt-5-1-codex-mini,epoch,GPT-5.1-Codex-mini
@@ -1607,6 +1625,7 @@ gpt-5-2-chat,models_dev,kilo/openai/gpt-5.2-chat
 gpt-5-2-chat,openrouter,openai/gpt-5.2-chat
 gpt-5-2-codex,epoch,GPT-5.2 Codex
 gpt-5-2-codex,models_dev,abacus/gpt-5.2-codex
+gpt-5-2-codex,models_dev,aihubmix/gpt-5.2-codex
 gpt-5-2-codex,openai_api,gpt-5.2-codex
 gpt-5-2-codex,openrouter,openai/gpt-5.2-codex
 gpt-5-2-pro,epoch,GPT-5.2 Pro
@@ -1687,6 +1706,7 @@ gpt-5-6-terra-pro,models_dev,kilo/openai/gpt-5.6-terra-pro
 gpt-5-6-terra-pro,openrouter,openai/gpt-5.6-terra-pro
 gpt-5-codex,epoch,GPT-5-Codex
 gpt-5-codex,models_dev,abacus/gpt-5-codex
+gpt-5-codex,models_dev,azure/gpt-5-codex
 gpt-5-codex,models_dev,helicone/gpt-5-codex
 gpt-5-codex,openai_api,gpt-5-codex
 gpt-5-codex,openrouter,openai/gpt-5-codex:batch
@@ -1724,6 +1744,7 @@ gpt-6-1-terra,openrouter,openai/gpt-6.1-terra
 gpt-6-1-terra-pro,models_dev,kilo/openai/gpt-6.1-terra-pro
 gpt-6-1-terra-pro,openrouter,openai/gpt-6.1-terra-pro
 gpt-6-2-astra,epoch,GPT-6.2 Astra
+gpt-6-2-astra,models_dev,aihubmix/gpt-6.2-astra
 gpt-6-2-astra,models_dev,amazon-bedrock/openai.gpt-6.2-astra
 gpt-6-2-astra,models_dev,crossmodel/openai/gpt-6.2-astra
 gpt-6-2-astra,openai_api,gpt-6.2-astra
@@ -1731,6 +1752,7 @@ gpt-6-2-astra,openrouter,openai/gpt-6.2-astra
 gpt-6-2-astra-pro,models_dev,kilo/openai/gpt-6.2-astra-pro
 gpt-6-2-astra-pro,openrouter,openai/gpt-6.2-astra-pro
 gpt-6-2-sol,epoch,GPT-6.2 Sol
+gpt-6-2-sol,models_dev,aihubmix/gpt-6.2-sol
 gpt-6-2-sol,models_dev,amazon-bedrock/openai.gpt-6.2-sol
 gpt-6-2-sol,models_dev,crossmodel/openai/gpt-6.2-sol
 gpt-6-2-sol,openai_api,gpt-6.2-sol
@@ -1872,6 +1894,7 @@ grok-4-1-fast,epoch,Grok 4.1 Fast
 grok-4-1-fast,models_dev,ofox/x-ai/grok-4.1-fast
 grok-4-20,epoch,Grok 4.20
 grok-4-20,models_dev,ofox/x-ai/grok-4.20
+grok-4-20,models_dev,venice/grok-4-20
 grok-4-20,openrouter,x-ai/grok-4.20
 grok-4-20-multi-agent,models_dev,concentrate/grok-4.20-multi-agent-0309
 grok-4-20-multi-agent,models_dev,xai/grok-4.20-multi-agent-0309
@@ -1900,6 +1923,7 @@ grok-build-0-1,models_dev,aihubmix/grok-build-0.1
 grok-build-0-1,openrouter,x-ai/grok-build-0.1
 grok-code-fast-1,epoch,Grok Code Fast 1
 grok-code-fast-1,models_dev,abacus/grok-code-fast-1
+grok-code-fast-1,models_dev,frogbot/grok-code-fast-1
 grok-code-fast-1,models_dev,helicone/grok-code-fast-1
 grok-voice-think-fast-1-0,epoch,Grok Voice Think Fast 1.0
 grok-voice-think-fast-1-0,models_dev,vercel/spacexai/grok-voice-think-fast-1.0
@@ -2276,6 +2300,7 @@ kimi-k2,models_dev,edenai/kimi-k2-instruct
 kimi-k2,models_dev,helicone/kimi-k2-0711
 kimi-k2,models_dev,iflowcn/kimi-k2
 kimi-k2,openrouter,moonshotai/kimi-k2
+kimi-k2,openrouter,moonshotai/kimi-k2-0905
 kimi-k2,text_surface_forms,Kimi
 kimi-k2,text_surface_forms,Kimi K2
 kimi-k2,wikipedia,Kimi (AI)
@@ -2398,6 +2423,7 @@ lensvlm-9b,openalex,W7160845944
 lensvlm-9b,semantic_scholar,24c1cca006cb7e09bb3d36e6651e201258a4de18
 lfm-2-5-24b-a2b,huggingface,LiquidAI/LFM2.5-24B-A2B
 lfm-2-5-24b-a2b,huggingface,LiquidAI/LFM2.5-24B-A2B-FP8
+lfm-2-5-24b-a2b,models_dev,huggingface/LiquidAI/LFM2.5-24B-A2B
 lfm-2-5-24b-a2b,models_dev,kilo/liquid/lfm-2.5-24b-a2b
 lfm-2-5-24b-a2b,openalex,W4416982472
 lfm-2-5-24b-a2b,openrouter,liquid/lfm-2.5-24b-a2b
@@ -2552,6 +2578,8 @@ ling-3-1-flash,models_dev,commandcode/inclusionai/ling-3.1-flash:free
 ling-3-1-flash,models_dev,llmgateway/ling-3.1-flash
 ling-3-1-flash,models_dev,nano-gpt/inclusionai/ling-3.1-flash
 ling-3-1-flash,openrouter,inclusionai/ling-3.1-flash
+ling-3-2-air,models_dev,kilo/inclusionai/ling-3.2-air
+ling-3-2-air,openrouter,inclusionai/ling-3.2-air
 ling-3-2-flash,models_dev,bailing/Ling-3.2-flash
 ling-3-2-flash,openrouter,inclusionai/ling-3.2-flash
 ling-3-2-flash,openrouter,inclusionai/ling-3.2-flash:free
@@ -2704,6 +2732,7 @@ llama-3-2-90b-vision-instruct,semantic_scholar,76cb108e37d9d2a06f5a49df04e993f5f
 llama-3-3-70b-instruct,epoch,Llama 3.3 70B
 llama-3-3-70b-instruct,huggingface,meta-llama/Llama-3.3-70B-Instruct
 llama-3-3-70b-instruct,models_dev,abacus/meta-llama/Meta-Llama-3.3-70B-Instruct
+llama-3-3-70b-instruct,models_dev,azure/llama-3.3-70b-instruct
 llama-3-3-70b-instruct,models_dev,nvidia/meta/llama-3.3-70b-instruct
 llama-3-3-70b-instruct,openalex,W4297070268
 llama-3-3-70b-instruct,openrouter,meta-llama/llama-3.3-70b-instruct
@@ -2928,11 +2957,13 @@ mimo-embodied-7b,openalex,W4416551720
 mimo-embodied-7b,semantic_scholar,c0e2bdbf8e7875037e7003a7cb6529f7cf590f9e
 mimo-v2-5,epoch,MiMo-V2.5
 mimo-v2-5,huggingface,XiaomiMiMo/MiMo-V2.5
+mimo-v2-5,models_dev,adzuki/mimo-v2.5
 mimo-v2-5,models_dev,cline-pass/cline-pass/mimo-v2.5
 mimo-v2-5,openrouter,xiaomi/mimo-v2.5
 mimo-v2-5-base,huggingface,XiaomiMiMo/MiMo-V2.5-Base
 mimo-v2-5-pro,epoch,MiMo-V2.5-Pro
 mimo-v2-5-pro,huggingface,XiaomiMiMo/MiMo-V2.5-Pro
+mimo-v2-5-pro,models_dev,adzuki/mimo-v2.5-pro
 mimo-v2-5-pro,models_dev,cline-pass/cline-pass/mimo-v2.5-pro
 mimo-v2-5-pro,openrouter,xiaomi/mimo-v2.5-pro
 mimo-v2-5-pro-base,huggingface,XiaomiMiMo/MiMo-V2.5-Pro-Base
@@ -3342,6 +3373,7 @@ muse-glimmer-30b-assistant,huggingface,meta-models/Muse-Glimmer-30B-assistant
 muse-glimmer-30b-executorch-pte,huggingface,meta-models/Muse-Glimmer-30B-ExecuTorch-PTE
 muse-spark-1-1,epoch,Muse Spark 1.1
 muse-spark-1-1,models_dev,abacus/muse-spark-1.1
+muse-spark-1-1,models_dev,aihubmix/muse-spark-1.1
 muse-spark-1-1,openrouter,meta/muse-spark-1.1
 muse-spark-1-2,epoch,Muse Spark 1.2
 muse-spark-1-2,models_dev,abacus/muse-spark-1.2
@@ -3382,6 +3414,8 @@ nekomata-7b-pfn-qfin,huggingface,pfnet/nekomata-7b-pfn-qfin
 nekomata-7b-pfn-qfin,openalex,W4394906428
 nekomata-7b-pfn-qfin,semantic_scholar,01c438352d262c09eed6d7beb007b9a81d4000bd
 nekomata-7b-pfn-qfin-inst-merge,huggingface,pfnet/nekomata-7b-pfn-qfin-inst-merge
+nemotron-3-5-bolt-e4b,epoch,Nemotron 3.5 Bolt E4B
+nemotron-3-5-bolt-e4b,models_dev,nvidia/nvidia/nemotron-3.5-bolt-e4b
 nemotron-3-5-content-safety,models_dev,kilo/nvidia/nemotron-3.5-content-safety
 nemotron-3-5-content-safety,models_dev,kilo/nvidia/nemotron-3.5-content-safety:free
 nemotron-3-5-content-safety,models_dev,nvidia/nvidia/nemotron-3.5-content-safety
@@ -3500,6 +3534,7 @@ o1-pro,openai_api,o1-pro-2025-03-19
 o1-pro,openrouter,openai/o1-pro
 o3-mini,epoch,o3-mini
 o3-mini,models_dev,abacus/o3-mini
+o3-mini,models_dev,anyapi/openai/o3-mini
 o3-mini,models_dev,helicone/o3-mini
 o3-mini,openai_api,o3-mini
 o3-mini,openai_api,o3-mini-2025-01-31
@@ -3509,12 +3544,14 @@ o3-mini-high,models_dev,nano-gpt/openai/o3-mini-high
 o3-mini-high,openrouter,openai/o3-mini-high
 o3-pro,epoch,o3-pro
 o3-pro,models_dev,abacus/o3-pro
+o3-pro,models_dev,aimlapi/openai/o3-pro
 o3-pro,models_dev,helicone/o3-pro
 o3-pro,models_dev,nano-gpt/openai/o3-pro-2025-06-10
 o3-pro,openai_api,o3-pro
 o3-pro,openrouter,openai/o3-pro
 o4-mini,epoch,o4-mini
 o4-mini,models_dev,abacus/o4-mini
+o4-mini,models_dev,aihubmix/o4-mini
 o4-mini,models_dev,helicone/o4-mini
 o4-mini,openai_api,o4-mini
 o4-mini,openai_api,o4-mini-2025-04-16
@@ -3925,6 +3962,7 @@ qwen-turbo,models_dev,nano-gpt/qwen/qwen-turbo
 qwen-vl-max,epoch,Qwen-VL-Max
 qwen-vl-max,models_dev,alibaba/qwen-vl-max
 qwen-vl-max,models_dev,ofox/bailian/qwen-vl-max
+qwen-vl-max,models_dev,qiniu-ai/qwen-vl-max-2025-01-25
 qwen2-5-0-5b,huggingface,Qwen/Qwen2.5-0.5B
 qwen2-5-0-5b,openalex,W4401660192
 qwen2-5-0-5b,semantic_scholar,54fb839f621e3fe787437ab8ca5f37e7e4726bfe
@@ -4010,6 +4048,7 @@ qwen3-1-7b-base,semantic_scholar,d2d84d56f730f81d276a02b48d5d44db5bde0b4a
 qwen3-14b,epoch,Qwen3-14B
 qwen3-14b,huggingface,Qwen/Qwen3-14B
 qwen3-14b,huggingface,Qwen/Qwen3-14B-FP8
+qwen3-14b,models_dev,concentrate/qwen3-14b
 qwen3-14b,models_dev,kilo/qwen/qwen-3-14b
 qwen3-14b,models_dev,nano-gpt/qwen/qwen3-14b
 qwen3-14b,openrouter,qwen/qwen3-14b
@@ -4035,6 +4074,7 @@ qwen3-30b-a3b,models_dev,302ai/qwen3-30b-a3b
 qwen3-30b-a3b,models_dev,deepinfra/Qwen/Qwen3-30B-A3B
 qwen3-30b-a3b,openrouter,qwen/qwen3-30b-a3b
 qwen3-30b-a3b-instruct-2507,huggingface,Qwen/Qwen3-30B-A3B-Instruct-2507
+qwen3-30b-a3b-instruct-2507,huggingface,Qwen/Qwen3-30B-A3B-Instruct-2507-FP8
 qwen3-30b-a3b-instruct-2507,models_dev,ambient/qwen/qwen3-30b-a3b-instruct-2507
 qwen3-30b-a3b-instruct-2507,models_dev,nano-gpt/qwen/qwen3-30b-a3b-instruct-2507
 qwen3-30b-a3b-instruct-2507,models_dev,nano-gpt/qwen3-30b-a3b-instruct-2507
@@ -4045,6 +4085,7 @@ qwen3-32b,epoch,Qwen3-32B
 qwen3-32b,huggingface,Qwen/Qwen3-32B
 qwen3-32b,models_dev,abacus/Qwen/Qwen3-32B
 qwen3-32b,models_dev,alibaba/qwen3-32b
+qwen3-32b,models_dev,cortecs/qwen3-32b
 qwen3-32b,models_dev,iflowcn/qwen3-32b
 qwen3-32b,openrouter,qwen/qwen3-32b
 qwen3-4b,epoch,Qwen3-4B
@@ -4098,11 +4139,13 @@ qwen3-5-9b,openrouter,qwen/qwen3.5-9b
 qwen3-5-flash-02-23,models_dev,kilo/qwen/qwen3.5-flash-02-23
 qwen3-5-flash-02-23,openrouter,qwen/qwen3.5-flash-02-23
 qwen3-5-omni-flash,epoch,Qwen3.5-Omni-Flash
+qwen3-5-omni-flash,models_dev,alibaba/qwen3.5-omni-flash
 qwen3-5-omni-flash,models_dev,nano-gpt/qwen/qwen3.5-omni-flash
 qwen3-5-omni-flash,models_dev,nano-gpt/qwen3.5-omni-flash
 qwen3-5-omni-flash,openalex,W7154947098
 qwen3-5-omni-flash,semantic_scholar,6073e690859fe39bffe77ee3731524a5f37e8150
 qwen3-5-omni-plus,epoch,Qwen3.5-Omni-Plus
+qwen3-5-omni-plus,models_dev,alibaba/qwen3.5-omni-plus
 qwen3-5-omni-plus,models_dev,nano-gpt/qwen/qwen3.5-omni-plus
 qwen3-5-omni-plus,models_dev,nano-gpt/qwen3.5-omni-plus
 qwen3-5-omni-plus,openalex,W7154947098
@@ -4116,6 +4159,7 @@ qwen3-6-27b,epoch,Qwen3.6 27B
 qwen3-6-27b,huggingface,Qwen/Qwen3.6-27B
 qwen3-6-27b,huggingface,Qwen/Qwen3.6-27B-FP8
 qwen3-6-27b,models_dev,abacus/Qwen/Qwen3.6-27B
+qwen3-6-27b,models_dev,alibaba/qwen3.6-27b
 qwen3-6-27b,openrouter,qwen/qwen3.6-27b
 qwen3-6-35b-a3b,epoch,Qwen 3.6 35B-A3B
 qwen3-6-35b-a3b,huggingface,Qwen/Qwen3.6-35B-A3B
@@ -4246,6 +4290,7 @@ qwen3-vl-235b-a22b-thinking,openrouter,qwen/qwen3-vl-235b-a22b-thinking
 qwen3-vl-2b-instruct,huggingface,Qwen/Qwen3-VL-2B-Instruct
 qwen3-vl-30b-a3b,epoch,Qwen3-VL-30B-A3B
 qwen3-vl-30b-a3b,models_dev,alibaba/qwen3-vl-30b-a3b
+qwen3-vl-30b-a3b-instruct,huggingface,Qwen/Qwen3-VL-30B-A3B-Instruct-FP8
 qwen3-vl-30b-a3b-instruct,models_dev,deepinfra/Qwen/Qwen3-VL-30B-A3B-Instruct
 qwen3-vl-30b-a3b-instruct,models_dev,nearai/Qwen/Qwen3-VL-30B-A3B-Instruct
 qwen3-vl-30b-a3b-instruct,openrouter,qwen/qwen3-vl-30b-a3b-instruct
@@ -4258,6 +4303,7 @@ qwen3-vl-4b-instruct,huggingface,Qwen/Qwen3-VL-4B-Instruct
 qwen3-vl-8b-instruct,epoch,Qwen3-VL-8B
 qwen3-vl-8b-instruct,huggingface,Qwen/Qwen3-VL-8B-Instruct
 qwen3-vl-8b-instruct,huggingface,Qwen/Qwen3-VL-8B-Instruct-FP8
+qwen3-vl-8b-instruct,models_dev,huggingface/Qwen/Qwen3-VL-8B-Instruct
 qwen3-vl-8b-instruct,models_dev,kilo/qwen/qwen3-vl-8b-instruct
 qwen3-vl-8b-instruct,openrouter,qwen/qwen3-vl-8b-instruct
 qwen3-vl-8b-thinking,models_dev,kilo/qwen/qwen3-vl-8b-thinking
@@ -4682,6 +4728,8 @@ step-3-7-flash,huggingface,stepfun-ai/Step-3.7-Flash-FP8
 step-3-7-flash,models_dev,aihubmix/step-3.7-flash
 step-3-7-flash,models_dev,nvidia/stepfun-ai/step-3.7-flash
 step-3-7-flash,openrouter,stepfun/step-3.7-flash
+step-5,models_dev,opencode-go/step-5
+step-5,openrouter,stepfun/step-5
 step-5-preview,epoch,Step 5 Preview
 step-5-preview,models_dev,aihubmix/step-5-preview
 step-5-preview,models_dev,empiriolabs/step-5-preview
@@ -4827,6 +4875,7 @@ ui-mate-9b,huggingface,tencent/UI-Mate-9B
 ui-mate-9b,openalex,W7203700829
 ui-mate-9b,semantic_scholar,fd52f9642b39280b33c630df729022cf11c5bdc9
 ui-tars-1-5-7b,huggingface,ByteDance-Seed/UI-TARS-1.5-7B
+ui-tars-1-5-7b,models_dev,huggingface/ByteDance-Seed/UI-TARS-1.5-7B
 ui-tars-1-5-7b,models_dev,kilo/bytedance/ui-tars-1.5-7b
 ui-tars-1-5-7b,openrouter,bytedance/ui-tars-1.5-7b
 ui-tars-2b-sft,huggingface,ByteDance-Seed/UI-TARS-2B-SFT
@@ -4865,6 +4914,7 @@ unlimited-ocr,semantic_scholar,37be0477679eea7c983980346636db5a968e6969
 unlimited-ocr-2,huggingface,baidu/Unlimited-OCR-2
 unlimited-ocr-2,openalex,W7165678383
 unlimited-ocr-2,semantic_scholar,37be0477679eea7c983980346636db5a968e6969
+unlimited-svg,huggingface,baidu/Unlimited-SVG
 v5-eagle-7b,huggingface,RWKV/v5-Eagle-7B-HF
 v6-finch-14b,huggingface,RWKV/v6-Finch-14B-HF
 v6-finch-1b6,huggingface,RWKV/v6-Finch-1B6-HF

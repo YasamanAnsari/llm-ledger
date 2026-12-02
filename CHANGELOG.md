@@ -731,3 +731,8 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 - `qwen4-max-announced-1` 2026-08-03 inferred (vendor_blog; evidence: "Today, we are introducing Qwen4-Max, your new AI teammate for work, creativity, and discovery." (read via reader))
 - `gemini-4-hydrogen-consumer_rollout-1` 2026-11-12 inferred (vendor_blog; evidence: "Today, Google Search is bringing cutting-edge intelligence to everyone with Gemini 4 Hydrogen")
 - `gemini-4-hydrogen-system_card-1` 2026-11-12 inferred (vendor_blog; evidence: "For more details see the Gemini 4 Hydrogen model card and the Safety and Security Report")
+
+## 2026-12-02
+
+- new model `mistral-multimodal-embed`
+- `mistral-multimodal-embed-announced-1` 2026-11-30 inferred (vendor_blog; evidence: "Today, we're releasing Mistral Multimodal Embed, aka Clipstral, an open-weight model that embeds images, videos and multilingual text into one shared)

@@ -8,16 +8,16 @@ positive means the second event happened after the first.
 ## announced -> api_ga
 
 - median 0d (IQR 0-1d, n=147)
-- range: 0d to 539d
+- range: 0d to 558d
 
 | gap | models |
 |---|---|
 | same day | 100 |
 | 1-7d | 15 |
 | 8-30d | 6 |
-| 31-90d | 11 |
+| 31-90d | 10 |
 | 91-365d | 14 |
-| >365d | 1 |
+| >365d | 2 |
 
 Per-organization medians (n>=3):
 
@@ -36,20 +36,21 @@ Per-organization medians (n>=3):
 
 ## announced -> weights_released
 
-- median 0d (IQR 0-1d, n=112)
+- median 0d (IQR 0-1d, n=116)
 - range: 0d to 869d
 
 | gap | models |
 |---|---|
-| same day | 78 |
-| 1-7d | 21 |
-| 8-30d | 2 |
-| 31-90d | 4 |
+| same day | 80 |
+| 1-7d | 20 |
+| 8-30d | 3 |
+| 31-90d | 6 |
 | 91-365d | 4 |
 | >365d | 3 |
 
 Per-organization medians (n>=3):
 
+- nvidia: 15d (n=8)
 - baidu: 1d (n=3)
 - mistral: 0d (n=12)
 - cohere: 0d (n=3)
@@ -59,9 +60,9 @@ Per-organization medians (n>=3):
 - thinking-machines: 0d (n=4)
 - moonshot: 0d (n=6)
 - meta: 0d (n=10)
-- nvidia: 0d (n=7)
 - minimax: 0d (n=5)
-- alibaba: 0d (n=16)
+- microsoft: 0d (n=3)
+- alibaba: 0d (n=17)
 
 ## announced -> consumer_rollout
 
@@ -150,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 1988
-- models with announced + an availability event: 247
+- models with an anchor event: 1994
+- models with announced + an availability event: 251

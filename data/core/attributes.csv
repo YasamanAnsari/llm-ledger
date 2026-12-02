@@ -79,6 +79,7 @@ doubao-seed-2-0-pro,true,,,,,,256000,128000,text|image|video|pdf,text,,true,,,0.
 doubao-seed-2-1-pro,false,none,,,,,256000,128000,text,text,,false,,,1,5,0.5,2026-09-01,https://models.dev/api.json
 doubao-seed-2-1-turbo,false,none,,,,,256000,128000,text,text,,false,,,0.5,2.5,0.25,2026-09-01,https://models.dev/api.json
 doubao-seed-evolving,true,,,,,,256000,256000,text|image|video,text,,true,,,0.884,4.42,0.177,2026-11-04,https://models.dev/api.json
+ergo-1-0,true,,,,,,1048568,131072,text,text,2026-05,true,,,1,3,0.03,2026-12-02,https://models.dev/api.json
 ernie-4-5-21b-a3b,false,none,,,,,120000,8000,text,text,2025-03,true,,,0.07,0.28,,2026-09-01,https://models.dev/api.json
 ernie-4-5-300b-a47b,false,none,,,,,131000,131000,text,text,,true,,,0.28,1.1,,2026-09-01,https://models.dev/api.json
 ernie-4-5-vl-28b-a3b,true,,,,,,30000,8000,text|image,text,,true,,,0.14,0.56,,2026-09-01,https://models.dev/api.json
@@ -269,6 +270,7 @@ ling-3-0-flash-sante,true,,,,,,262144,32768,text,text,,true,,,0,0,,2026-09-05,ht
 ling-3-0-flash-vl,true,,,,,,262144,32768,text|image|video,text,,true,,,0.06,0.18,0.012,2026-09-10,https://models.dev/api.json
 ling-3-0-tiny,true,,,,,,262144,32768,text,text,,true,,,0,0,,2026-11-05,https://models.dev/api.json
 ling-3-1-flash,true,,,,,,262144,32768,text,text,,true,,,0.075,0.22,0.015,2026-10-03,https://models.dev/api.json
+ling-3-2-air,true,,,,,,262144,32768,text|image,text,,true,,,0.5,1,0.05,2026-12-02,https://models.dev/api.json
 ling-3-2-flash,true,,,,,,1000000,32768,text|image|video,text,,true,,,,,,2026-11-16,https://models.dev/api.json
 lingsante-3-1-air-vl,true,,,,,,131072,32768,text|image|video,text,,true,,,0.06,0.18,0.012,2026-11-28,https://models.dev/api.json
 llama-2-70b,,none,,,,,4096,,text,text,2022-09-01,,,,,,,,https://github.com/meta-llama/llama-models/blob/main/models/llama2/MODEL_CARD.md
@@ -351,6 +353,7 @@ muse-spark-1-3,true,,,,,,1048576,943718,text|image|video|pdf|audio,text,,true,,,
 muse-spark-1-3-contributor,true,,,,,,1048576,943718,text|image|video|pdf|audio,text,,true,,,0.1,0.2,0.002,2026-09-03,https://models.dev/api.json
 muse-spark-open,true,,,,,,1040000,131072,text|image|video|audio,text,2026-01-04,true,,,1.25,4.25,0.15,2026-10-19,https://models.dev/api.json
 muse-wonder,true,,,,,,1048576,943718,text|image|video|pdf|audio,text,,true,,,4,20,0.2,2026-10-13,https://models.dev/api.json
+nemotron-3-5-bolt-e4b,true,,,,,,65536,65536,text,text,,true,,,0,0,,2026-12-02,https://models.dev/api.json
 nemotron-3-5-content-safety,true,,,,,,128000,8192,text|image,text,,false,,,0,0,,2026-09-01,https://models.dev/api.json
 nemotron-3-5-lightning,true,,,,,,262144,131072,text,text,,true,,,0.08,0.2,0.04,2026-09-01,https://models.dev/api.json
 nemotron-3-5-super-vl,true,,,,,,1048576,1048576,text|image,text,,true,,,0.3,0.65,0.06,2026-10-19,https://models.dev/api.json
@@ -490,6 +493,7 @@ sonar-reasoning,true,,,,,,127000,4096,text,text,2025-01,false,,,1,5,,2026-09-01,
 sonar-reasoning-pro,true,,,,,,128000,4096,text|image,text,2025-09-01,false,,,,,,2026-09-01,https://models.dev/api.json
 step-3-5-flash,true,,,,,,256000,131072,text,text,2025-01,true,,,0.1,0.3,0.02,2026-09-01,https://models.dev/api.json
 step-3-7-flash,true,,,,,,256000,16384,text|image,text,,true,,,0,0,,2026-09-01,https://models.dev/api.json
+step-5,true,,,,,,1000000,65536,text|image|video,text,,true,,,1,2.7,0.1,2026-12-02,https://models.dev/api.json
 step-5-preview,true,,,,,,1024000,131072,text|image|video,text,,true,,,1,2.7,0.05,2026-09-22,https://models.dev/api.json
 tencent-hy3,true,,,,,,262144,131072,text,text,,true,,,0.16,0.64,0.04,2026-09-01,https://models.dev/api.json
 tencent-hy4,true,,,,,,1024000,64000,text|image,text,,true,,,0.417,1.2505,0.021,2026-11-04,https://models.dev/api.json
