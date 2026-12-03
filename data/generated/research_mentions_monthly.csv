@@ -2701,7 +2701,7 @@ month,family,papers
 2026-11,Apertus-v1.5,1
 2026-11,Claude 3.5,1
 2026-11,Claude 4,6
-2026-11,Claude 4.5,11
+2026-11,Claude 4.5,12
 2026-11,Claude 4.6,19
 2026-11,Claude 4.7,4
 2026-11,Claude 4.8,11
@@ -2744,11 +2744,11 @@ month,family,papers
 2026-11,GPT-5.6 Luna,19
 2026-11,GPT-5.6 Sol,25
 2026-11,GPT-5.6 Terra,6
-2026-11,GPT-6 Astra,103
+2026-11,GPT-6 Astra,104
 2026-11,GPT-6.1 Sol,56
-2026-11,GPT-6.1 Terra,8
+2026-11,GPT-6.1 Terra,9
 2026-11,GPT-6.2 Astra,6
-2026-11,GPT-6.2 Sol,2
+2026-11,GPT-6.2 Sol,3
 2026-11,Gemini 2.0,3
 2026-11,Gemini 2.5,23
 2026-11,Gemini 3,13
@@ -2816,6 +2816,7 @@ month,family,papers
 2026-11,NVIDIA-Nemotron-3,1
 2026-11,Nemotron 3,9
 2026-11,Nemotron 3 Super,3
+2026-11,Nemotron 3.5 Bolt E4B,1
 2026-11,Nemotron 3.5 Lightning,3
 2026-11,OLMo-2,13
 2026-11,Olmo-3,12
@@ -2824,13 +2825,14 @@ month,family,papers
 2026-11,Ouro,6
 2026-11,Phi-3,3
 2026-11,Phi-3.5,3
+2026-11,Phi-3.5-MoE,1
 2026-11,Phi-4,12
 2026-11,Pixtral,1
 2026-11,QwQ,3
 2026-11,Qwen2,23
-2026-11,Qwen2.5,222
+2026-11,Qwen2.5,223
 2026-11,Qwen2.5-Omni,5
-2026-11,Qwen3,437
+2026-11,Qwen3,438
 2026-11,Qwen3-Next,4
 2026-11,Qwen3-Omni,5
 2026-11,Qwen3.5,219
@@ -2842,7 +2844,7 @@ month,family,papers
 2026-11,SmolLM2,6
 2026-11,SmolLM3,2
 2026-11,SmolVLM2,2
-2026-11,Step 5,2
+2026-11,Step 5,1
 2026-11,TinyLlama-v1.0,1
 2026-11,UI-TARS,1
 2026-11,Yi,1
@@ -2850,7 +2852,7 @@ month,family,papers
 2026-11,aya-23,1
 2026-11,aya-expanse,1
 2026-11,bloom-7b1,1
-2026-11,claude-5-5,73
+2026-11,claude-5-5,74
 2026-11,claude-fable-5-1,6
 2026-11,d1,1
 2026-11,deepseek-v4.1,30
@@ -2895,39 +2897,90 @@ month,family,papers
 2026-11,qwen3.8,76
 2026-11,qwen3.8-omni,1
 2026-11,sarvam,1
+2026-11,step-5,1
 2026-11,z-ai-glm-5-3,9
-2026-12,Claude 4.6,1
+2026-12,Claude 4,1
+2026-12,Claude 4.6,2
 2026-12,Claude 5,1
-2026-12,Claude Fable 5.2,1
-2026-12,DeepSeek V4,1
-2026-12,GPT-4.1,1
-2026-12,GPT-4o,2
+2026-12,Claude 5.5,2
+2026-12,Claude Fable 5,2
+2026-12,Claude Fable 5.2,3
+2026-12,DeepSeek V4,4
+2026-12,DeepSeek V4.1,2
+2026-12,DeepSeek-R1,1
+2026-12,DeepSeek-V2,1
+2026-12,DeepSeek-V3,1
+2026-12,DeepSeek-V3.1,1
+2026-12,DeepSeek-V3.2,1
+2026-12,DeepSeek-V4,2
+2026-12,Devstral 2,1
+2026-12,GLM 4.7,1
+2026-12,GLM-5.1,1
+2026-12,GLM-5.3,1
+2026-12,GPT-3,1
+2026-12,GPT-4,1
+2026-12,GPT-4.1,5
+2026-12,GPT-4o,5
+2026-12,GPT-5,2
 2026-12,GPT-5.4,1
-2026-12,GPT-6 Astra,2
-2026-12,GPT-6.1 Sol,2
+2026-12,GPT-5.5,1
+2026-12,GPT-5.6 Luna,1
+2026-12,GPT-6 Astra,4
+2026-12,GPT-6.1 Sol,4
 2026-12,GPT-6.1 Terra,1
-2026-12,GPT-6.2 Astra,1
-2026-12,GPT-6.2 Sol,1
+2026-12,GPT-6.2 Astra,3
+2026-12,GPT-6.2 Sol,4
 2026-12,Gemini 2.0,1
-2026-12,Gemini 3,1
+2026-12,Gemini 2.5,2
+2026-12,Gemini 3,2
+2026-12,Gemini 3.6,1
 2026-12,Gemini 3.7,1
-2026-12,Gemini 3.8,1
+2026-12,Gemini 3.8,2
 2026-12,Gemma 2,1
-2026-12,Gemma 3,2
-2026-12,Gemma 4,1
-2026-12,Kimi K3.1,1
-2026-12,Llama 3.1,1
-2026-12,Llama 3.3,1
-2026-12,Llama-3.1,2
-2026-12,Llama-3.2,1
-2026-12,Phi-3,1
-2026-12,Qwen2,1
-2026-12,Qwen2.5,6
-2026-12,Qwen3,9
-2026-12,Qwen3.5,5
+2026-12,Gemma 3,6
+2026-12,Gemma 4,3
+2026-12,Kimi K3,2
+2026-12,Kimi K3.1,3
+2026-12,Llama 3,2
+2026-12,Llama 3.1,7
+2026-12,Llama 3.2,1
+2026-12,Llama 3.3,2
+2026-12,Llama-3.1,7
+2026-12,Llama-3.2,4
+2026-12,Mistral 7B,3
+2026-12,Molmo2,1
+2026-12,Muse-Glimmer,1
+2026-12,Nemotron 3,2
+2026-12,Olmo-3,2
+2026-12,Olmo-3.1,1
+2026-12,Ouro,2
+2026-12,Phi-3,2
+2026-12,Qwen2,3
+2026-12,Qwen2.5,21
+2026-12,Qwen2.5-Omni,2
+2026-12,Qwen3,45
+2026-12,Qwen3-Omni,1
+2026-12,Qwen3.5,32
+2026-12,Qwen3.7,1
+2026-12,Qwen3.8-Next,1
+2026-12,Seed-2.0,1
 2026-12,SmolLM3,1
 2026-12,UI-Venus-1.5,1
-2026-12,claude-5-5,2
-2026-12,deepseek-v4.1,1
-2026-12,qwen3.8,1
+2026-12,UI-Venus-2,1
+2026-12,anthropic.claude-5-5,2
+2026-12,aya-expanse,2
+2026-12,claude-5-5,10
+2026-12,deepseek-v4.1,4
+2026-12,deepseek-vl2,1
+2026-12,gemini-3-1,1
+2026-12,gemini-4-neon,2
+2026-12,gemma-2,3
+2026-12,glm-5.3-flashx,1
+2026-12,gpt-oss,4
+2026-12,o3,2
+2026-12,pythia,1
+2026-12,qwen3.6,1
+2026-12,qwen3.8,8
 2026-12,qwen4,1
+2026-12,tulu-2,1
+2026-12,z-ai-glm-5-3,2

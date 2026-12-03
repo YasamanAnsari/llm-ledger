@@ -884,6 +884,7 @@ doubao-seed-evolving,epoch,Doubao Seed Evolving
 doubao-seed-evolving,models_dev,ofox/volcengine/doubao-seed-evolving
 e1-acereason-14b,huggingface,Salesforce/E1-AceReason-14B
 e1-code-14b,huggingface,Salesforce/E1-Code-14B
+ergo-1-0,models_dev,engy/ergo-1.0
 ergo-1-0,models_dev,kilo/amazon/ergo-1.0
 ergo-1-0,openrouter,amazon/ergo-1.0
 ernie-4-5-0-3b,huggingface,baidu/ERNIE-4.5-0.3B-Paddle
@@ -1464,6 +1465,8 @@ glm-5-3-flashx-legal,openrouter,z-ai/glm-5.3-flashx-legal
 glm-5-3-prime,models_dev,alibaba/glm-5.3-prime
 glm-5-3-prime,models_dev,kilo/z-ai/glm-5.3-prime
 glm-5-3-prime,openrouter,z-ai/glm-5.3-prime
+glm-5-4,models_dev,baseten/zai-org/GLM-5.4
+glm-5-4,openrouter,z-ai/glm-5.4
 glm-5-turbo,models_dev,302ai/glm-5-turbo
 glm-5-turbo,models_dev,venice/z-ai-glm-5-turbo
 glm-5-turbo,openrouter,z-ai/glm-5-turbo
@@ -3560,6 +3563,10 @@ o4-mini,openrouter,openai/o4-mini:batch
 o4-mini,wikipedia,OpenAI o4-mini
 o4-mini-high,models_dev,kilo/openai/o4-mini-high
 o4-mini-high,openrouter,openai/o4-mini-high
+olmicro-1-4b-base,huggingface,allenai/olmicro-1.4b-base
+olmicro-2-7b-base,huggingface,allenai/olmicro-2.7b-base
+olmicro-275m-base,huggingface,allenai/olmicro-275m-base
+olmicro-810m-base,huggingface,allenai/olmicro-810m-base
 olmo-1b,huggingface,allenai/OLMo-1B-hf
 olmo-1b-0724,huggingface,allenai/OLMo-1B-0724-hf
 olmo-1b-0724,openalex,W4391506325
@@ -4386,6 +4393,7 @@ rwkv-6-world,semantic_scholar,157ed5647da39a7f5d33a84a90414b2a9e97e301
 rwkv-6-world-1b6,huggingface,RWKV/rwkv-6-world-1b6
 rwkv-6-world-3b,huggingface,RWKV/rwkv-6-world-3b
 rwkv-6-world-7b,huggingface,RWKV/rwkv-6-world-7b
+rwkv-6-world-all,huggingface,RWKV/rwkv-6-world-all-pth
 rwkv-7-world,huggingface,BlinkDL/rwkv-7-world
 rwkv-raven-14b,huggingface,RWKV/rwkv-raven-14b
 rwkv-raven-1b5,huggingface,RWKV/rwkv-raven-1b5
@@ -4419,6 +4427,8 @@ rwkv7-g1l-1-5b,huggingface,RWKV/RWKV7-G1l-1.5B-20261031
 rwkv7-g1l-13-3b,huggingface,RWKV/RWKV7-G1l-13.3B-20261031
 rwkv7-g1l-2-9b,huggingface,RWKV/RWKV7-G1l-2.9B-20261031
 rwkv7-g1l-7-2b,huggingface,RWKV/RWKV7-G1l-7.2B-20261031
+rwkv7-g1m-13-3b,huggingface,RWKV/RWKV7-G1m-13.3B-20261130
+rwkv7-g1m-7-2b,huggingface,RWKV/RWKV7-G1m-7.2B-20261130
 rwkv7-goose-pile-1-47b,huggingface,RWKV/RWKV7-Goose-Pile-1.47B-HF
 rwkv7-goose-pile-1-47b,semantic_scholar,42b2027f68035845f599f43f85ed26b237a8b832
 rwkv7-goose-pile-421m,huggingface,RWKV/RWKV7-Goose-Pile-421M-HF
@@ -4932,6 +4942,7 @@ voxtral-mini-3b-2507,openalex,W4415310554
 voxtral-mini-3b-2507,semantic_scholar,3555773184b1814eeb37e048c217894d4d96b43d
 voxtral-small-24b-2507,models_dev,evroc/mistralai/Voxtral-Small-24B-2507
 voxtral-small-24b-2507,openrouter,mistralai/voxtral-small-24b-2507
+wemm-ecom-35b-a3b,huggingface,tencent/WeMM-Ecom-35B-A3B
 wevisone-vl-2b,huggingface,tencent/WeVisOne-VL-2B
 wevisone-vl-2b,openalex,W7223278749
 wevisone-vl-2b,semantic_scholar,c9c05406cca2aa86674a6e0ead1ea0f024084a12

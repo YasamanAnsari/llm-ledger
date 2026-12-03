@@ -736,3 +736,12 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 
 - new model `mistral-multimodal-embed`
 - `mistral-multimodal-embed-announced-1` 2026-11-30 inferred (vendor_blog; evidence: "Today, we're releasing Mistral Multimodal Embed, aka Clipstral, an open-weight model that embeds images, videos and multilingual text into one shared)
+
+## 2026-12-03
+
+- new model `gemini-4-live`
+- new model `gemini-4-live-translate`
+- `gemini-4-live-announced-1` 2026-11-18 inferred (vendor_blog; evidence: "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate.")
+- `gemini-4-live-translate-announced-1` 2026-11-18 inferred (vendor_blog; evidence: "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate.")
+- `gemini-4-live-consumer_rollout-1` 2026-11-18 inferred (vendor_blog; evidence: "Gemini 4 Live is already available in Antigravity and the Gemini app, and is rolling out in Search.")
+- `gemini-4-live-translate-consumer_rollout-1` 2026-11-18 inferred (vendor_blog; evidence: "Gemini 4 Live Translate is rolling out starting today: For everyone: Globally in the Google Translate app on Android and iOS")

@@ -88,8 +88,10 @@ gpt-oss-20b-retired-1,gpt-oss-20b,retired,together,litellm,https://raw.githubuse
 granite-4-0-h-micro-weights_released-1,granite-4-0-h-micro,weights_released,,models.dev,https://models.dev/api.json,false,2025-10-20,2025-10-02,-18,2026-10-27
 granite-4-2-8b-weights_released-1,granite-4-2-8b,weights_released,,models.dev,https://models.dev/api.json,false,2026-08-31,2026-08-25,-6,2026-10-21
 grok-4-retired-2,grok-4,retired,azure,azure_lifecycle,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,true,2027-01-31,2027-02-03,3,2026-11-28
+grok-4-retired-2,grok-4,retired,azure,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2027-01-31,2027-02-03,3,2026-12-03
 grok-code-fast-1-api_ga-1,grok-code-fast-1,api_ga,,models.dev,https://models.dev/api.json,false,2025-09-02,2025-08-28,-5,2026-11-28
 grok-code-fast-1-retired-2,grok-code-fast-1,retired,azure,azure_lifecycle,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,true,2027-01-31,2027-02-03,3,2026-11-28
+grok-code-fast-1-retired-2,grok-code-fast-1,retired,azure,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2027-01-31,2027-02-03,3,2026-12-03
 hy-mt2-1-8b-weights_released-1,hy-mt2-1-8b,weights_released,,models.dev,https://models.dev/api.json,false,2026-08-20,2026-05-21,-91,2026-10-20
 hy-mt2-30b-a3b-weights_released-1,hy-mt2-30b-a3b,weights_released,,models.dev,https://models.dev/api.json,false,2026-08-20,2026-05-21,-91,2026-10-20
 hy-mt2-7b-weights_released-1,hy-mt2-7b,weights_released,,models.dev,https://models.dev/api.json,false,2026-08-19,2026-05-21,-90,2026-10-20
@@ -119,6 +121,7 @@ llama-guard-4-12b-weights_released-1,llama-guard-4-12b,weights_released,,models.
 mimo-v2-6-flash-mopd-weights_released-1,mimo-v2-6-flash-mopd,weights_released,,models.dev,https://models.dev/api.json,false,2026-11-23,2026-09-27,-57,2026-11-28
 mimo-v2-6-pro-ultraspeed-weights_released-1,mimo-v2-6-pro-ultraspeed,weights_released,,models.dev,https://models.dev/api.json,false,2026-09-21,2026-09-22,1,2026-11-24
 minimax-m2-1-retired-1,minimax-m2-1,retired,openrouter,openrouter expiration,https://openrouter.ai/api/v1/models,true,2026-10-08,2026-11-05,28,2026-11-04
+minimax-m3-retired-1,minimax-m3,retired,together,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2026-11-06,2026-11-07,1,2026-12-03
 ministral-8b-weights_released-1,ministral-8b,weights_released,,models.dev,https://models.dev/api.json,false,2024-10-01,2024-10-16,15,2026-10-20
 mistral-large-2512-weights_released-1,mistral-large-2512,weights_released,,models.dev,https://models.dev/api.json,false,2024-11-01,2025-12-02,396,2026-11-23
 mistral-medium-3-1-api_ga-1,mistral-medium-3-1,api_ga,,models.dev,https://models.dev/api.json,false,2025-08-13,2025-08-12,-1,2026-10-20

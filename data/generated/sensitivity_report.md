@@ -66,12 +66,12 @@ Per-organization medians (n>=3):
 
 ## announced -> consumer_rollout
 
-- median 0d (IQR 0-0d, n=31)
+- median 0d (IQR 0-0d, n=33)
 - range: 0d to 117d
 
 | gap | models |
 |---|---|
-| same day | 23 |
+| same day | 25 |
 | 1-7d | 0 |
 | 8-30d | 2 |
 | 31-90d | 5 |
@@ -81,7 +81,7 @@ Per-organization medians (n>=3):
 Per-organization medians (n>=3):
 
 - anthropic: 0d (n=6)
-- google: 0d (n=9)
+- google: 0d (n=11)
 - openai: 0d (n=14)
 
 ## announced -> free_tier
@@ -151,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 1994
-- models with announced + an availability event: 251
+- models with an anchor event: 2005
+- models with announced + an availability event: 253

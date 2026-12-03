@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2000; events: 3151
-- Models: curated 73, corroborated 715, single-source 1212
-- Event confidence: verified 1259, inferred 1886, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 460 of 1738
+- Models: 2011; events: 3167
+- Models: curated 73, corroborated 718, single-source 1220
+- Event confidence: verified 1263, inferred 1898, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 460 of 1746
 
 ## By organization
 
@@ -23,22 +23,22 @@ as settled.
 | MBZUAI | 79 | 79 | 0 | 6 | 73 | 8% |
 | ByteDance | 66 | 87 | 0 | 25 | 41 | 33% |
 | Marin | 66 | 66 | 0 | 0 | 66 | 0% |
-| Mistral | 65 | 127 | 4 | 32 | 29 | 41% |
-| Ant Group | 64 | 78 | 0 | 33 | 31 | 45% |
+| Mistral | 65 | 128 | 4 | 32 | 29 | 41% |
+| Ant Group | 64 | 78 | 0 | 34 | 30 | 46% |
+| Google | 62 | 176 | 7 | 31 | 24 | 40% |
+| RWKV | 62 | 62 | 0 | 4 | 58 | 6% |
 | EleutherAI | 60 | 60 | 0 | 1 | 59 | 2% |
-| Google | 60 | 171 | 7 | 31 | 22 | 42% |
-| RWKV | 59 | 59 | 0 | 4 | 55 | 7% |
+| AI2 | 58 | 58 | 0 | 14 | 44 | 24% |
 | Meta | 58 | 126 | 4 | 29 | 25 | 36% |
-| AI2 | 54 | 54 | 0 | 14 | 40 | 26% |
 | Shanghai AI Lab | 52 | 52 | 0 | 13 | 39 | 25% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | DeepSeek | 48 | 109 | 3 | 28 | 17 | 52% |
-| Zhipu | 41 | 89 | 3 | 18 | 20 | 48% |
+| Zhipu | 42 | 91 | 3 | 19 | 20 | 48% |
 | IBM | 40 | 45 | 0 | 4 | 36 | 9% |
 | Cohere | 39 | 53 | 1 | 10 | 28 | 23% |
 | OpenBMB | 39 | 39 | 0 | 7 | 32 | 18% |
 | NVIDIA | 38 | 60 | 0 | 14 | 24 | 25% |
-| Tencent | 36 | 48 | 1 | 16 | 19 | 44% |
+| Tencent | 37 | 49 | 1 | 16 | 20 | 43% |
 | Liquid AI | 35 | 40 | 0 | 25 | 10 | 68% |
 | Salesforce | 35 | 35 | 0 | 6 | 29 | 17% |
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
@@ -48,7 +48,7 @@ as settled.
 | Stability | 28 | 28 | 0 | 9 | 19 | 32% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
 | Kakao | 24 | 24 | 0 | 3 | 21 | 12% |
-| PFN | 24 | 24 | 0 | 1 | 23 | 4% |
+| PFN | 24 | 24 | 0 | 2 | 22 | 8% |
 | Swiss AI | 24 | 25 | 0 | 5 | 19 | 20% |
 | 01.AI | 23 | 24 | 1 | 8 | 14 | 38% |
 | BigScience | 23 | 23 | 0 | 2 | 21 | 9% |
@@ -79,7 +79,7 @@ as settled.
 | ServiceNow | 9 | 9 | 0 | 1 | 8 | 11% |
 | TinyLlama | 9 | 9 | 0 | 1 | 8 | 11% |
 | Motif | 8 | 10 | 0 | 3 | 5 | 30% |
-| Nex | 8 | 12 | 0 | 5 | 3 | 58% |
+| Nex | 8 | 12 | 0 | 5 | 3 | 67% |
 | IEIT | 7 | 7 | 0 | 0 | 7 | 0% |
 | Prime Intellect | 7 | 7 | 0 | 4 | 3 | 57% |
 | NAVER | 6 | 6 | 0 | 3 | 3 | 50% |
@@ -98,13 +98,13 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1720 | 435 | 1284 | 1 |
-| platform_availability | 372 | 365 | 5 | 2 |
-| retired | 364 | 216 | 148 | 0 |
-| api_ga | 276 | 65 | 210 | 1 |
-| announced | 274 | 55 | 218 | 1 |
+| weights_released | 1728 | 438 | 1289 | 1 |
+| platform_availability | 373 | 366 | 5 | 2 |
+| retired | 366 | 216 | 150 | 0 |
+| api_ga | 277 | 65 | 211 | 1 |
+| announced | 276 | 55 | 220 | 1 |
 | system_card | 35 | 31 | 4 | 0 |
-| consumer_rollout | 32 | 23 | 9 | 0 |
+| consumer_rollout | 34 | 23 | 11 | 0 |
 | deprecation_announced | 18 | 18 | 0 | 0 |
 | paper_published | 14 | 14 | 0 | 0 |
 | price_changed | 11 | 7 | 4 | 0 |
@@ -116,15 +116,16 @@ as settled.
 
 ## Page-reading agent
 
-- Events it wrote: 55 (verified 10, single-source inferred 45)
-- Models no catalog has listed yet (withdrawn after 60 days unless one does): 16
+- Events it wrote: 59 (verified 10, single-source inferred 49)
+- Models no catalog has listed yet (withdrawn after 60 days unless one does): 18
 
-Declined in the 7 days to 2026-12-02, by reason:
+Declined in the 7 days to 2026-12-03, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 14 |
-| community_lead | 10 |
+| no_dated_event | 24 |
+| community_lead | 11 |
 | launch_event_required | 2 |
 | third_party_claim | 2 |
+| malformed_candidate | 1 |
 | validation_failed | 1 |
