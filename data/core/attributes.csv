@@ -314,6 +314,7 @@ minimax-m2-7,true,,,,,,204800,131072,text,text,,true,,,0.3,1.2,,2026-09-01,https
 minimax-m2-her,false,none,,,,,65536,2048,text,text,,false,,,0.3,1.2,0.03,2026-09-01,https://models.dev/api.json
 minimax-m3,true,,,,,,1048576,512000,text|image|video,text,,true,,,0.3,1.2,0.06,2026-09-01,https://models.dev/api.json
 minimax-m3-1-flash,true,,,,,,1000000,131072,text|image|video,text,,true,,,0.1875,0.75,0.01875,2026-10-19,https://models.dev/api.json
+minimax-m4,true,,,,,,1000000,262144,text|image|pdf,text,,true,,,0.8,3.1,0.05,2026-12-04,https://models.dev/api.json
 minimax-text-01,true,,,,,,1000000,131072,text,text,,false,,,0.2,1.1,,2026-09-01,https://models.dev/api.json
 ministral-14b-2512,false,none,,,,,262144,209715,text|image,text,,true,,,0.2,0.2,0.02,2026-09-01,https://models.dev/api.json
 ministral-3-3b,false,none,,,,,256000,32000,text|image|pdf,text,,true,,,0.1,0.1,,2026-11-23,https://models.dev/api.json
@@ -467,6 +468,7 @@ qwen3-vl-30b-a3b-thinking,true,,,,,,131072,32768,text|image,text,,true,,,0.2,2.4
 qwen3-vl-32b-instruct,false,none,,,,,262000,262000,text|image,text,,true,,,0.2,0.6,,2026-09-01,https://models.dev/api.json
 qwen3-vl-8b-instruct,false,none,,,,,131072,32768,image|text,text,,true,,,0.117,0.455,,2026-09-01,https://models.dev/api.json
 qwen3-vl-8b-thinking,true,,,,,,131072,32768,image|text,text,,true,,,0.18,2.1,,2026-09-01,https://models.dev/api.json
+qwen4-35b-a3b,true,,,,,,1000000,262144,text|image|video,text,,true,,,0.06,0.36,0.003,2026-12-04,https://models.dev/api.json
 qwen4-max,true,,,,,,1000000,393216,text|image|video,text,,true,,,1.6,4.8,0.08,2026-11-16,https://models.dev/api.json
 qwq-32b,true,,,,,,32768,32768,text,text,,true,,,0.4,0.4,,2026-09-01,https://models.dev/api.json
 qwq-plus,true,,,,,,131072,8192,text,text,2024-04,true,,,0.8,2.4,,2026-09-01,https://models.dev/api.json

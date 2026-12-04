@@ -48,6 +48,7 @@ fuzzy_match,epoch,grok-1,ledger_cluster,grok-4-1,92.3,92-97 band: confirm or rej
 fuzzy_match,epoch,grok-4-3-beta,ledger_cluster,grok-4-2-beta,92.3,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,hermes-3-405b,ledger_cluster,hermes-4-405b,92.3,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,imagen,ledger_cluster,imagen-3,92.3,92-97 band: confirm or reject before crosswalking
+fuzzy_match,epoch,llama-3-2-11b,ledger_cluster,llama-3-2-1b-instruct,96.0,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,llama-3-70b,ledger_cluster,llama-3-3-70b-instruct,95.7,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,mai-code-1-flash,ledger_cluster,mai-code-1-1-flash,94.1,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,mai-image-2-5,ledger_cluster,mai-image-2-6,92.3,92-97 band: confirm or reject before crosswalking
@@ -224,7 +225,7 @@ hf_unmapped_namespace,huggingface,prem-research,,,,1 in-scope repos; add to pull
 hf_unmapped_namespace,huggingface,roneneldan,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,trl-internal-testing,,,,7 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,unsloth,,,,4 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,unsloth,,,,3 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 lifecycle_ambiguous,litellm,azure_ai/DeepSeek-V4-Flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,azure_ai/deepseek-v4.1-flash-1017,ledger,crosswalk:deepseek-v4-1-flash-1017|name:deepseek-v4-1-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,fireworks_ai/accounts/fireworks/models/deepseek-v4-flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
@@ -572,6 +573,11 @@ paper_lead,ledger,apple/OpenELM,arxiv,https://arxiv.org/abs/2404.14619,,"v1 2024
 paper_lead,ledger,arcee/arcee,arxiv,https://arxiv.org/abs/2411.17596,,"v1 2024-11-26 'Arcee: An OCM-Solver'; family first available 2024-08-01; members: arcee-lite; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,baichuan/Baichuan-M2,arxiv,https://arxiv.org/abs/2509.02208,,"v1 2025-09-02 'Baichuan-M2: Scaling Medical Capability with Large Verifier System'; family first available 2025-08-10; members: baichuan-m2-32b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,baichuan/Baichuan-M3,arxiv,https://arxiv.org/abs/2602.06570,,"v1 2026-02-06 'Baichuan-M3: Modeling Clinical Inquiry for Reliable Medical Decision-Making'; family first available 2026-01-13; members: baichuan-m3-235b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,bytedance/Dolphin-v2,arxiv,https://arxiv.org/abs/2602.05384,,"v1 2026-02-05 'Dolphin-v2: Universal Document Parsing via Scalable Anchor Prompting'; family first available 2025-12-01; members: dolphin-v2; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,bytedance/Sa2VA,arxiv,https://arxiv.org/abs/2501.04001,,"v1 2025-01-07 'Sa2VA: Marrying SAM2 with MLLM for Dense Grounded Understanding of Images and Videos'; family first available 2025-01-07; members: sa2va-1b, sa2va-26b, sa2va-4b, sa2va-8b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,bytedance/Stable-DiffCoder,arxiv,https://arxiv.org/abs/2601.15892,,"v1 2026-01-22 'Stable-DiffCoder: Pushing the Frontier of Code Diffusion Large Language Model'; family first available 2026-01-15; members: stable-diffcoder-8b-base, stable-diffcoder-8b-instruct; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,bytedance/UI-TARS,arxiv,https://arxiv.org/abs/2501.12326,,"v1 2025-01-21 'UI-TARS: Pioneering Automated GUI Interaction with Native Agents'; family first available 2025-01-20; members: ui-tars-2b-sft, ui-tars-72b-sft, ui-tars-7b-sft; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,cohere/aya-23,arxiv,https://arxiv.org/abs/2405.15032,,"v1 2024-05-23 'Aya 23: Open Weight Releases to Further Multilingual Progress'; family first available 2024-05-19; members: aya-23-35b, aya-23-8b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-Prover-V2,arxiv,https://arxiv.org/abs/2504.21801,,"v1 2025-04-30 'DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition'; family first available 2025-04-30; members: deepseek-prover-v2-671b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-V2,arxiv,https://arxiv.org/abs/2405.04434,,"v1 2024-05-07 'DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model'; family first available 2024-04-22; members: deepseek-coder-v2-instruct, deepseek-coder-v2-lite-base, deepseek-coder-v2-lite-instruct, deepseek-v2, deepseek-v2-chat, deepseek-v2-lite ...; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-V3.2,arxiv,https://arxiv.org/abs/2512.02556,,"v1 2025-12-02 'DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models'; family first available 2025-09-29; members: deepseek-v3-2, deepseek-v3-2-exp; add paper_published to the model the paper describes, or reject"
@@ -655,6 +661,7 @@ paper_lead,ledger,xiaomi/MiMo-Embodied,arxiv,https://arxiv.org/abs/2511.16518,,"
 paper_lead,ledger,xiaomi/mimo-v2.6,arxiv,https://arxiv.org/abs/2610.11959,,"v1 2026-10-08 'MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement'; family first available 2026-09-22; members: mimo-v2-6-flash, mimo-v2-6-pro; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,zhipu/GLM-4.5,arxiv,https://arxiv.org/abs/2508.06471,,"v1 2025-08-08 'GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models'; family first available 2025-07-28; members: glm-4-5; add paper_published to the model the paper describes, or reject"
 predecessor_lead,ledger,bfs-prover-v2-7b,ledger,bfs-prover-v1-7b,,"BFS-Prover-V1 (2025-02-23) -> BFS-Prover-V2 (2025-10-06); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,bienenelfe-1-1,ledger,bienenelfe-1,,"Bienenelfe-1 (2026-10-02) -> Bienenelfe-1.1 (2026-11-20); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,claude-fable-5-1,ledger,claude-fable-5,,"Claude Fable 5 (2026-06-07) -> claude-fable-5-1 (2026-09-01); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,claude-fable-5-2,ledger,claude-fable-5-1,,"claude-fable-5-1 (2026-09-01) -> Claude Fable 5.2 (2026-11-09); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,claude-mythos-5-2,ledger,claude-mythos-5,,"Claude Mythos 5 (2026-06-09) -> Claude Mythos 5.2 (2026-11-09); set predecessor_id / successor_id in models.csv, or reject"
@@ -752,6 +759,7 @@ predecessor_lead,ledger,minimax-m2,ledger,minimax-m1,,"MiniMax-M1 (2025-06-17) -
 predecessor_lead,ledger,minimax-m2-5,ledger,minimax-m2,,"MiniMax-M2 (2025-10-27) -> MiniMax-M2.5 (2026-02-12); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,minimax-m2-7,ledger,minimax-m2-5,,"MiniMax-M2.5 (2026-02-12) -> MiniMax-M2.7 (2026-03-18); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,minimax-m3,ledger,minimax-m2-7,,"MiniMax-M2.7 (2026-03-18) -> MiniMax-M3 (2026-06-01); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,minimax-m4,ledger,minimax-m3,,"MiniMax-M3 (2026-06-01) -> minimax-m4 (2026-12-03); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,muse-spark-1-2,ledger,muse-spark-1-1,,"Muse Spark 1.1 (2026-04-08) -> Muse Spark 1.2 (2026-08-05); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,muse-spark-1-3,ledger,muse-spark-1-2,,"Muse Spark 1.2 (2026-08-05) -> muse-spark-1.3 (2026-09-02); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,nex-n2-5-mini,ledger,nex-n2-mini,,"Nex-N2 (2026-06-04) -> nex-n2.5 (2026-09-08); set predecessor_id / successor_id in models.csv, or reject"
@@ -772,6 +780,7 @@ predecessor_lead,ledger,qwen3-8-27b,ledger,qwen3-6-27b,,"qwen3.6 (2026-04-22) ->
 predecessor_lead,ledger,qwen3-8-flash,ledger,qwen3-7-flash,,"Qwen3.7 (2026-07-15) -> qwen3.8 (2026-08-26); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen3-8-max,ledger,qwen3-7-max,,"Qwen3.7 (2026-05-21) -> qwen3.8 (2026-08-03); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen3-vl-2b-instruct,ledger,qwen2-vl-2b-instruct,,"Qwen2 (2024-08-28) -> Qwen3 (2025-10-19); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,qwen4-35b-a3b,ledger,qwen3-6-35b-a3b,,"qwen3.6 (2026-04-17) -> qwen4 (2026-12-03); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen4-max,ledger,qwen3-8-max,,"qwen3.8 (2026-08-03) -> qwen4 (2026-11-16); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,ring-2-6-1t,ledger,ring-2-5-1t,,"Ring-2.5 (2026-02-10) -> Ring-2.6 (2026-05-07); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,skywork-r1v3-38b,ledger,skywork-r1v2-38b,,"Skywork-R1V2 (2025-04-22) -> Skywork-R1V3 (2025-07-06); set predecessor_id / successor_id in models.csv, or reject"
