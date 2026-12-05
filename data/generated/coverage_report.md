@@ -9,32 +9,32 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2018; events: 3178
-- Models: curated 73, corroborated 720, single-source 1225
-- Event confidence: verified 1266, inferred 1906, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 460 of 1751
+- Models: 2027; events: 3197
+- Models: curated 73, corroborated 723, single-source 1231
+- Event confidence: verified 1272, inferred 1919, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 462 of 1759
 
 ## By organization
 
 | org | models | events | curated | corroborated | single-source | events verified |
 |---|---|---|---|---|---|---|
-| Alibaba | 92 | 209 | 2 | 71 | 19 | 51% |
-| OpenAI | 80 | 324 | 19 | 52 | 9 | 73% |
-| MBZUAI | 79 | 79 | 0 | 6 | 73 | 8% |
+| Alibaba | 93 | 210 | 2 | 71 | 20 | 51% |
+| OpenAI | 81 | 326 | 19 | 53 | 9 | 73% |
+| MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | ByteDance | 66 | 87 | 0 | 25 | 41 | 33% |
 | Marin | 66 | 66 | 0 | 0 | 66 | 0% |
-| Mistral | 66 | 129 | 4 | 32 | 30 | 40% |
+| Mistral | 66 | 131 | 4 | 32 | 30 | 40% |
 | Ant Group | 64 | 78 | 0 | 34 | 30 | 46% |
-| RWKV | 63 | 63 | 0 | 4 | 59 | 6% |
+| RWKV | 64 | 64 | 0 | 4 | 60 | 6% |
 | Google | 62 | 176 | 7 | 31 | 24 | 40% |
-| EleutherAI | 60 | 60 | 0 | 1 | 59 | 2% |
-| AI2 | 58 | 58 | 0 | 14 | 44 | 24% |
+| EleutherAI | 61 | 61 | 0 | 1 | 60 | 2% |
+| AI2 | 59 | 59 | 0 | 14 | 45 | 24% |
 | Meta | 58 | 126 | 4 | 29 | 25 | 36% |
-| Shanghai AI Lab | 52 | 52 | 0 | 13 | 39 | 25% |
+| Shanghai AI Lab | 53 | 53 | 0 | 13 | 40 | 25% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | DeepSeek | 48 | 109 | 3 | 28 | 17 | 52% |
 | Zhipu | 42 | 92 | 3 | 19 | 20 | 48% |
-| IBM | 40 | 45 | 0 | 4 | 36 | 9% |
+| IBM | 41 | 46 | 0 | 4 | 37 | 9% |
 | OpenBMB | 39 | 39 | 0 | 7 | 32 | 18% |
 | Cohere | 38 | 52 | 1 | 10 | 27 | 23% |
 | NVIDIA | 38 | 60 | 0 | 14 | 24 | 25% |
@@ -44,7 +44,7 @@ as settled.
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
 | Nous | 32 | 40 | 0 | 8 | 24 | 25% |
 | Arcee | 31 | 35 | 0 | 18 | 13 | 57% |
-| Anthropic | 29 | 168 | 25 | 1 | 3 | 71% |
+| Anthropic | 30 | 174 | 25 | 3 | 2 | 72% |
 | Stability | 28 | 28 | 0 | 9 | 19 | 32% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
 | Kakao | 24 | 24 | 0 | 3 | 21 | 12% |
@@ -84,13 +84,13 @@ as settled.
 | Prime Intellect | 7 | 7 | 0 | 4 | 3 | 57% |
 | NAVER | 6 | 6 | 0 | 3 | 3 | 50% |
 | Perceptron | 6 | 8 | 0 | 3 | 3 | 38% |
-| Perplexity | 6 | 11 | 0 | 5 | 1 | 45% |
+| Perplexity | 6 | 12 | 0 | 5 | 1 | 42% |
 | Poolside | 6 | 10 | 0 | 3 | 3 | 50% |
 | Sarvam | 6 | 6 | 0 | 0 | 6 | 0% |
 | Inception | 5 | 15 | 0 | 3 | 2 | 40% |
 | Thinking Machines | 5 | 15 | 0 | 4 | 1 | 40% |
 | Snowflake | 3 | 3 | 0 | 1 | 2 | 33% |
-| Reflection | 2 | 4 | 0 | 1 | 1 | 50% |
+| Reflection | 2 | 5 | 0 | 1 | 1 | 40% |
 | Reka | 2 | 6 | 0 | 2 | 0 | 33% |
 | Yandex | 2 | 2 | 0 | 0 | 2 | 0% |
 
@@ -98,11 +98,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1732 | 438 | 1293 | 1 |
-| platform_availability | 375 | 368 | 5 | 2 |
-| retired | 366 | 217 | 149 | 0 |
+| weights_released | 1741 | 438 | 1302 | 1 |
+| platform_availability | 379 | 372 | 5 | 2 |
+| retired | 370 | 218 | 152 | 0 |
 | api_ga | 280 | 65 | 214 | 1 |
-| announced | 277 | 55 | 221 | 1 |
+| announced | 279 | 56 | 222 | 1 |
 | system_card | 35 | 31 | 4 | 0 |
 | consumer_rollout | 34 | 23 | 11 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -116,18 +116,20 @@ as settled.
 
 ## Page-reading agent
 
-- Events it wrote: 61 (verified 11, single-source inferred 50)
-- Models no catalog has listed yet (withdrawn after 60 days unless one does): 18
+- Events it wrote: 61 (verified 12, single-source inferred 49)
+- Models no catalog has listed yet (withdrawn after 60 days unless one does): 17
 
-Declined in the 7 days to 2026-12-04, by reason:
+Declined in the 7 days to 2026-12-05, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 32 |
-| community_lead | 15 |
+| no_dated_event | 34 |
+| community_lead | 12 |
 | launch_event_required | 2 |
 | third_party_claim | 2 |
+| already_recorded | 1 |
 | malformed_candidate | 1 |
 | never_cataloged | 1 |
 | not_a_model | 1 |
 | validation_failed | 1 |
+| would_touch_verified | 1 |

@@ -22,6 +22,7 @@ catalog_unmapped_vendor,openrouter,particle-ai,ledger,,,e.g. particle-1; add to 
 catalog_unmapped_vendor,openrouter,radixark,ledger,,,e.g. daisyrose-27b; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 catalog_unmapped_vendor,openrouter,recursive,ledger,,,e.g. flint-v1-1; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 catalog_unmapped_vendor,openrouter,ricursiveai,ledger,,,e.g. ripple-65b-preview; add to orgs_seed.PROVIDER_TO_ORG or dismiss
+catalog_unmapped_vendor,openrouter,stealth,ledger,,,e.g. tinsel-alpha; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 fuzzy_match,epoch,allam-7b,ledger_cluster,allam-2-7b,94.1,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,claude-3-5-sonnet,ledger_cluster,claude-4-5-sonnet,94.1,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,claude-3-opus,ledger_cluster,claude-4-opus,92.3,92-97 band: confirm or reject before crosswalking
@@ -39,6 +40,8 @@ fuzzy_match,epoch,gemini-3-0-flash-lite,ledger_cluster,gemini-2-0-flash-lite,95.
 fuzzy_match,epoch,gemma-2-2b,ledger_cluster,gemma-2-27b-it,95.2,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,gemma-3-1b,ledger_cluster,gemma-3-12b-it,95.2,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,gemma-3n,ledger_cluster,gemma-3,93.3,92-97 band: confirm or reject before crosswalking
+fuzzy_match,epoch,gpt-5-4-cyber,ledger_cluster,gpt-5-6-cyber,92.3,92-97 band: confirm or reject before crosswalking
+fuzzy_match,epoch,gpt-5-5-cyber,ledger_cluster,gpt-5-6-cyber,92.3,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,gpt-5-5-instant,ledger_cluster,gpt-5-1-instant,93.3,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,gpt-realtime,ledger_cluster,gpt-realtime-2,92.3,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,granite-3-2-8b,ledger_cluster,granite-4-2-8b,92.9,92-97 band: confirm or reject before crosswalking
@@ -217,6 +220,7 @@ hf_unmapped_namespace,huggingface,farbodtavakkoli,,,,1 in-scope repos; add to pu
 hf_unmapped_namespace,huggingface,incoai,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,katuni4ka,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,kindlingai,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,lenalibon,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,litert-community,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,llamafactory,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,ornith-ai,,,,10 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -578,6 +582,7 @@ paper_lead,ledger,bytedance/Sa2VA,arxiv,https://arxiv.org/abs/2501.04001,,"v1 20
 paper_lead,ledger,bytedance/Stable-DiffCoder,arxiv,https://arxiv.org/abs/2601.15892,,"v1 2026-01-22 'Stable-DiffCoder: Pushing the Frontier of Code Diffusion Large Language Model'; family first available 2026-01-15; members: stable-diffcoder-8b-base, stable-diffcoder-8b-instruct; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,bytedance/UI-TARS,arxiv,https://arxiv.org/abs/2501.12326,,"v1 2025-01-21 'UI-TARS: Pioneering Automated GUI Interaction with Native Agents'; family first available 2025-01-20; members: ui-tars-2b-sft, ui-tars-72b-sft, ui-tars-7b-sft; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,cohere/aya-23,arxiv,https://arxiv.org/abs/2405.15032,,"v1 2024-05-23 'Aya 23: Open Weight Releases to Further Multilingual Progress'; family first available 2024-05-19; members: aya-23-35b, aya-23-8b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,deepseek/DeepSeek V4,arxiv,https://arxiv.org/abs/2606.19348,,"v1 2026-04-26 'DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence'; family first available 2026-07-31; members: deepseek-v4-flash, deepseek-v4-flash-0731; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-Prover-V2,arxiv,https://arxiv.org/abs/2504.21801,,"v1 2025-04-30 'DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition'; family first available 2025-04-30; members: deepseek-prover-v2-671b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-V2,arxiv,https://arxiv.org/abs/2405.04434,,"v1 2024-05-07 'DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model'; family first available 2024-04-22; members: deepseek-coder-v2-instruct, deepseek-coder-v2-lite-base, deepseek-coder-v2-lite-instruct, deepseek-v2, deepseek-v2-chat, deepseek-v2-lite ...; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-V3.2,arxiv,https://arxiv.org/abs/2512.02556,,"v1 2025-12-02 'DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models'; family first available 2025-09-29; members: deepseek-v3-2, deepseek-v3-2-exp; add paper_published to the model the paper describes, or reject"
@@ -664,7 +669,8 @@ predecessor_lead,ledger,bfs-prover-v2-7b,ledger,bfs-prover-v1-7b,,"BFS-Prover-V1
 predecessor_lead,ledger,bienenelfe-1-1,ledger,bienenelfe-1,,"Bienenelfe-1 (2026-10-02) -> Bienenelfe-1.1 (2026-11-20); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,claude-fable-5-1,ledger,claude-fable-5,,"Claude Fable 5 (2026-06-07) -> claude-fable-5-1 (2026-09-01); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,claude-fable-5-2,ledger,claude-fable-5-1,,"claude-fable-5-1 (2026-09-01) -> Claude Fable 5.2 (2026-11-09); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,claude-mythos-5-2,ledger,claude-mythos-5,,"Claude Mythos 5 (2026-06-09) -> Claude Mythos 5.2 (2026-11-09); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,claude-mythos-5-1,ledger,claude-mythos-5,,"Claude Mythos 5 (2026-06-09) -> claude-mythos-5.1 (2026-09-01); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,claude-mythos-5-2,ledger,claude-mythos-5-1,,"claude-mythos-5.1 (2026-09-01) -> Claude Mythos 5.2 (2026-11-09); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,deepseek-v3,ledger,deepseek-v2,,"DeepSeek-V2 (2024-04-22) -> DeepSeek-V3 (2024-12-26); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,deepseek-v3-2,ledger,deepseek-v3-1,,"DeepSeek-V3.1 (2025-08-21) -> DeepSeek-V3.2 (2025-12-01); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,deepseek-v4-1-flash,ledger,deepseek-v4-flash,,"DeepSeek V4 (2026-07-31) -> deepseek-v4.1 (2026-10-17); set predecessor_id / successor_id in models.csv, or reject"
@@ -780,7 +786,7 @@ predecessor_lead,ledger,qwen3-8-27b,ledger,qwen3-6-27b,,"qwen3.6 (2026-04-22) ->
 predecessor_lead,ledger,qwen3-8-flash,ledger,qwen3-7-flash,,"Qwen3.7 (2026-07-15) -> qwen3.8 (2026-08-26); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen3-8-max,ledger,qwen3-7-max,,"Qwen3.7 (2026-05-21) -> qwen3.8 (2026-08-03); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen3-vl-2b-instruct,ledger,qwen2-vl-2b-instruct,,"Qwen2 (2024-08-28) -> Qwen3 (2025-10-19); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,qwen4-35b-a3b,ledger,qwen3-6-35b-a3b,,"qwen3.6 (2026-04-17) -> qwen4 (2026-12-03); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,qwen4-35b-a3b,ledger,qwen3-6-35b-a3b,,"qwen3.6 (2026-04-17) -> qwen4 (2026-12-04); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen4-max,ledger,qwen3-8-max,,"qwen3.8 (2026-08-03) -> qwen4 (2026-11-16); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,ring-2-6-1t,ledger,ring-2-5-1t,,"Ring-2.5 (2026-02-10) -> Ring-2.6 (2026-05-07); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,skywork-r1v3-38b,ledger,skywork-r1v2-38b,,"Skywork-R1V2 (2025-04-22) -> Skywork-R1V3 (2025-07-06); set predecessor_id / successor_id in models.csv, or reject"
