@@ -53,7 +53,7 @@ deepseek-v4-flash,DeepSeek V4 Flash 0731,deepseek,open_weights,2026-07-31,2026-0
 deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,open_weights,2026-07-31,,,,,,2026-07-31,2026-11-01,,,
 deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision-exp,deepseek,open_weights,2026-08-21,,,,,,2026-08-23,2026-09-12,2026-09-13,23,
 deepseek-v4-pro,DeepSeek-V4-Pro,deepseek,open_weights,2026-08-13,2026-04-23,14,2026-07-24,2026-07-26,-18,2026-04-25,2026-11-01,,,
-devstral-2512,devstral-2512,mistral,open_weights,2025-12-09,,,,,,2025-12-10,2026-01-27,2026-01-28,50,
+devstral-2512,devstral-2512,mistral,open_weights,2025-12-09,,,,,,2025-12-10,2026-01-27,2026-01-28,50,2026-12-05
 dots-3-note-preview,dots-3-note-preview:free,rednote,api_only,2026-08-14,,,,,,2026-08-27,2026-11-01,,,2026-11-23
 ernie-4-5-vl-424b-a47b,ernie-4.5-vl-424b-a47b,baidu,open_weights,2025-06-28,,,,,,,,,,2026-10-08
 ernie-5-1,ERNIE 5.1,baidu,api_only,2026-05-10,2026-05-06,8,2026-09-13,2026-09-25,138,,,,,
@@ -105,8 +105,10 @@ glm-5-3-flashx,glm-5.3-flashx,zhipu,open_weights,2026-09-18,,,,,,2026-09-22,2026
 glm-5-4,GLM-5.4,zhipu,api_only,2026-11-23,2026-12-02,16,2026-12-04,,,,,,,
 glm-5-turbo,z-ai-glm-5-turbo,zhipu,open_weights,2026-03-16,,,,,,2026-03-16,2026-05-08,2026-05-09,54,
 glm-5v-turbo,glm-5v-turbo,zhipu,api_only,2026-04-01,2026-04-19,13,2026-07-21,2026-07-24,114,2026-04-05,2026-04-07,2026-04-08,7,
-gpt-3-5-turbo,GPT-3.5 Turbo,openai,api_only,2023-03-01,,,,,,2025-01-18,2025-03-01,2025-03-02,732,
+gpt-3-5-turbo,GPT-3.5 Turbo,openai,api_only,2023-03-01,,,,,,2025-01-18,2025-03-01,2025-03-02,732,2026-12-05
+gpt-3-5-turbo-16k,gpt-3.5-turbo-16k,openai,api_only,2023-08-28,,,,,,,,,,2026-12-05
 gpt-3-5-turbo-instruct,GPT-3.5 Turbo Instruct,openai,api_only,2023-09-21,,,,,,,,,,2026-10-24
+gpt-4,GPT-4,openai,api_only,2023-03-14,,,,,,,,,,2026-12-05
 gpt-4-1,GPT-4.1,openai,api_only,2025-04-14,2025-04-23,2,2026-03-19,2026-03-20,340,2025-04-14,2026-04-10,2026-04-11,362,
 gpt-4-1-mini,GPT-4.1 mini,openai,api_only,2025-04-14,2025-04-23,4,2026-01-09,2026-01-27,288,2025-04-14,2026-07-02,2026-07-03,445,
 gpt-4-1-nano,GPT-4.1 nano,openai,api_only,2025-04-14,2025-04-16,21,2025-06-11,2025-06-17,64,2025-04-14,2026-03-04,2026-03-05,325,
@@ -252,7 +254,8 @@ ministral-3b,Ministral 3B,mistral,api_only,2024-10-16,,,,,,2025-04-17,2025-09-18
 ministral-8b,Ministral 8B,mistral,open_weights,2024-10-16,2026-10-20,325,,2026-10-20,734,2025-01-01,2025-02-18,2025-02-19,126,
 ministral-8b-2512,ministral-8b-2512,mistral,open_weights,2025-12-02,,,,,,2026-02-23,2026-02-23,2026-02-24,84,
 mistral-7b-instruct-v0-2,Mistral-7B-Instruct-v0.2,mistral,open_weights,2023-12-11,2024-03-05,22,2024-03-27,2024-04-03,114,,,,,
-mistral-large-2407,mistral-large-2407,mistral,open_weights,2024-07-24,2024-08-05,9,2025-02-06,2025-02-09,200,2025-07-11,2025-07-11,2025-07-12,353,
+mistral-large,Mistral Large,mistral,api_only,2024-02-26,,,,,,,,,,2026-12-05
+mistral-large-2407,mistral-large-2407,mistral,open_weights,2024-07-24,2024-08-05,9,2025-02-06,2025-02-09,200,2025-07-11,2025-07-11,2025-07-12,353,2026-12-05
 mistral-large-2512,mistral-large-2512,mistral,open_weights,2025-12-02,,,,,,2026-01-30,2026-01-31,2026-02-01,61,
 mistral-large-3,Mistral Large 3,mistral,open_weights,2025-12-02,2025-12-01,9,2026-03-11,2026-03-12,100,,,,,
 mistral-large-4,Mistral Large 4,mistral,api_only,,2026-10-08,42,,2026-10-08,,,,,,
@@ -262,11 +265,12 @@ mistral-medium-3,Mistral Medium 3,mistral,api_only,2025-05-07,2026-10-19,117,,20
 mistral-medium-3-1,Mistral Medium 3.1,mistral,api_only,2025-08-12,2026-10-19,107,,2026-10-19,433,,,,,2026-11-23
 mistral-medium-3-5,Mistral Medium 3.5,mistral,open_weights,2026-04-28,2026-06-03,49,,2026-06-03,36,2026-05-22,2026-05-25,2026-05-26,28,
 mistral-nemo,Mistral NeMo,mistral,open_weights,2024-07-18,,,,,,2025-01-01,2026-11-01,,,
+mistral-saba,Mistral Saba,mistral,open_weights,2025-02-17,,,,,,,,,,2026-12-05
 mistral-small-24b-instruct-2501,mistral-small-24b-instruct-2501,mistral,open_weights,2025-01-30,2025-02-11,51,,2025-02-11,12,2025-01-31,2025-12-01,2025-12-02,306,
 mistral-small-3-1-24b-instruct,mistral-small-3.1-24b-instruct,mistral,open_weights,2025-03-17,2026-10-19,125,,2026-10-19,581,2025-03-18,2025-08-02,2025-08-03,139,
 mistral-small-3-2,Mistral Small 3.2,mistral,open_weights,2025-06-20,2026-10-19,121,,2026-10-19,486,,,,,
 mistral-small-3-2-24b-instruct,mistral-small-3.2-24b-instruct,mistral,open_weights,2025-06-20,,,,,,2025-06-26,2026-04-12,2026-04-13,297,
-mixtral-8x22b-instruct,Mixtral 8x22B,mistral,open_weights,2024-04-17,,,,,,2025-01-11,2025-01-22,2025-01-23,281,
+mixtral-8x22b-instruct,Mixtral 8x22B,mistral,open_weights,2024-04-17,,,,,,2025-01-11,2025-01-22,2025-01-23,281,2026-12-05
 mixtral-8x7b-instruct,Mixtral 8x7B Instruct,mistral,open_weights,,,,,,,2025-01-01,2025-06-17,2025-06-18,,
 molmo-72b,Molmo-72B-0924,allenai,open_weights,2024-09-25,2024-11-04,12,2025-05-06,2025-05-11,228,,,,,
 molmo-7b-d,Molmo-7B-D-0924,allenai,open_weights,2024-09-25,2024-11-04,22,2025-02-06,2025-02-09,137,,,,,

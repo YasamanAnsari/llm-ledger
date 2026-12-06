@@ -9,25 +9,25 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2027; events: 3197
-- Models: curated 73, corroborated 723, single-source 1231
-- Event confidence: verified 1272, inferred 1919, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 462 of 1759
+- Models: 2031; events: 3201
+- Models: curated 73, corroborated 725, single-source 1233
+- Event confidence: verified 1274, inferred 1921, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 462 of 1763
 
 ## By organization
 
 | org | models | events | curated | corroborated | single-source | events verified |
 |---|---|---|---|---|---|---|
-| Alibaba | 93 | 210 | 2 | 71 | 20 | 51% |
+| Alibaba | 93 | 210 | 2 | 72 | 19 | 51% |
 | OpenAI | 81 | 326 | 19 | 53 | 9 | 73% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
-| ByteDance | 66 | 87 | 0 | 25 | 41 | 33% |
-| Marin | 66 | 66 | 0 | 0 | 66 | 0% |
+| ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
+| Marin | 67 | 67 | 0 | 0 | 67 | 0% |
 | Mistral | 66 | 131 | 4 | 32 | 30 | 40% |
 | Ant Group | 64 | 78 | 0 | 34 | 30 | 46% |
 | RWKV | 64 | 64 | 0 | 4 | 60 | 6% |
+| EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
 | Google | 62 | 176 | 7 | 31 | 24 | 40% |
-| EleutherAI | 61 | 61 | 0 | 1 | 60 | 2% |
 | AI2 | 59 | 59 | 0 | 14 | 45 | 24% |
 | Meta | 58 | 126 | 4 | 29 | 25 | 36% |
 | Shanghai AI Lab | 53 | 53 | 0 | 13 | 40 | 25% |
@@ -35,14 +35,14 @@ as settled.
 | DeepSeek | 48 | 109 | 3 | 28 | 17 | 52% |
 | Zhipu | 42 | 92 | 3 | 19 | 20 | 48% |
 | IBM | 41 | 46 | 0 | 4 | 37 | 9% |
-| OpenBMB | 39 | 39 | 0 | 7 | 32 | 18% |
+| OpenBMB | 40 | 40 | 0 | 7 | 33 | 18% |
 | Cohere | 38 | 52 | 1 | 10 | 27 | 23% |
 | NVIDIA | 38 | 60 | 0 | 14 | 24 | 25% |
 | Tencent | 37 | 49 | 1 | 16 | 20 | 43% |
 | Liquid AI | 35 | 40 | 0 | 25 | 10 | 68% |
 | Salesforce | 35 | 35 | 0 | 6 | 29 | 17% |
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
-| Nous | 32 | 40 | 0 | 8 | 24 | 25% |
+| Nous | 32 | 40 | 0 | 9 | 23 | 28% |
 | Arcee | 31 | 35 | 0 | 18 | 13 | 57% |
 | Anthropic | 30 | 174 | 25 | 3 | 2 | 72% |
 | Stability | 28 | 28 | 0 | 9 | 19 | 32% |
@@ -98,7 +98,7 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1741 | 438 | 1302 | 1 |
+| weights_released | 1745 | 440 | 1304 | 1 |
 | platform_availability | 379 | 372 | 5 | 2 |
 | retired | 370 | 218 | 152 | 0 |
 | api_ga | 280 | 65 | 214 | 1 |
@@ -119,12 +119,12 @@ as settled.
 - Events it wrote: 61 (verified 12, single-source inferred 49)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 17
 
-Declined in the 7 days to 2026-12-05, by reason:
+Declined in the 7 days to 2026-12-06, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 34 |
-| community_lead | 12 |
+| no_dated_event | 35 |
+| community_lead | 13 |
 | launch_event_required | 2 |
 | third_party_claim | 2 |
 | already_recorded | 1 |

@@ -25,6 +25,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-11-18,consumer_rollout,inferred,gemini-4-live-translate,Gemini 4 Live Translate,google,Gemini 4 Live Translate,,llm,api_only,
 2026-11-18,api_ga,inferred,gemini-4-neon,gemini-4-neon,google,gemini-4-neon,,vlm,api_only,proprietary
 2026-11-18,weights_released,inferred,gigachat4-708b-a41b-base,GigaChat4-708B-A41B-base,sber,GigaChat4,base,llm,open_weights,osi_approved
+2026-11-18,weights_released,inferred,minicpm5-15b-a2-5b,MiniCPM5-15B-A2.5B,openbmb,MiniCPM5-A2.5B,,llm,open_weights,osi_approved
 2026-11-18,weights_released,inferred,tml-d24-varloop-research,TML-d24-varloop-research,thinking-machines,TML-d24-varloop-research,,vlm,open_weights,osi_approved
 2026-11-18,weights_released,inferred,wemm-ecom-35b-a3b,WeMM-Ecom-35B-A3B,tencent,WeMM-Ecom,,vlm,open_weights,osi_approved
 2026-11-17,api_ga,inferred,gpt-6-2-astra,GPT-6.2 Astra,openai,GPT-6.2 Astra,,vlm,api_only,proprietary
@@ -346,6 +347,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-06-16,weights_released,verified,glm-5-2,GLM-5.2,zhipu,GLM-5,base,llm,open_weights,osi_approved
 2026-06-16,weights_released,inferred,lfm2-5-230m-base,LFM2.5-230M-Base,liquid-ai,LFM2.5,base,llm,open_weights,
 2026-06-15,api_ga,inferred,fugu-ultra,fugu-ultra,sakana,fugu,,vlm,api_only,proprietary
+2026-06-15,weights_released,inferred,sa2va-llava-1-5-7b,Sa2VA-LLaVA-1.5-7B,bytedance,Sa2VA-LLaVA-1.5,,vlm,open_weights,osi_approved
 2026-06-12,weights_released,verified,kimi-k2-7-code,Kimi K2.7 Code,moonshot,Kimi K2.7,coder,vlm,open_weights,
 2026-06-12,weights_released,inferred,plamo-3-nict-2604-31b-base,plamo-3-nict-2604-31b-base,pfn,plamo-3-nict,base,llm,open_weights,
 2026-06-12,weights_released,verified,vista-9b,VISTA-9B,ant-group,VISTA,,vlm,open_weights,osi_approved
@@ -420,6 +422,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-05-05,weights_released,inferred,delphi-2e20-4-3bparams-6-6btokens,delphi-2e20-4.3Bparams-6.6Btokens,marin,delphi-2e20-4.3Bparams-6.6Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-6-7bparams-4-2btokens,delphi-2e20-6.7Bparams-4.2Btokens,marin,delphi-2e20-6.7Bparams-4.2Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-669mparams-46-7btokens,delphi-2e20-669Mparams-46.7Btokens,marin,delphi-2e20-669Mparams-46.7Btokens,,llm,open_weights,osi_approved
+2026-05-05,weights_released,inferred,delphi-2e20-8-1bparams-3-5btokens,delphi-2e20-8.1Bparams-3.5Btokens,marin,delphi-2e20-8.1Bparams-3.5Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-998mparams-29-9btokens,delphi-2e20-998Mparams-29.9Btokens,marin,delphi-2e20-998Mparams-29.9Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-3e18-157mparams-4-3btokens,delphi-3e18-157Mparams-4.3Btokens,marin,delphi-3e18-157Mparams-4.3Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-3e18-210mparams-3btokens,delphi-3e18-210Mparams-3Btokens,marin,delphi-3e18-210Mparams-3Btokens,,llm,open_weights,osi_approved
@@ -1184,7 +1187,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2025-04-28,weights_released,verified,qwen3-30b-a3b,Qwen3-30B-A3B,alibaba,Qwen3,,llm,open_weights,osi_approved
 2025-04-28,weights_released,verified,qwen3-32b,Qwen3-32B,alibaba,Qwen3,,llm,open_weights,osi_approved
 2025-04-28,weights_released,verified,qwen3-4b-base,Qwen3-4B-Base,alibaba,Qwen3,base,llm,open_weights,osi_approved
-2025-04-28,weights_released,inferred,qwen3-8b-base,Qwen3-8B-Base,alibaba,Qwen3,base,llm,open_weights,osi_approved
+2025-04-28,weights_released,verified,qwen3-8b-base,Qwen3-8B-Base,alibaba,Qwen3,base,llm,open_weights,osi_approved
 2025-04-27,weights_released,verified,qwen3-0-6b,Qwen3-0.6B,alibaba,Qwen3,,llm,open_weights,osi_approved
 2025-04-27,weights_released,verified,qwen3-1-7b,Qwen3-1.7B,alibaba,Qwen3,,llm,open_weights,osi_approved
 2025-04-27,weights_released,inferred,seed-coder-8b-base,Seed-Coder-8B-Base,bytedance,Seed,coder,llm,open_weights,osi_approved
@@ -1757,6 +1760,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2023-12-19,weights_released,inferred,nekomata-7b,nekomata-7b,rinna,nekomata,,llm,open_weights,
 2023-12-19,weights_released,inferred,nekomata-7b-instruction,nekomata-7b-instruction,rinna,nekomata,instruct,llm,open_weights,
 2023-12-18,weights_released,inferred,pythia-14m-seed3,pythia-14m-seed3,eleutherai,pythia-seed3,,llm,open_weights,osi_approved
+2023-12-18,weights_released,inferred,pythia-14m-seed4,pythia-14m-seed4,eleutherai,pythia-seed4,,llm,open_weights,osi_approved
 2023-12-16,weights_released,inferred,cogagent-vqa,cogagent-vqa-hf,zhipu,cogagent-vqa,,llm,open_weights,osi_approved
 2023-12-13,weights_released,verified,phi-2,phi-2,microsoft,phi-2,,llm,open_weights,osi_approved
 2023-12-13,weights_released,inferred,pythia-14m-seed1,pythia-14m-seed1,eleutherai,pythia-seed1,,llm,open_weights,osi_approved
@@ -1784,7 +1788,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2023-11-15,weights_released,inferred,pythia-70m-seed4,pythia-70m-seed4,eleutherai,pythia-seed4,,llm,open_weights,osi_approved
 2023-11-15,weights_released,inferred,rwkv-5-world-3b,rwkv-5-world-3b,rwkv,rwkv-5-world,,llm,open_weights,
 2023-11-14,weights_released,inferred,pythia-70m-seed3,pythia-70m-seed3,eleutherai,pythia-seed3,,llm,open_weights,osi_approved
-2023-11-13,weights_released,inferred,nous-capybara-34b,Nous-Capybara-34B,nous-research,Nous-Capybara,,llm,open_weights,osi_approved
+2023-11-13,weights_released,verified,nous-capybara-34b,Nous-Capybara-34B,nous-research,Nous-Capybara,,llm,open_weights,osi_approved
 2023-11-13,weights_released,inferred,pythia-70m-seed2,pythia-70m-seed2,eleutherai,pythia-seed2,,llm,open_weights,osi_approved
 2023-11-13,weights_released,inferred,tulu-2-7b,tulu-2-7b,allenai,tulu-2,,llm,open_weights,open_weights_restricted
 2023-11-08,weights_released,inferred,pythia-160m-seed4,pythia-160m-seed4,eleutherai,pythia-seed4,,llm,open_weights,osi_approved

@@ -773,6 +773,7 @@ delphi-2e20-3-4bparams-8-3btokens,huggingface,marin-community/delphi-2e20-3.4Bpa
 delphi-2e20-4-3bparams-6-6btokens,huggingface,marin-community/delphi-2e20-4.3Bparams-6.6Btokens
 delphi-2e20-6-7bparams-4-2btokens,huggingface,marin-community/delphi-2e20-6.7Bparams-4.2Btokens
 delphi-2e20-669mparams-46-7btokens,huggingface,marin-community/delphi-2e20-669Mparams-46.7Btokens
+delphi-2e20-8-1bparams-3-5btokens,huggingface,marin-community/delphi-2e20-8.1Bparams-3.5Btokens
 delphi-2e20-998mparams-29-9btokens,huggingface,marin-community/delphi-2e20-998Mparams-29.9Btokens
 delphi-3e18-157mparams-4-3btokens,huggingface,marin-community/delphi-3e18-157Mparams-4.3Btokens
 delphi-3e18-210mparams-3btokens,huggingface,marin-community/delphi-3e18-210Mparams-3Btokens
@@ -1466,6 +1467,7 @@ glm-5-3-flash,models_dev,venice/z-ai-glm-5-3-flash
 glm-5-3-flash,openalex,W7130402983
 glm-5-3-flash,openrouter,z-ai/glm-5.3-flash
 glm-5-3-flash,semantic_scholar,e0db747ad65d72559e583ff92f729d68949e9daf
+glm-5-3-flashx,models_dev,alibaba-cn/ZHIPU/GLM-5.3-FlashX
 glm-5-3-flashx,models_dev,commandcode/z-ai/glm-5.3-flashx
 glm-5-3-flashx,models_dev,vercel/zai/glm-5.3-flashx
 glm-5-3-flashx,openrouter,z-ai/glm-5.3-flashx
@@ -1477,6 +1479,7 @@ glm-5-3-prime,models_dev,kilo/z-ai/glm-5.3-prime
 glm-5-3-prime,openrouter,z-ai/glm-5.3-prime
 glm-5-4,epoch,GLM-5.4
 glm-5-4,models_dev,alibaba-cn/ZHIPU/GLM-5.4
+glm-5-4,models_dev,alibaba/glm-5.4
 glm-5-4,models_dev,baseten/zai-org/GLM-5.4
 glm-5-4,openrouter,z-ai/glm-5.4
 glm-5-turbo,models_dev,302ai/glm-5-turbo
@@ -3067,6 +3070,7 @@ minicpm4-8b,huggingface,openbmb/MiniCPM4-8B
 minicpm4-8b,openalex,W4417136227
 minicpm4-8b,semantic_scholar,77572987c6a9b72d0b61e7b01f4c28727a78113e
 minicpm4-mcp,huggingface,openbmb/MiniCPM4-MCP
+minicpm5-15b-a2-5b,huggingface,openbmb/MiniCPM5-15B-A2.5B
 minicpm5-1b,huggingface,openbmb/MiniCPM5-1B
 minicpm5-1b-base,huggingface,openbmb/MiniCPM5-1B-Base
 minicpm5-1b-sft,huggingface,openbmb/MiniCPM5-1B-SFT
@@ -3132,6 +3136,7 @@ minimax-m3-1-flash,openalex,W7164548514
 minimax-m3-1-flash,openrouter,minimax/minimax-m3.1-flash
 minimax-m3-1-flash,openrouter,minimax/minimax-m3.1-flash:free
 minimax-m3-1-flash,semantic_scholar,f67a29537aa3f04aae5aac40f6b4e02972b4be27
+minimax-m4,models_dev,alibaba-cn/MiniMax/MiniMax-M4
 minimax-m4,models_dev,concentrate/minimax-m4
 minimax-m4,openrouter,minimax/minimax-m4
 minimax-text-01,epoch,MiniMax-Text-01
@@ -3858,6 +3863,7 @@ pythia-14m-seed1,openalex,W4415098724
 pythia-14m-seed1,semantic_scholar,843a3924de7a24689bc080362e9ddd610fd25507
 pythia-14m-seed2,huggingface,EleutherAI/pythia-14m-seed2
 pythia-14m-seed3,huggingface,EleutherAI/pythia-14m-seed3
+pythia-14m-seed4,huggingface,EleutherAI/pythia-14m-seed4
 pythia-14m-seed5,huggingface,EleutherAI/pythia-14m-seed5
 pythia-14m-seed6,huggingface,EleutherAI/pythia-14m-seed6
 pythia-14m-seed6,openalex,W4415098724
@@ -4482,6 +4488,7 @@ sa2va-internvl3-2b,huggingface,ByteDance/Sa2VA-InternVL3-2B
 sa2va-internvl3-2b,semantic_scholar,9008b6df6ad1fbf93406911de8d6f233795d5e31
 sa2va-internvl3-8b,huggingface,ByteDance/Sa2VA-InternVL3-8B
 sa2va-internvl3-8b,semantic_scholar,9008b6df6ad1fbf93406911de8d6f233795d5e31
+sa2va-llava-1-5-7b,huggingface,ByteDance/Sa2VA-LLaVA-1.5-7B
 sa2va-qwen2-5-vl-3b,huggingface,ByteDance/Sa2VA-Qwen2_5-VL-3B
 sa2va-qwen2-5-vl-3b,semantic_scholar,9008b6df6ad1fbf93406911de8d6f233795d5e31
 sa2va-qwen2-5-vl-7b,huggingface,ByteDance/Sa2VA-Qwen2_5-VL-7B

@@ -228,7 +228,7 @@ hf_unmapped_namespace,huggingface,peft-internal-testing,,,,1 in-scope repos; add
 hf_unmapped_namespace,huggingface,prem-research,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,roneneldan,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,trl-internal-testing,,,,7 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,trl-internal-testing,,,,6 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,unsloth,,,,3 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 lifecycle_ambiguous,litellm,azure_ai/DeepSeek-V4-Flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,azure_ai/deepseek-v4.1-flash-1017,ledger,crosswalk:deepseek-v4-1-flash-1017|name:deepseek-v4-1-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
@@ -246,7 +246,7 @@ md_no_consensus,models_dev,apertus-70b,ledger,apertus-70b,,resellers disagree: i
 md_no_consensus,models_dev,deepseek-ai/DeepSeek-V3.1-Terminus:thinking,ledger,deepseek-v3-1-terminus,,resellers disagree: alibaba-cn:2025-09-22|helicone:2025-09-22|kilo:2025-09-22|nano-gpt:2024-01-01|nano-gpt:2025-08-02|openrouter:2025-09-22|siliconflow:2025-09-29|siliconflow-cn:2025-09-29
 md_no_consensus,models_dev,deepseek-ai/deepseek-v3.2-exp,ledger,deepseek-v3-2-exp,,resellers disagree: kilo:2025-09-29|meganova:2025-10-10|nano-gpt:2024-01-01|openrouter:2025-09-29|siliconflow:2025-10-10
 md_no_consensus,models_dev,deepseek/deepseek-v3,ledger,deepseek-v3,,resellers disagree: alibaba-cn:2025-03-24|anonrouter:2024-12-26|crusoe:2025-03-24|deepinfra:2024-12-26|drun:2024-12-26|edenai:2024-12-26|edenai:2025-03-24|helicone:2024-12-26|huggingface:2024-12-26|meganova:2025-03-24|merge-gateway:2024-12-26|nano-gpt:2025-03-24|qiniu-ai:2024-12-26|siliconflow:2025-03-24|siliconflow-cn:2025-03-24|submodel:2025-03-24
-md_no_consensus,models_dev,gpt-3.5-turbo,ledger,gpt-3-5-turbo,,resellers disagree: azure:2023-11-06|azure:2024-01-25|azure-cognitive-services:2023-11-06|azure-cognitive-services:2024-01-25|edenai:2023-03-01|kilo:2024-01-25|merge-gateway:2023-03-01|openrouter:2024-01-25|orcarouter:2023-03-01|poe:2023-03-01
+md_no_consensus,models_dev,gpt-3.5-turbo,ledger,gpt-3-5-turbo,,resellers disagree: azure:2023-11-06|azure:2024-01-25|azure-cognitive-services:2023-11-06|azure-cognitive-services:2024-01-25|edenai:2023-03-01|merge-gateway:2023-03-01|orcarouter:2023-03-01|poe:2023-03-01
 md_no_consensus,models_dev,grok-3,ledger,grok-3,,resellers disagree: helicone:2024-06-01|poe:2025-04-11
 md_no_consensus,models_dev,grok-3-mini,ledger,grok-3-mini,,resellers disagree: helicone:2024-06-01|poe:2025-04-11
 md_no_consensus,models_dev,grok-4,ledger,grok-4,,resellers disagree: helicone:2024-07-09|jiekou:2026-01|llmgateway:2025-07-09|llmgateway-providers:2025-07-09|poe:2025-07-10
