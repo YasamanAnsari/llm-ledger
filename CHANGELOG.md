@@ -809,3 +809,10 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 - `claude-sonnet-4-5-retired-1` 2026-11-30 verified (vendor_changelog; evidence: "Claude Sonnet 4.5 is now retired Requests to Claude Sonnet 4.5 on the Claude API now return an error."; agrees: litellm (claude-sonnet-4-5, claude-so)
 - `claude-sonnet-4-6-deprecation_announced-1` 2026-11-24 inferred (vendor_changelog; evidence: "Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.")
 - withdrew `rerank-v3-5`: only the agent's single-page reading since 2026-10-05; no catalog listed it in 60 days
+
+## 2026-12-07
+
+- new model `cohere-transcribe-2`
+- new model `transcribe-2-nano`
+- `cohere-transcribe-2-announced-1` 2026-12-07 inferred (vendor_blog; evidence: "Today, we’re releasing Cohere Transcribe 2 and Transcribe 2 Nano , two open-weight models that set a new standard for transcription accuracy and effi)
+- `transcribe-2-nano-announced-1` 2026-12-07 inferred (vendor_blog; evidence: "Today, we’re releasing Cohere Transcribe 2 and Transcribe 2 Nano , two open-weight models that set a new standard for transcription accuracy and effi)

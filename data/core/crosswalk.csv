@@ -262,6 +262,7 @@ bloomz-mt,semantic_scholar,44087314eec67a06bc68625cb8cb2fda29c3b8aa
 bloomz-p3,huggingface,bigscience/bloomz-p3
 bloomz-p3,openalex,W4308244210
 bloomz-p3,semantic_scholar,44087314eec67a06bc68625cb8cb2fda29c3b8aa
+bolmo-1b,huggingface,allenai/Bolmo-1B
 bolmo-1b-stage1,huggingface,allenai/Bolmo-1B-Stage1
 c4ai-command-a-03-2025,huggingface,CohereLabs/c4ai-command-a-03-2025
 c4ai-command-a-03-2025,openalex,W4417228580
@@ -780,6 +781,7 @@ delphi-1e21-3-4bparams-46-3btokens-seed42,huggingface,marin-community/delphi-1e2
 delphi-1e21-3-4bparams-46-3btokens-seed62746,huggingface,marin-community/delphi-1e21-3.4Bparams-46.3Btokens-seed62746
 delphi-1e22-9-7bparams-160btokens,huggingface,marin-community/delphi-1e22-9.7Bparams-160Btokens
 delphi-1e22-9-7bparams-160btokens-seed42,huggingface,marin-community/delphi-1e22-9.7Bparams-160Btokens-seed42
+delphi-1e22-9-7bparams-160btokens-seed62746,huggingface,marin-community/delphi-1e22-9.7Bparams-160Btokens-seed62746
 delphi-1e23-25bparams-628btokens,huggingface,marin-community/delphi-1e23-25Bparams-628Btokens
 delphi-2e19-1-2bparams-2-5btokens,huggingface,marin-community/delphi-2e19-1.2Bparams-2.5Btokens
 delphi-2e19-157mparams-25-8btokens,huggingface,marin-community/delphi-2e19-157Mparams-25.8Btokens
@@ -819,6 +821,7 @@ delphi-3e20-447mparams-122btokens,huggingface,marin-community/delphi-3e20-447Mpa
 delphi-3e20-5-3bparams-8-8btokens,huggingface,marin-community/delphi-3e20-5.3Bparams-8.8Btokens
 delphi-3e20-6-7bparams-7btokens,huggingface,marin-community/delphi-3e20-6.7Bparams-7Btokens
 delphi-3e20-669mparams-77-9btokens,huggingface,marin-community/delphi-3e20-669Mparams-77.9Btokens
+delphi-3e20-8-1bparams-5-8btokens,huggingface,marin-community/delphi-3e20-8.1Bparams-5.8Btokens
 delphi-3e20-998mparams-49-8btokens,huggingface,marin-community/delphi-3e20-998Mparams-49.8Btokens
 delphi-9e18-1-2bparams-1-3btokens,huggingface,marin-community/delphi-9e18-1.2Bparams-1.3Btokens
 delphi-9e18-157mparams-12-9btokens,huggingface,marin-community/delphi-9e18-157Mparams-12.9Btokens
@@ -833,10 +836,12 @@ delphi-9e18-998mparams-1-5btokens,huggingface,marin-community/delphi-9e18-998Mpa
 delphi-9e19-1-4bparams-10-6btokens,huggingface,marin-community/delphi-9e19-1.4Bparams-10.6Btokens
 delphi-9e19-1-9bparams-7-4btokens,huggingface,marin-community/delphi-9e19-1.9Bparams-7.4Btokens
 delphi-9e19-11-8bparams-1-2btokens,huggingface,marin-community/delphi-9e19-11.8Bparams-1.2Btokens
+delphi-9e19-2-5bparams-5-6btokens,huggingface,marin-community/delphi-9e19-2.5Bparams-5.6Btokens
 delphi-9e19-273mparams-66-8btokens,huggingface,marin-community/delphi-9e19-273Mparams-66.8Btokens
 delphi-9e19-4-3bparams-3-3btokens,huggingface,marin-community/delphi-9e19-4.3Bparams-3.3Btokens
 delphi-9e19-447mparams-36-7btokens,huggingface,marin-community/delphi-9e19-447Mparams-36.7Btokens
 delphi-9e19-5-3bparams-2-6btokens,huggingface,marin-community/delphi-9e19-5.3Bparams-2.6Btokens
+delphi-9e19-669mparams-23-4btokens,huggingface,marin-community/delphi-9e19-669Mparams-23.4Btokens
 delphi-9e19-8-1bparams-1-7btokens,huggingface,marin-community/delphi-9e19-8.1Bparams-1.7Btokens
 delphi-9e19-998mparams-14-9btokens,huggingface,marin-community/delphi-9e19-998Mparams-14.9Btokens
 devstral-2512,huggingface,mistralai/Devstral-2-123B-Instruct-2512
@@ -966,7 +971,9 @@ ernie-5-5-flash-base,huggingface,baidu/ERNIE-5.5-Flash-Base-BF16
 ernie-5-5-flash-preview,huggingface,baidu/ERNIE-5.5-Flash-Preview
 ernie-5-5-flash-preview,huggingface,baidu/ERNIE-5.5-Flash-Preview-BF16
 ernie-5-5-flash-preview,huggingface,baidu/ERNIE-5.5-Flash-Preview-FP8
+ernie-5-5-flash-preview,models_dev,kilo/baidu/ernie-5.5-flash-preview
 ernie-5-5-flash-preview,models_dev,kilo/baidu/ernie-5.5-flash-preview:free
+ernie-5-5-flash-preview,openrouter,baidu/ernie-5.5-flash-preview
 ernie-5-5-flash-preview,openrouter,baidu/ernie-5.5-flash-preview:free
 ernie-light-dt-1-0-intl,models_dev,kilo/baidu/ernie-light-dt-1.0-intl
 ernie-light-dt-1-0-intl,openrouter,baidu/ernie-light-dt-1.0-intl
@@ -1275,6 +1282,7 @@ gemma-3-12b-it,models_dev,aimlapi/google/gemma-3-12b-it
 gemma-3-12b-it,models_dev,helicone/gemma-3-12b-it
 gemma-3-12b-it,models_dev,nano-gpt/unsloth/gemma-3-12b-it
 gemma-3-12b-it,openrouter,google/gemma-3-12b-it
+gemma-3-12b-it-qat-q4-0-unquantized,huggingface,google/gemma-3-12b-it-qat-q4_0-unquantized
 gemma-3-12b-pt,huggingface,google/gemma-3-12b-pt
 gemma-3-1b-it,huggingface,google/gemma-3-1b-it
 gemma-3-1b-pt,huggingface,google/gemma-3-1b-pt
@@ -2595,6 +2603,7 @@ lfm2-vl-450m,huggingface,LiquidAI/LFM2-VL-450M
 lfm2-vl-450m,openalex,W4416982472
 lfm2-vl-450m,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
 lfm3-1-7b,huggingface,LiquidAI/LFM3-1.7B
+lfm3-1-7b,models_dev,huggingface/LiquidAI/LFM3-1.7B
 lfm3-1-7b,models_dev,kilo/liquid/lfm-3-1.7b
 lfm3-1-7b,openrouter,liquid/lfm-3-1.7b
 lfm3-1-7b-base,huggingface,LiquidAI/LFM3-1.7B-Base
@@ -3145,6 +3154,7 @@ minicpm4-8b,openalex,W4417136227
 minicpm4-8b,semantic_scholar,77572987c6a9b72d0b61e7b01f4c28727a78113e
 minicpm4-mcp,huggingface,openbmb/MiniCPM4-MCP
 minicpm5-15b-a2-5b,huggingface,openbmb/MiniCPM5-15B-A2.5B
+minicpm5-15b-a2-5b-dspark,huggingface,openbmb/MiniCPM5-15B-A2.5B-DSpark
 minicpm5-1b,huggingface,openbmb/MiniCPM5-1B
 minicpm5-1b-base,huggingface,openbmb/MiniCPM5-1B-Base
 minicpm5-1b-sft,huggingface,openbmb/MiniCPM5-1B-SFT
@@ -3387,6 +3397,7 @@ mixtral-8x22b-instruct,epoch,Mixtral 8x22B
 mixtral-8x22b-instruct,huggingface,mistralai/Mixtral-8x22B-Instruct-v0.1
 mixtral-8x22b-instruct,models_dev,aimlapi/mistralai/mixtral-8x22b-instruct
 mixtral-8x22b-instruct,models_dev,kilo/mistralai/mixtral-8x22b-instruct
+mixtral-8x22b-instruct,models_dev,prime/mistralai/mixtral-8x22b-instruct
 mixtral-8x22b-instruct,openrouter,mistralai/mixtral-8x22b-instruct
 mixtral-8x22b-v0-1,huggingface,mistralai/Mixtral-8x22B-v0.1
 mixtral-8x7b-instruct,epoch,Mixtral 8x7B

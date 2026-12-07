@@ -85,7 +85,9 @@ gemma-2-9b-it,gemma-2-9b-it,google,open_weights,2024-06-24,2024-06-29,16,2024-09
 gemma-3-12b-it,Gemma 3 12B,google,open_weights,2025-03-12,2025-05-05,17,2025-07-07,2025-07-15,125,2025-05-19,2026-02-02,2026-02-03,328,
 gemma-3-27b-it,Gemma 3 27B,google,open_weights,2025-03-12,2025-03-11,6,2025-11-09,2025-11-16,249,2025-03-13,2026-06-28,2026-06-29,474,
 gemma-3-4b-it,Gemma 3 4B,google,open_weights,2025-03-12,2025-05-05,41,,2025-05-05,54,2025-04-01,2025-08-25,2025-08-26,167,
-gemma-4-26b-a4b-it,Gemma 4 26B A4B,google,open_weights,2026-04-02,2026-03-31,19,2026-06-25,2026-07-02,91,2026-04-07,2026-11-01,,,
+gemma-3n-e4b-it,gemma-3n-E4B-it,google,open_weights,2025-06-03,2025-05-20,37,,2025-05-20,-14,,,,,
+gemma-4-26b-a4b,gemma-4-26B-A4B,google,open_weights,2026-03-12,2026-03-31,19,2026-06-25,2026-07-02,112,,,,,
+gemma-4-26b-a4b-it,Gemma 4 26B A4B,google,open_weights,2026-04-02,,,,,,2026-04-07,2026-11-01,,,
 gemma-4-31b,gemma-4-31B,google,open_weights,2026-03-12,2026-03-31,17,2026-08-02,2026-08-03,144,,,,,
 gemma-4-31b-it,Gemma 4 31B,google,open_weights,2026-04-02,,,,,,2026-04-16,2026-11-01,,,
 glm-4-5,GLM-4.5,zhipu,open_weights,2025-07-28,2025-08-04,2,2026-03-06,2026-03-11,226,2025-07-29,2025-11-24,2025-11-25,120,
@@ -203,7 +205,6 @@ ling-3-0-flash-sante,ling-3.0-flash-sante:free,ant-group,open_weights,2026-09-04
 ling-3-0-flash-vl,ling-3.0-flash-vl,ant-group,open_weights,2026-09-10,,,,,,2026-09-11,2026-09-23,2026-09-24,14,
 ling-3-0-tiny,Ling-3.0-tiny,ant-group,open_weights,2026-08-07,,,,,,,,,,2026-11-28
 ling-3-1-flash,ling-3.1-flash,ant-group,open_weights,2026-09-29,,,,,,2026-10-03,2026-10-13,,,
-ling-3-2-flash,Ling-3.2-flash,ant-group,api_only,2026-11-05,,,,,,,,,,2026-11-28
 ling-flash-2-0,Ling-flash-2.0,ant-group,open_weights,2025-09-17,2025-10-07,52,,2025-10-07,20,,,,,
 llama-2-13b-chat,Llama-2-13b-chat-hf,meta,open_weights,2023-07-13,2023-08-02,8,2024-02-15,2024-03-05,236,,,,,
 llama-2-70b-chat,Llama-2-70b-chat-hf,meta,open_weights,2023-07-14,2023-09-05,2,2024-04-13,2024-04-18,279,,,,,
@@ -314,8 +315,10 @@ olmo-3-32b-think,olmo-3-32b-think,allenai,open_weights,2025-11-19,2025-12-05,113
 openai-o1,o1,openai,api_only,2024-12-05,2024-12-30,1,2025-11-20,2025-11-26,356,2025-02-15,2025-02-15,2025-02-16,73,2026-10-28
 openai-o3,o3,openai,api_only,2025-04-16,2025-04-23,1,2026-03-31,2026-04-02,351,2025-06-13,2025-11-03,2025-11-04,202,
 phi-3-5-vision-instruct,Phi-3.5-vision-instruct,microsoft,open_weights,2024-08-16,2024-09-04,17,2024-12-01,2024-12-05,111,,,,,
+phi-3-medium-4k-instruct,Phi-3-medium-4k-instruct,microsoft,open_weights,2024-05-07,2024-06-02,28,2024-06-17,2024-06-21,45,,,,,
 phi-3-mini-128k-instruct,Phi-3-mini-128k-instruct,microsoft,open_weights,2024-04-22,2024-04-26,46,,2024-04-26,4,,,,,
 phi-3-mini-4k-instruct,Phi-3-mini-4k-instruct,microsoft,open_weights,2024-04-22,2024-05-16,46,,2024-05-16,24,,,,,
+phi-3-small-8k-instruct,Phi-3-small-8k-instruct,microsoft,open_weights,2024-05-07,2024-06-02,38,,2024-06-02,26,,,,,
 phi-3-vision-128k-instruct,Phi-3-vision-128k-instruct,microsoft,open_weights,2024-05-19,2024-08-22,14,2024-11-20,2024-11-21,186,,,,,
 phi-4,Phi-4,microsoft,open_weights,2024-12-12,2025-01-19,50,,2025-01-19,38,2025-01-17,2025-12-07,2025-12-08,361,
 pixtral-12b,Pixtral 12B,mistral,open_weights,2024-09-01,2026-10-19,146,,2026-10-19,778,,,,,

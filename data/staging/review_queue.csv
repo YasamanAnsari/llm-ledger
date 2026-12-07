@@ -5,6 +5,7 @@ announce_lead,ledger,claude-fable-5-1,nhlocal_aitimeline,2026-09,,"no announced 
 announce_lead,ledger,claude-opus-4-6,nhlocal_aitimeline,2026-02,,"no announced event; the timeline names it in 2026-02: Anthropic releases Claude Opus 4.6 and Sonnet 4.6, advancing autonomous coding and computer use with 1M-token context windows in beta."
 announce_lead,ledger,claude-opus-4-7,nhlocal_aitimeline,2026-04,,no announced event; the timeline names it in 2026-04: OpenAI's GPT-5.5 and Anthropic's Claude Opus 4.7 advance autonomous coding and complex knowledge work.
 announce_lead,ledger,claude-opus-4-8,nhlocal_aitimeline,2026-05,,no announced event; the timeline names it in 2026-05: Anthropic releases Claude Opus 4.8 alongside dynamic workflows that coordinate hundreds of Claude Code agents.
+announce_lead,ledger,fara-7b,nhlocal_aitimeline,2025-11,,"no announced event; the timeline names it in 2025-11: Microsoft open-sourced Fara-7B, a small model optimized for browser agents and computer control."
 announce_lead,ledger,gemma-2-2b,nhlocal_aitimeline,2024-07,,no announced event; the timeline names it in 2024-07: Google releases the Gemma 2 2B model as open source. The model demonstrates better capabilities than much larger models.
 announce_lead,ledger,gpt-5-1-codex-max,nhlocal_aitimeline,2025-11,,"no announced event; the timeline names it in 2025-11: OpenAI introduced GPT 5.1 Codex Max, an agentic model built specifically for long-term coding tasks."
 announce_lead,ledger,gpt-5-2-codex,nhlocal_aitimeline,2025-12,,"no announced event; the timeline names it in 2025-12: OpenAI releases GPT-5.2 for complex knowledge work, GPT-5.2-Codex for autonomous software engineering, and GPT Image 1.5 for improved image generation and preci"
@@ -217,6 +218,7 @@ hf_recreated_repo,huggingface,tencent/Hunyuan-7B-Instruct,ledger,hunyuan-7b-inst
 hf_unmapped_namespace,huggingface,ATH-MaaS,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Alibaba-NLP,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Amazon-FMR,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,AuroraAI-Research,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,AxiomicLabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Cactus-Compute,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Emergent-Knowledge,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -234,7 +236,7 @@ hf_unmapped_namespace,huggingface,PCL-RSI-lab,,,,1 in-scope repos naming no base
 hf_unmapped_namespace,huggingface,Phind,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,PreTrainBench,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,PygmalionAI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,QuixiAI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,QuixiAI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Recension,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,RecursiveSI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,SupraLabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -254,6 +256,7 @@ hf_unmapped_namespace,huggingface,distilbert,,,,1 in-scope repos naming no base 
 hf_unmapped_namespace,huggingface,dphn,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,erwanf,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,farbodtavakkoli,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,fastino,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,gradientai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,guibibeau,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,jinaai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -276,7 +279,7 @@ hf_unmapped_namespace,huggingface,soketlabs,,,,1 in-scope repos naming no base m
 hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,starvector,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,togethercomputer,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,trl-internal-testing,,,,6 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,trl-internal-testing,,,,5 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 lifecycle_ambiguous,litellm,azure_ai/DeepSeek-V4-Flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,azure_ai/deepseek-v4.1-flash-1017,ledger,crosswalk:deepseek-v4-1-flash-1017|name:deepseek-v4-1-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,fireworks_ai/accounts/fireworks/models/deepseek-v4-flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
@@ -292,7 +295,6 @@ long_announce_gap,ledger,reka-edge,,,692,weights_released 2026-03-11 is 692d aft
 md_no_consensus,models_dev,apertus-70b,ledger,apertus-70b,,resellers disagree: inference-coop:2026-07-24|regolo-ai:2025-09-02
 md_no_consensus,models_dev,deepseek-ai/DeepSeek-V3.1-Terminus:thinking,ledger,deepseek-v3-1-terminus,,resellers disagree: alibaba-cn:2025-09-22|helicone:2025-09-22|kilo:2025-09-22|nano-gpt:2024-01-01|nano-gpt:2025-08-02|openrouter:2025-09-22|siliconflow:2025-09-29|siliconflow-cn:2025-09-29
 md_no_consensus,models_dev,deepseek-ai/deepseek-v3.2-exp,ledger,deepseek-v3-2-exp,,resellers disagree: kilo:2025-09-29|meganova:2025-10-10|nano-gpt:2024-01-01|openrouter:2025-09-29|siliconflow:2025-10-10
-md_no_consensus,models_dev,deepseek/deepseek-v3,ledger,deepseek-v3,,resellers disagree: alibaba-cn:2025-03-24|anonrouter:2024-12-26|crusoe:2025-03-24|deepinfra:2024-12-26|drun:2024-12-26|edenai:2024-12-26|edenai:2025-03-24|helicone:2024-12-26|huggingface:2024-12-26|meganova:2025-03-24|merge-gateway:2024-12-26|nano-gpt:2025-03-24|qiniu-ai:2024-12-26|siliconflow:2025-03-24|siliconflow-cn:2025-03-24|submodel:2025-03-24
 md_no_consensus,models_dev,gpt-3.5-turbo,ledger,gpt-3-5-turbo,,resellers disagree: azure:2023-11-06|azure:2024-01-25|azure-cognitive-services:2023-11-06|azure-cognitive-services:2024-01-25|edenai:2023-03-01|merge-gateway:2023-03-01|orcarouter:2023-03-01|poe:2023-03-01
 md_no_consensus,models_dev,grok-3,ledger,grok-3,,resellers disagree: helicone:2024-06-01|poe:2025-04-11
 md_no_consensus,models_dev,grok-3-mini,ledger,grok-3-mini,,resellers disagree: helicone:2024-06-01|poe:2025-04-11
@@ -722,6 +724,7 @@ predecessor_lead,ledger,deepseek-v3,ledger,deepseek-v2,,"DeepSeek-V2 (2024-04-22
 predecessor_lead,ledger,deepseek-v3-2,ledger,deepseek-v3-1,,"DeepSeek-V3.1 (2025-08-21) -> DeepSeek-V3.2 (2025-12-01); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,deepseek-v4-1-flash,ledger,deepseek-v4-flash,,"DeepSeek V4 (2026-07-31) -> deepseek-v4.1 (2026-10-17); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,delphi-1e21-3-4bparams-46-3btokens-seed62746,ledger,delphi-1e21-3-4bparams-46-3btokens-seed42,,"delphi-1e21-3.4Bparams-46.3Btokens-seed42 (2026-05-05) -> delphi-1e21-3.4Bparams-46.3Btokens-seed62746 (2026-05-05); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,delphi-1e22-9-7bparams-160btokens-seed62746,ledger,delphi-1e22-9-7bparams-160btokens-seed42,,"delphi-1e22-9.7Bparams-160Btokens-seed42 (2026-05-05) -> delphi-1e22-9.7Bparams-160Btokens-seed62746 (2026-05-05); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,doubao-seed-1-8,ledger,doubao-seed-1-6,,"Doubao-Seed-1.6 (2025-10-15) -> Doubao Seed 1.8 (2025-12-28); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,doubao-seed-2-1-pro,ledger,doubao-seed-2-0-pro,,"Doubao-Seed-2.0 (2026-02-14) -> Doubao Seed 2.1 (2026-06-23); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,exaone-3-5-7-8b-instruct,ledger,exaone-3-0-7-8b-instruct,,"EXAONE-3.0 (2024-07-31) -> EXAONE-3.5 (2024-12-01); set predecessor_id / successor_id in models.csv, or reject"
