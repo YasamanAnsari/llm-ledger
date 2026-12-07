@@ -9,6 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
 
 import observe
+import pull_adoption as adoption
 import pull_research_mentions as research
 import schema
 
@@ -232,6 +233,17 @@ def test_openrouter_ranking_keeps_exact_tokens_and_a_day_total_that_includes_oth
     assert set(weekly[0]) == set(rankings.schema.USAGE_CATEGORY_OBSERVATIONS.columns)
     assert (weekly[0]["week_start"], weekly[0]["category"], weekly[0]["week_total_tokens"]) == (
         "2025-01-01", "legal", rows[0]["day_total_tokens"])
+    delisted = [{"model_permaslug": slug, "model_id": ""} for slug in ("a/gone-0522:free", "a/two-ids", "a/retired", "other")]
+    on_file = [{"model_permaslug": "a/gone-0522", "model_id": "gone"}, {"model_permaslug": "a/two-ids", "model_id": "x"},
+               {"model_permaslug": "a/two-ids:free", "model_id": "gone"}, {"model_permaslug": "a/retired", "model_id": "left-the-ledger"},
+               {"model_permaslug": "other", "model_id": ""}]
+    assert rankings.carry_forward(delisted, on_file, {"gone", "x"}) == 1
+    assert [r["model_id"] for r in delisted] == ["gone", "", "", ""]
+    earlier = [{**rows[0], "as_of": "2026-10-01T00:00:00Z", "source_url": "first"},
+               {**rows[1], "total_tokens": "1", "as_of": "2026-10-01T00:00:00Z", "source_url": "first"}]
+    rankings.keep_first_reading(rows, earlier, rankings.schema.USAGE_OBSERVATIONS)
+    assert [(r["as_of"], r["source_url"]) for r in rows[:2]] == [
+        ("2026-10-01T00:00:00Z", "first"), ("2026-10-29T03:59:11.480Z", "u")], "a revised figure takes the new reading"
     payload["data"][0]["total_tokens"] = "1.2e10"
     try:
         rankings.usage_rows(payload, "u", resolve, slug_ids)
@@ -352,3 +364,49 @@ def test_research_merge_replaces_reread_versions_only() -> None:
     assert research._windows(date(2025, 12, 20), date(2026, 2, 3)) == [
         (date(2025, 12, 20), date(2025, 12, 31)), (date(2026, 1, 1), date(2026, 1, 31)),
         (date(2026, 2, 1), date(2026, 2, 3))]
+
+
+def test_adoption_rows_copy_published_labels_and_values_and_date_each_period() -> None:
+    url = "https://raw.githubusercontent.com/microsoft/ai-diffusion-report/main/data/AI_Diffusion_Q22026_Update.csv"
+    raw = ("Economy,H1 2025 AI Diffusion,Q2 2026 AI Diffusion\r\n"
+           "Türkiye,13.40%,18.9%\r\n").encode("mac_roman")
+    assert [(r["subject"], r["period"], r["period_start"], r["period_end"], r["value"], r["unit"])
+            for r in adoption.microsoft_rows(raw, url, "2026-12-07")] == [
+        ("Türkiye", "H1 2025", "2025-01-01", "2025-06-30", "13.40", "percent"),
+        ("Türkiye", "Q2 2026", "2026-04-01", "2026-06-30", "18.9", "percent")]
+
+    def table(first: str, second: str, *lines: tuple) -> str:
+        cells = [("Metric", first, second, "Change"), *lines]
+        return "<table>" + "".join(
+            "<tr>" + "".join(f'<td class="x">{c}</td>' for c in row) + "</tr>" for row in cells) + "</table>"
+    page = ("<table><tr><th>Vendor</th><th>Rank</th></tr></table>"
+            + table("Oct 2026", "Sep 2026", ("AI adoption: Anthropic", "44.7%", "43.6%", "+1.1 pts"),
+                    ("AI share of business spend (excluding payroll)", "3.1%", "3.0%", "+0.1 pts"))
+            + table("Week ending Nov 27, 2026", "Week ending Oct 30, 2026",
+                    ("Share of token spend: Cursor", "0.1%", "0.1%", "0.0 pts"),
+                    ("Blended price per million tokens: OpenAI", "$0.32", "$0.46", "-30%")))
+    rows = adoption.ramp_rows(page, "2026-12-07")
+    assert [(r["metric"], r["subject"], r["developer_org_id"], r["period_start"], r["period_end"], r["value"], r["unit"])
+            for r in rows] == [
+        ("AI adoption", "Anthropic", "anthropic", "2026-10-01", "2026-10-31", "44.7", "percent"),
+        ("AI adoption", "Anthropic", "anthropic", "2026-09-01", "2026-09-30", "43.6", "percent"),
+        ("AI share of business spend (excluding payroll)", "", "", "2026-10-01", "2026-10-31", "3.1", "percent"),
+        ("AI share of business spend (excluding payroll)", "", "", "2026-09-01", "2026-09-30", "3.0", "percent"),
+        ("Share of token spend", "Cursor", "", "2026-11-21", "2026-11-27", "0.1", "percent"),
+        ("Share of token spend", "Cursor", "", "2026-10-24", "2026-10-30", "0.1", "percent"),
+        ("Blended price per million tokens", "OpenAI", "openai", "2026-11-21", "2026-11-27", "0.32", "usd"),
+        ("Blended price per million tokens", "OpenAI", "openai", "2026-10-24", "2026-10-30", "0.46", "usd")]
+    assert adoption._value("$10,130.35") == ("10130.35", "usd")
+    for unreadable in ("n/a", "12", "$5%", "+1.0 pts"):
+        try:
+            adoption._value(unreadable)
+        except ValueError:
+            continue
+        raise AssertionError(f"{unreadable!r} was read as a value")
+
+    reread = {**rows[0], "observed_on": "2026-12-08"}
+    restated = {**rows[1], "value": "43.9", "observed_on": "2026-12-08"}
+    kept = adoption.merged(rows[:2], [reread, restated, rows[4]])
+    assert [(r["subject"], r["period_end"], r["value"], r["observed_on"]) for r in kept] == [
+        ("Anthropic", "2026-10-31", "44.7", "2026-12-07"), ("Anthropic", "2026-09-30", "43.9", "2026-12-08"),
+        ("Cursor", "2026-11-27", "0.1", "2026-12-07")], "only a restated figure takes the new pull day"

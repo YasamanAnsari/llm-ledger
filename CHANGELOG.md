@@ -37,6 +37,27 @@ Data corrections update rows in place; this file preserves the history.
   checkpoints (`-Reproduce-`).
 - `organizations.org_type` may be empty when no source read states the
   type (ChuXin) or none of the six fits (Steel-LLM, a personal project).
+- New observation table `adoption_observations.csv` (`pull_adoption.py`,
+  in `make pull`, validation rule 22): two outside measures of AI use
+  that are published by country or by vendor, never by model. Microsoft's
+  AI Diffusion data (MIT) gives the share of working-age people using a
+  generative AI product in 147 economies for H1 2025, H2 2025, Q1 2026
+  and Q2 2026 (588 rows). Ramp's AI Index gives, for US businesses on
+  Ramp, AI adoption by vendor, sector and firm size for Sep and Oct 2026
+  and each vendor's share of token volume and token spending for the
+  weeks ending 30 Oct and 27 Nov 2026 (94 rows). Ramp's page states two
+  periods at a time, so its history grows only as the puller is run.
+- Site: FIG. 18 sets each country's share of the ledger's models beside
+  its share of working-age people using AI. FIG. 19 sets each
+  developer's share of OpenRouter tokens beside its share of token
+  volume and token spending on Ramp, for the latest week both cover.
+- `pull_openrouter_rankings.py` is fit for the daily run. A row whose
+  figures match the row on file keeps that row's `as_of` and
+  `source_url`, so a pull changes only the days OpenRouter added or
+  revised instead of every row. A slug that today's `/models` listing no
+  longer resolves keeps the model the rows on file gave it, so a
+  delisting does not blank a model's past rows in a checkout that holds
+  no archived listings.
 
 ## 2026-10-28
 

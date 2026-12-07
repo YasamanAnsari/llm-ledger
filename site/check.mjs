@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {marketPayload, parseCsv} from './build.mjs';
 import {NO_COUNTRY, createLedger, marketOn, perMillion} from './ledger-engine.mjs';
 import {ARENA_METRIC, COUNTRIES, accessGroup, ageBins, annotateGroups, arenaBest, annualCounts, blendedPrice, budgetBest, capabilityFrontier, cheapestPrices, downloadsByCohort, eciScores,
-  categoryMix, categoryShares, frontierLag, gapBins, mentionBins, opennessTier, priceScoreFrontier, priceToScore, renderFrontier, renderGap, renderLines, renderShareArea, retirementFates, sampleDays, scatterPoints, tokenShareByAge,
-  yearlyMedians} from './charts.mjs';
+  builtAndUsed, categoryMix, categoryShares, frontierLag, gapBins, mentionBins, opennessTier, priceScoreFrontier, priceToScore, renderBarColumns, renderFrontier, renderGap, renderLines, renderShareArea, retirementFates, sampleDays, scatterPoints, tokenShareByAge,
+  vendorShares, yearlyMedians} from './charts.mjs';
 import {existsSync, readFileSync} from 'node:fs';
 
 assert.deepEqual(parseCsv('a,b\n1,"x, ""y"""\r\n2,\n'), [{a: '1', b: 'x, "y"'}, {a: '2', b: ''}]);
@@ -168,6 +168,27 @@ const drawn = renderLines([{label: 'A', color: '#000', points: [{x: 1, y: 10, id
 assert.match(drawn, /data-model="o1"/);
 assert.match(drawn, /d="M[\d.]+,[\d.]+H[\d.]+V[\d.]+"/);
 assert.ok(!drawn.includes('>B<'), 'a series with no points gets no legend entry');
+
+const diffusion = (subject, value, period = 'Q2 2026', period_end = '2026-06-30') => ({source: 'microsoft_ai_diffusion', metric: 'AI Diffusion', subject, period, period_end, value});
+const labs = [{org_id: 'us-lab', country: 'US', short_name: 'US Lab'}, {org_id: 'cz-lab', country: 'CZ'}, {org_id: 'hk-lab', country: 'HK'}, {org_id: 'nowhere', country: ''}];
+const built = builtAndUsed(['us-lab', 'us-lab', 'cz-lab', 'hk-lab', 'nowhere'].map(developer_org_id => ({developer_org_id})), labs,
+  [diffusion('Czech Republic', '30.5'), diffusion('United States', '33'), diffusion('Norway', '50'), diffusion('United States', '99', 'Q1 2026', '2026-03-31')]);
+assert.deepEqual(built.map(r => [r.economy, r.country, r.models, r.models_pct, r.ai_users_pct, r.rank]),
+  [['Norway', '', 0, 0, 50, 1], ['United States', 'US', 2, 40, 33, 2], ['Czech Republic', 'CZ', 1, 20, 30.5, 3], ['Hong Kong SAR China', 'HK', 1, 20, '', '']],
+  'the latest period only; Microsoft\'s spelling of an economy still joins; a country Microsoft omits keeps a blank share');
+const tokenShare = (metric, subject, developer_org_id, value, period_end) => ({source: 'ramp_ai_index', metric, subject, developer_org_id, value,
+  period: `Week ending ${period_end}`, period_start: period_end.slice(0, 8) + '01', period_end});
+const rampRows = [tokenShare('Share of token volume', 'US Lab', 'us-lab', '60', '2025-04-02'), tokenShare('Share of token spend', 'Cursor', '', '5', '2025-04-02'),
+  tokenShare('Share of token volume', 'US Lab', 'us-lab', '70', '2025-04-03'), {...tokenShare('AI adoption', 'US Lab', 'us-lab', '9', '2025-04-02')}];
+const weekUsage = [usageRow('2025-04-01', 'a/o1', 'm1', '30', '100'), usageRow('2025-04-01', 'b/x', '', '20', '100'), usageRow('2025-04-01', 'other', '', '50', '100'),
+  usageRow('2025-04-02', 'a/o1', 'm1', '100', '100'), usageRow('2025-04-09', 'a/o1', 'm1', '500', '500')];
+assert.deepEqual(vendorShares(weekUsage, [{model_id: 'm1', developer_org_id: 'us-lab'}], labs, rampRows)
+  .map(r => [r.period_end, r.vendor, r.openrouter_tokens_pct, r.ramp_token_volume_pct, r.ramp_token_spend_pct]),
+[['2025-04-02', 'US Lab', 65, 60, ''], ['2025-04-02', 'Outside the daily top 50', 25, '', ''], ['2025-04-02', 'Not in the ledger', 10, '', ''], ['2025-04-02', 'Cursor', '', '', 5]],
+'the week ending 3 April is skipped: the ranking has no row for that day');
+assert.throws(() => vendorShares(weekUsage.slice(0, 3), [], labs, rampRows), /covers no week/);
+const barColumns = renderBarColumns([{label: 'A & B', values: [50, '']}], [{label: 'One', color: '#000'}, {label: 'Two', color: '#111'}], 'Caption', {first: 'Who'});
+assert.match(barColumns, /A &amp; B.*width:100%.*50\.0%.*not listed/);
 
 const dist = new URL('./dist/data/', import.meta.url);
 for (const [, file] of readFileSync(new URL('./index.html', import.meta.url), 'utf8').matchAll(/href="\.\/data\/([^"]+)"/g)) {

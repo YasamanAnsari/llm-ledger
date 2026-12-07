@@ -552,6 +552,27 @@ def check_rule20_succession(tables: dict) -> list:
     return errors
 
 
+def check_rule22_adoption(tables: dict) -> list:
+    """Adoption rows name a known source and unit, a metric, ISO period
+    bounds in order, a number, and a known developer when one is set."""
+    org_ids = {o["org_id"] for o in tables["organizations"]}
+    errors = []
+    for r in tables.get(schema.ADOPTION_OBSERVATIONS.name, []):
+        where = f"rule22: adoption {r['source']}/{r['metric']}/{r['subject']}/{r['period_end']}"
+        try:
+            ordered = date.fromisoformat(r["period_start"]) <= date.fromisoformat(r["period_end"])
+            float(r["value"])
+        except ValueError:
+            errors.append(f"{where} has a period bound or value that does not parse")
+            continue
+        if (not ordered or not r["metric"] or r["source"] not in schema.ADOPTION_SOURCES
+                or r["unit"] not in schema.ADOPTION_UNITS):
+            errors.append(f"{where} is malformed")
+        if r["developer_org_id"] and r["developer_org_id"] not in org_ids:
+            errors.append(f"{where} names unknown developer {r['developer_org_id']}")
+    return errors
+
+
 def check_rule10_no_epoch_columns(tables: dict) -> list:
     errors = []
     for table in CORE_TABLES:
@@ -592,6 +613,7 @@ def validate_tables(tables: dict, today: date, core_dir: Path = schema.CORE_DIR,
     errors += check_rule18_usage(tables)
     errors += check_rule19_citations(tables)
     errors += check_rule20_succession(tables)
+    errors += check_rule22_adoption(tables)
     return errors, warnings
 
 
@@ -635,7 +657,8 @@ def main() -> int:
     tables = schema.load_core()
     for table in schema.OBSERVATION_TABLES + (schema.RESEARCH_MENTIONS, schema.USAGE_OBSERVATIONS,
                                               schema.USAGE_CATEGORY_OBSERVATIONS,
-                                              schema.CITATION_OBSERVATIONS):
+                                              schema.CITATION_OBSERVATIONS,
+                                              schema.ADOPTION_OBSERVATIONS):
         tables[table.name] = schema.read_table(table, schema.OBSERVATIONS_DIR)
     errors, warnings = validate_tables(tables, today=date.today())
     if not args.allow_churn:

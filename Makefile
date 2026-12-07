@@ -1,6 +1,6 @@
 PY := .venv/bin/python
 
-.PHONY: validate pull match reconcile build test all census lifecycle sensitivity observe bundles citations
+.PHONY: validate pull match reconcile build test all census lifecycle sensitivity observe bundles citations adoption
 
 validate:
 	$(PY) pipeline/validate.py
@@ -19,6 +19,7 @@ pull:
 	$(PY) pipeline/pull_research_mentions.py
 	$(PY) pipeline/pull_hub_stats.py
 	$(PY) pipeline/pull_openrouter_rankings.py
+	$(PY) pipeline/pull_adoption.py
 
 census:
 	$(PY) pipeline/hf_census.py
@@ -45,6 +46,9 @@ bundles:
 
 citations:  # counts change daily; run on demand, not in the daily pull
 	$(PY) pipeline/pull_citations.py
+
+adoption:  # also in the daily pull; a run changes the table only when a publisher adds or restates a period
+	$(PY) pipeline/pull_adoption.py
 
 test:
 	$(PY) tests/run_tests.py

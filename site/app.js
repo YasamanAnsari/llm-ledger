@@ -1,5 +1,5 @@
 import {createLedger,EVENT_LABELS,ACCESS_LABELS,PAGE_SIZE,NO_COUNTRY,formatDate,csvEncode} from './ledger-engine.mjs';
-import {annotateGroups,annualCounts,opennessTier,gapBins,mentionBins,ageBins,retirementFates,scatterPoints,renderGap,renderFates,renderAnnual,renderScatter,capabilityFrontier,frontierLag,renderFrontier,arenaBest,renderPriceToScore,renderPriceFrontier,renderBudgetBest,renderCohortDownloads,renderTokenAge,renderCategoryShares,renderCategoryMix,categoryLabel,usd,ARENA_METRIC,METRICS,ACCESS,OPENNESS,COUNTRIES,OPEN_OR_API,AGE_BINS} from './charts.mjs';
+import {annotateGroups,annualCounts,opennessTier,gapBins,mentionBins,ageBins,retirementFates,scatterPoints,renderGap,renderFates,renderAnnual,renderScatter,capabilityFrontier,frontierLag,renderFrontier,arenaBest,renderPriceToScore,renderPriceFrontier,renderBudgetBest,renderCohortDownloads,renderTokenAge,renderCategoryShares,renderCategoryMix,renderBarColumns,categoryLabel,usd,ARENA_METRIC,METRICS,ACCESS,OPENNESS,COUNTRIES,OPEN_OR_API,AGE_BINS} from './charts.mjs';
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=value=>{try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)?esc(u.href):'#';}catch{return '#';}};
@@ -124,6 +124,15 @@ function renderFindings(){
  $('category-chart').innerHTML=renderCategoryShares(figures.category_share);
  const openShares=figures.category_share.filter(r=>r.group==='open').sort((a,b)=>b.share-a.share),[mostOpen,leastOpen]=[openShares[0],openShares.at(-1)];
  $('category-summary').textContent=`Open-weight models took ${Math.round(mostOpen.share*100)}% of ${mostOpen.category} tokens and ${Math.round(leastOpen.share*100)}% of ${leastOpen.category} tokens.`;
+ const builders=figures.built_used.filter(r=>r.models>=5).sort((a,b)=>b.models-a.models),[first,second]=builders,mostUse=figures.built_used[0];
+ $('built-period').textContent=mostUse.period;$('built-economies').textContent=mostUse.economies;
+ $('built-chart').innerHTML=renderBarColumns(builders.map(r=>({label:r.economy,values:[r.models_pct,r.ai_users_pct]})),[{label:'Share of the ledger’s models',color:'#2b5f8e'},{label:'Working-age people using AI',color:'#b57a2c'}],'Models built and AI use by country',{first:'Country',missing:'no estimate'});
+ $('built-summary').textContent=`${first.economy} and ${second.economy} build ${Math.round(first.models_pct+second.models_pct)}% of the models and rank ${first.rank} and ${second.rank} of ${mostUse.economies} economies in AI use. ${mostUse.economy} ranks first, with ${mostUse.ai_users_pct}% of working-age people using AI and ${Math.round(mostUse.models_pct)}% of the models.`;
+ const vendors=figures.vendor_shares.filter(r=>r.openrouter_tokens_pct>=1||r.ramp_token_volume_pct!==''||r.ramp_token_spend_pct!==''),routed=vendors.find(r=>r.developer_org_id);
+ const [bought,next]=vendors.filter(r=>r.ramp_token_volume_pct!=='').sort((a,b)=>b.ramp_token_volume_pct-a.ramp_token_volume_pct);
+ $('vendor-week').textContent=formatDate(routed.period_end);$('vendor-read').textContent=formatDate(meta.adoptionReadOn);$('vendor-as-of').textContent=formatDate(meta.usageAsOf.slice(0,10));
+ $('vendor-chart').innerHTML=renderBarColumns(vendors.map(r=>({label:r.vendor,values:[r.openrouter_tokens_pct,r.ramp_token_volume_pct,r.ramp_token_spend_pct]})),[{label:'OpenRouter tokens',color:'#2b5f8e'},{label:'Ramp token volume',color:'#2f6b52'},{label:'Ramp token spending',color:'#b57a2c'}],'Share of one week’s tokens by developer',{first:'Developer'});
+ $('vendor-summary').textContent=`${routed.vendor} led OpenRouter with ${routed.openrouter_tokens_pct.toFixed(1)}% of tokens`+(routed.ramp_token_volume_pct===''?'':` and had ${routed.ramp_token_volume_pct}% of the token volume on Ramp`)+`, where ${bought.vendor} and ${next.vendor} had ${Math.round(bought.ramp_token_volume_pct+next.ramp_token_volume_pct)}%.`;
  renderAdoption('downloads');
  renderObsolescence('technical_obsolete_age_days');
  const verified=meta.confidence.verified/meta.events*100,inferred=meta.confidence.inferred/meta.events*100;

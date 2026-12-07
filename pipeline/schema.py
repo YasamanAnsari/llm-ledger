@@ -338,6 +338,20 @@ CITATION_OBSERVATIONS = Table(
 PAPER_LINKS = {"paper_published_event", "epoch_link", "hf_card_arxiv_tag"}
 MENTION_SOURCES = {"abstract", "fulltext"}
 
+# Outside measures of AI use, published by country or by vendor and never
+# by model, written by pipeline/pull_adoption.py. `metric`, `subject` and
+# `period` are the publisher's own labels; `developer_org_id` is set when
+# the subject is a vendor the ledger holds as a developer.
+ADOPTION_OBSERVATIONS = Table(
+    name="adoption_observations",
+    filename="adoption_observations.csv",
+    columns=("source", "metric", "subject", "developer_org_id", "period", "period_start",
+             "period_end", "value", "unit", "observed_on", "source_url"),
+    pk=("source", "metric", "subject", "period_end"),
+)
+ADOPTION_SOURCES = {"microsoft_ai_diffusion", "ramp_ai_index"}
+ADOPTION_UNITS = {"percent", "usd"}
+
 # ---------------------------------------------------------------------------
 # Deterministic CSV I/O
 # ---------------------------------------------------------------------------

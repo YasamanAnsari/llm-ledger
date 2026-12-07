@@ -166,6 +166,26 @@ def test_rule20_succession_links_mirror_each_other():
     assert _errors(_tables(models=both, events=events)) == []
 
 
+def test_rule22_adoption_rows_are_well_formed():
+    def row(**overrides):
+        base = {"source": "ramp_ai_index", "metric": "AI adoption", "subject": "Acme",
+                "developer_org_id": "acme", "period": "Oct 2026", "period_start": "2026-10-01",
+                "period_end": "2026-10-31", "value": "44.7", "unit": "percent",
+                "observed_on": "2026-12-07", "source_url": "https://ramp.com/data/ai-index"}
+        return {**base, **overrides}
+
+    def errors(*rows):
+        return _errors({**_tables(), "adoption_observations": list(rows)})
+
+    assert errors(row(), row(subject="Retail sector", developer_org_id="")) == []
+    assert errors(row(value="about half")) == [
+        "rule22: adoption ramp_ai_index/AI adoption/Acme/2026-10-31 has a period bound or value that does not parse"]
+    for bad in ({"period_start": "2026-11-01"}, {"unit": "points"}, {"source": "survey"}, {"metric": ""}):
+        assert any("is malformed" in e for e in errors(row(**bad))), bad
+    assert errors(row(developer_org_id="ghost")) == [
+        "rule22: adoption ramp_ai_index/AI adoption/Acme/2026-10-31 names unknown developer ghost"]
+
+
 def test_rule8_vocab_and_platform_contract():
     bad_vocab = _tables(events=[_event(event_type="launched", event_id="acme-1-launched-1")])
     assert any("rule8" in e for e in _errors(bad_vocab))

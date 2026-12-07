@@ -317,17 +317,18 @@ Written by `pipeline/pull_openrouter_rankings.py` from OpenRouter's Data
 API (`rankings-daily`, CC BY 4.0). One row per day and model among the 50
 public models that processed the most tokens on OpenRouter that day, plus
 one `other` row for all the rest. Each pull re-reads every day since
-2025-01-01 and rewrites the file.
+2025-01-01 and rewrites the file; a row whose figures did not change
+keeps its `as_of` and `source_url`.
 
 | Column | Type | Rules |
 |---|---|---|
 | `date` | ISO date | the ranking day (UTC) |
 | `model_permaslug` | string | OpenRouter's dated slug as the API states it (`deepseek/deepseek-v4-flash-20260423`, variants keep their `:free` suffix); `other` for the remainder row |
-| `model_id` | FK nullable | the permaslug's model id from OpenRouter's archived `/models` listings (`canonical_slug`), then the crosswalk; blank for `other` and unmatched slugs |
+| `model_id` | FK nullable | the permaslug's model id from OpenRouter's archived `/models` listings (`canonical_slug`), then the crosswalk; a slug today's listing no longer resolves keeps the model the rows on file gave it; blank for `other` and unmatched slugs |
 | `total_tokens` | integer | tokens that day, exactly as stated |
 | `rank` | integer | position among the day's named models by tokens; blank for `other` |
 | `day_total_tokens` | integer | sum of every row of the day, `other` included; a share is `total_tokens / day_total_tokens` |
-| `as_of` | timestamp | the API's `meta.as_of` for the response the row came from |
+| `as_of` | timestamp | the API's `meta.as_of` for the response the row's figures were first read from |
 | `source_url` | URL | the request, without credentials |
 
 A model missing from a day was not in that day's top 50; it is not zero.
@@ -351,6 +352,50 @@ not an exact count. Columns are those of `usage_observations` with
 `week_total_tokens` for `day_total_tokens`; the primary key is
 `(week_start, category, model_permaslug)`. The latest week may still be
 in progress when pulled. Rule 18 applies per week and category.
+
+### adoption_observations.csv
+
+Written by `pipeline/pull_adoption.py` (`make adoption`, and part of
+`make pull`). Two outside
+measures of AI use that are published by country or by vendor and never
+by model, so no row carries a `model_id`. Labels, period names and values
+are copied as published.
+
+`microsoft_ai_diffusion`: Microsoft's AI Diffusion data (MIT), the share
+of an economy's working-age population that used a generative AI product
+in a half-year or quarter, for 147 economies. Every `AI_Diffusion_*.csv`
+in the repository is read; where two files state one period, the file
+that reaches the later period wins.
+
+`ramp_ai_index`: the two summary tables of Ramp's AI Index page, for US
+businesses on Ramp: the share paying for AI in a month (all businesses,
+by vendor, sector and firm size), AI spending per employee, and each
+vendor's share of token volume and token spending in one week. The page
+states the latest period and one earlier period, so each run adds its
+rows to those on file, and a period Ramp restates is overwritten. A week
+no run saw is absent.
+
+| Column | Type | Rules |
+|---|---|---|
+| `source` | enum | `microsoft_ai_diffusion`, `ramp_ai_index` |
+| `metric` | string | the publisher's label: `AI Diffusion`, `AI adoption`, `Share of token spend`, `Share of token volume`, ... |
+| `subject` | string | what the value is about, as published: an economy (`Türkiye`), a vendor (`Anthropic`), a sector, a firm size; blank when the metric has no breakdown |
+| `developer_org_id` | FK nullable | set when the subject is a vendor the ledger holds as a developer |
+| `period` | string | the publisher's period label (`Q2 2026`, `Oct 2026`, `Week ending Nov 27, 2026`) |
+| `period_start`, `period_end` | ISO date | first and last day of that period; a week is the seven days ending on the stated day |
+| `value` | decimal | as stated, without the `%` or `$` sign |
+| `unit` | enum | `percent`, `usd` |
+| `observed_on` | ISO date | the pull day (UTC) that first read the row as it stands; a later pull that reads the same figures leaves it |
+| `source_url` | URL | the file or page read |
+
+The primary key is `(source, metric, subject, period_end)`. Economy
+names are Microsoft's and carry no country code; the site joins them to
+`organizations.country` by name. Microsoft's measure rests on its own
+telemetry and Ramp's on its own customers, so neither is a market total.
+A vendor Ramp does not list in a week is not reported, not zero. Cite
+Microsoft's AI Economy Institute (arXiv 2511.02781) and Ramp
+(ramp.com/data/ai-index). Ramp's figures stay Ramp's and are not covered
+by this dataset's CC BY 4.0 license.
 
 ### citation_observations.csv
 
@@ -697,6 +742,10 @@ rewrite the dataset.
     source `openalex` or `semantic_scholar`, and a whole-number count.
 20. `predecessor_id` and `successor_id` mirror each other: when A names B
     as its predecessor, B names A as its successor, and the reverse.
+22. An adoption row has a known `source` and `unit`, a `metric`, ISO
+    period bounds with `period_start <= period_end`, a numeric `value`,
+    and a known `developer_org_id` when one is set. (Rule 21 is reserved
+    for a table that is not merged yet.)
 
 Churn guard (run by `pipeline/validate.py`, not part of the rule set): one
 run may not remove more than 2% of the events committed at `HEAD`, nor

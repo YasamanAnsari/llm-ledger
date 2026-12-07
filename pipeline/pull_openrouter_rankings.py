@@ -7,7 +7,9 @@ OpenRouter plus one `other` row for everything else. The dataset is CC BY
 <as_of>. Licensed under CC BY 4.0." Every pull re-reads the whole span
 (OpenRouter may revise past days) and rewrites
 data/observations/usage_observations.csv from it; the payloads go under
-data/raw/openrouter_rankings/<day>/ with their `meta` block.
+data/raw/openrouter_rankings/<day>/ with their `meta` block. A row whose
+figures match the row on file keeps that row's `as_of` and `source_url`,
+so a daily pull changes only the days OpenRouter added or revised.
 
 The same endpoint takes a `category` filter (programming, roleplay, legal,
 ...). That slice is a sampled, upsampled dataset served by ISO week only,
@@ -77,6 +79,41 @@ def archived_listings() -> list:
             for p in sorted((schema.RAW_DIR / "openrouter").glob("*/models.json"))]
 
 
+def carry_forward(rows: list, on_file: list, model_ids: set) -> int:
+    """Fill a blank `model_id` with the model the rows on file gave the
+    same permaslug, and return how many rows were filled. OpenRouter drops
+    a delisted model from /models, and a fresh checkout holds only today's
+    listing, so without this a delisting would blank the model's past
+    rows. A slug the file gave two models, or a model no longer in the
+    ledger, is not carried. To undo a wrong match, blank it in the file."""
+    seen: dict = defaultdict(set)
+    for r in on_file:
+        if r["model_id"]:
+            seen[r["model_permaslug"].split(":")[0]].add(r["model_id"])
+    known = {slug: next(iter(ids)) for slug, ids in seen.items()
+             if len(ids) == 1 and ids <= model_ids}
+    filled = 0
+    for r in rows:
+        carried = known.get(r["model_permaslug"].split(":")[0])
+        if carried and not r["model_id"]:
+            r["model_id"] = carried
+            filled += 1
+    return filled
+
+
+def keep_first_reading(rows: list, on_file: list, table: schema.Table) -> None:
+    """Give a row that matches the row on file in every other column that
+    row's `as_of` and `source_url`: the response its figures were first
+    read from."""
+    reading = ("as_of", "source_url")
+    stated = [c for c in table.columns if c not in reading]
+    first = {tuple(r[c] for c in stated): r for r in on_file}
+    for r in rows:
+        earlier = first.get(tuple(r[c] for c in stated))
+        if earlier:
+            r.update({c: earlier[c] for c in reading})
+
+
 def usage_rows(payload: dict, url: str, resolve, slug_ids: dict) -> list:
     """Rows of usage_observations for one API response. Token counts stay
     the exact integers the API states (as strings); `rank` orders a day's
@@ -128,6 +165,11 @@ def main() -> int:
     yesterday = datetime.now(timezone.utc).date() - timedelta(days=1)
     resolve = observe.model_resolver(schema.read_table(schema.CROSSWALK))
     slug_ids = permaslug_ids(archived_listings())
+    model_ids = {m["model_id"] for m in schema.read_table(schema.MODELS)}
+    on_file = {table.name: schema.read_table(table, schema.OBSERVATIONS_DIR)
+               if (schema.OBSERVATIONS_DIR / table.filename).exists() else []
+               for table in (schema.USAGE_OBSERVATIONS, schema.USAGE_CATEGORY_OBSERVATIONS)}
+    matched = [r for rows in on_file.values() for r in rows]
 
     def pull(start: date, end: date, category: str = "") -> tuple:
         """Fetch and archive one span; (payload, url). Sleeps after the
@@ -150,15 +192,21 @@ def main() -> int:
     missing = (yesterday - FIRST_DAY).days + 1 - len(days)
     if missing:
         print(f"{SOURCE}: {missing} days between {FIRST_DAY} and {yesterday} have no rows")
+    carried = carry_forward(rows, matched, model_ids)
+    keep_first_reading(rows, on_file[schema.USAGE_OBSERVATIONS.name], schema.USAGE_OBSERVATIONS)
     schema.write_table(schema.USAGE_OBSERVATIONS, rows, schema.OBSERVATIONS_DIR)
     mapped = sum(1 for r in rows if r["model_id"])
-    print(f"{SOURCE}: {len(rows)} rows over {len(days)} days, {mapped} mapped to a ledger model")
+    print(f"{SOURCE}: {len(rows)} rows over {len(days)} days, {mapped} mapped to a ledger model "
+          f"({carried} by the match already on file)")
 
     by_category = []
     for category in schema.USAGE_CATEGORIES:
         for start, end in spans(FIRST_DAY, yesterday, whole_weeks=True):
             by_category += category_rows(*pull(start, end, category), resolve, slug_ids, category)
     weeks = {r["week_start"] for r in by_category}
+    carry_forward(by_category, matched, model_ids)
+    keep_first_reading(by_category, on_file[schema.USAGE_CATEGORY_OBSERVATIONS.name],
+                       schema.USAGE_CATEGORY_OBSERVATIONS)
     schema.write_table(schema.USAGE_CATEGORY_OBSERVATIONS, by_category, schema.OBSERVATIONS_DIR)
     print(f"{SOURCE}: {len(by_category)} category rows over {len(weeks)} weeks")
     return 0

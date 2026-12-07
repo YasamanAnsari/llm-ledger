@@ -708,3 +708,96 @@ export function renderTokenAge(rows) {
     + dataTable('Share of OpenRouter tokens by model age', ['Month', 'Age', 'Share of tokens'],
       rows.map(r => [r.month, USAGE_AGES.find(g => g.key === r.age).label, `${(r.share * 100).toFixed(1)}%`]));
 }
+
+const REGION_NAMES = new Intl.DisplayNames(['en'], {type: 'region'});
+/** Microsoft's economy names where they differ from the CLDR English name of the region. */
+const ECONOMY_NAMES = {CZ: 'Czech Republic', BA: 'Bosnia And Herzegovina', CI: "Cote D'Ivoire", MM: 'Myanmar',
+  CG: 'Congo', CD: 'Congo (DRC)', TR: 'Türkiye'};
+
+/** Every economy in Microsoft's latest AI Diffusion period, with its share
+ * of working-age people using AI and its rank, beside the ledger models
+ * whose developer is headquartered there. A ledger country Microsoft gives
+ * no estimate for comes last with a blank share. */
+export function builtAndUsed(models, organizations, adoption) {
+  const stated = adoption.filter(r => r.source === 'microsoft_ai_diffusion' && r.metric === 'AI Diffusion');
+  const end = stated.map(r => r.period_end).sort().at(-1);
+  const latest = stated.filter(r => r.period_end === end).map(r => ({...r, value: Number(r.value)})).sort((a, b) => b.value - a.value);
+  const country = new Map(organizations.map(o => [o.org_id, o.country]));
+  const built = new Map();
+  for (const m of models) {
+    const c = country.get(m.developer_org_id);
+    if (c) built.set(c, (built.get(c) || 0) + 1);
+  }
+  const economyOf = c => ECONOMY_NAMES[c] || REGION_NAMES.of(c);
+  const codeOf = new Map([...built.keys()].map(c => [economyOf(c), c]));
+  const row = (economy, c, r) => ({period: latest[0].period, economy, country: c || '', models: built.get(c) || 0,
+    models_pct: (built.get(c) || 0) / models.length * 100, ai_users_pct: r ? r.value : '',
+    rank: r ? 1 + latest.findIndex(x => x.value === r.value) : '', economies: latest.length});
+  const rows = latest.map(r => row(r.subject, codeOf.get(r.subject), r));
+  const seen = new Set(rows.map(r => r.country));
+  return [...rows, ...[...built.keys()].filter(c => !seen.has(c)).map(c => row(economyOf(c), c))];
+}
+
+const RAMP_TOKEN_SHARES = {'Share of token volume': 'ramp_token_volume_pct', 'Share of token spend': 'ramp_token_spend_pct'};
+const DAY_MS = 864e5;
+
+/** Each developer's share of one week's tokens, three ways: OpenRouter's
+ * daily ranking, through the ledger's models, and the token volume and
+ * token spending of US businesses on Ramp. The week is the latest one Ramp
+ * states that the ranking covers on every day. A blank is a vendor the
+ * source does not list, not zero. */
+export function vendorShares(usage, models, organizations, adoption) {
+  const ramp = adoption.filter(r => r.source === 'ramp_ai_index' && RAMP_TOKEN_SHARES[r.metric]);
+  const days = new Set(usage.map(r => r.date));
+  const covered = r => {
+    for (let t = Date.parse(r.period_start); t <= Date.parse(r.period_end); t += DAY_MS) {
+      if (!days.has(new Date(t).toISOString().slice(0, 10))) return false;
+    }
+    return true;
+  };
+  const end = ramp.filter(covered).map(r => r.period_end).sort().at(-1);
+  if (!end) throw new Error('adoption_observations: usage_observations covers no week of Ramp token shares on every day');
+  const week = ramp.filter(r => r.period_end === end), {period, period_start} = week[0];
+  const developer = new Map(models.map(m => [m.model_id, m.developer_org_id]));
+  const names = new Map(organizations.map(o => [o.org_id, o.short_name || o.canonical_name]));
+  const rows = new Map();
+  const rowOf = (org, vendor) => {
+    const key = org || vendor;
+    if (!rows.has(key)) {
+      rows.set(key, {period, period_start, period_end: end, developer_org_id: org, vendor,
+        openrouter_tokens_pct: '', ramp_token_volume_pct: '', ramp_token_spend_pct: ''});
+    }
+    return rows.get(key);
+  };
+  const tokens = new Map(), counted = new Set();
+  let total = 0;
+  for (const r of usage) {
+    if (r.date < period_start || r.date > end) continue;
+    if (!counted.has(r.date)) {
+      counted.add(r.date);
+      total += Number(r.day_total_tokens);
+    }
+    const key = r.model_permaslug === 'other' ? 'other' : developer.get(r.model_id) || 'unknown';
+    tokens.set(key, (tokens.get(key) || 0) + Number(r.total_tokens));
+  }
+  for (const [key, n] of tokens) {
+    const row = key === 'other' ? rowOf('', 'Outside the daily top 50') : key === 'unknown' ? rowOf('', 'Not in the ledger') : rowOf(key, names.get(key) || key);
+    row.openrouter_tokens_pct = n / total * 100;
+  }
+  for (const r of week) rowOf(r.developer_org_id, names.get(r.developer_org_id) || r.subject)[RAMP_TOKEN_SHARES[r.metric]] = Number(r.value);
+  return [...rows.values()].sort((a, b) => (b.openrouter_tokens_pct || 0) - (a.openrouter_tokens_pct || 0) || (b.ramp_token_volume_pct || 0) - (a.ramp_token_volume_pct || 0));
+}
+
+const onePlace = v => `${v.toFixed(1)}%`;
+
+/** Rows of labelled bars, one column per series, all on one percent scale.
+ * `rows`: [{label, values}] with a percentage or '' per series; '' prints `missing`. */
+export function renderBarColumns(rows, series, caption, {first = '', missing = 'not listed'} = {}) {
+  const max = Math.max(...rows.flatMap(r => r.values.filter(v => v !== '')));
+  const head = `<div class="gap-row gap-head"><span></span><div class="gap-bars">${series.map(s => `<span style="--c:${s.color}"><i></i>${esc(s.label)}</span>`).join('')}</div></div>`;
+  const bars = rows.map(r => `<div class="gap-row"><span class="gap-label">${esc(r.label)}</span><div class="gap-bars">${r.values.map((v, i) => v === ''
+    ? `<div class="gap-bar"><span><small>${esc(missing)}</small></span></div>`
+    : `<div class="gap-bar"><i style="width:${v / max * 100}%;--c:${series[i].color}"></i><span>${onePlace(v)}</span></div>`).join('')}</div></div>`).join('');
+  return `<div class="gap-chart">${head}${bars}</div>`
+    + dataTable(caption, [first, ...series.map(s => s.label)], rows.map(r => [r.label, ...r.values.map(v => v === '' ? missing : onePlace(v))]));
+}
