@@ -152,6 +152,16 @@ SEED_ORGS = [
          "CN", "big_tech"),
     _org("kuaishou", "Kuaishou", "Kuaishou", "Kuaishou Technology|Kwai|Kwaipilot|Keye",
          "CN", "big_tech", "Kuaishou Technology"),
+    # Small releases that publish training data and code. Country and type
+    # are filled only where the cards, license or paper state them.
+    _org("m-a-p", "Multimodal Art Projection", "M-A-P", "M-A-P|MAP-Neo|CT-LLM", "", "nonprofit",
+         notes="open-source research community; country not stated in the sources read"),
+    _org("chuxin", "ChuXin", "ChuXin", "chuxin-llm", "", "",
+         notes="no institution or country stated on the cards or in the report"),
+    _org("inf-tech", "INF Technology", "INF", "INF Technology (Shanghai)|inftech.ai|infly|OpenCoder",
+         "CN", "startup"),
+    _org("steel-llm", "Steel-LLM", "Steel-LLM", "zhanshijin|gqszhanshijin", "CN", "",
+         notes="personal project; the report's authors list Tsinghua University, BUPT and CASIA"),
 ]
 
 # Vendor prefixes / provider slugs (lowercased) observed in Tier-1 sources.
@@ -233,6 +243,8 @@ PROVIDER_TO_ORG = {
     "reflection": "reflection", "reflection-ai": "reflection",
     "marin-community": "marin", "marin": "marin",
     "nex-agi": "nex-agi",
+    "m-a-p": "m-a-p", "chuxin-llm": "chuxin", "infly": "inf-tech",
+    "gqszhanshijin": "steel-llm",
     "sarvam": "sarvam", "sarvamai": "sarvam",
     "motif-technologies": "motif-technologies", "motif": "motif-technologies",
     "dots-studio": "rednote", "rednote": "rednote", "rednote-hilab": "rednote",

@@ -18,8 +18,8 @@ For each included repo:
   ModelScope (pull_modelscope.py) is another lower bound: it corroborates
   the date but two lower bounds alone stay `inferred`. The 2022-03-02 HF
   backfill artifact is queued for review, never used.
-- queues one lead per Hub namespace that has in-scope repos but no org
-  mapping, so a new lab is noticed rather than skipped.
+- queues one lead per Hub namespace that has no org mapping and in-scope
+  repos naming no base model, so a new lab is noticed rather than skipped.
 - fills a blank `base_model_id` from the repo's own `base_model:` tags
   (the card's `base_model` field) when they name exactly one other ledger
   model.
@@ -52,10 +52,16 @@ HF_BACKFILL_DATE = "2022-03-02"
 EXCLUDE_NAME_RE = re.compile(
     r"(gguf|awq|gptq|exl2|onnx|openvino|mlx|-mxfp4|-nvfp4|w4a16|w8a8|"
     r"-4bit|-8bit|-fp4|-bnb|bitsandbytes|-lora|-adapter|-dpo-lora|"
-    r"[-_]step-?\d|intermediate|[-_]checkpoints?$)",
+    r"[-_]step-?\d|intermediate|[-_]checkpoints?$|-reproduce-)",
     re.IGNORECASE,
 )
-EXCLUDE_TAGS = {"gguf", "awq", "gptq", "onnx", "mlx", "peft", "lora", "adapter"}
+# "music": song and score generators the Hub files under text-generation.
+EXCLUDE_TAGS = {"gguf", "awq", "gptq", "onnx", "mlx", "peft", "lora", "adapter", "music"}
+
+IN_SCOPE_PIPELINES = ("text-generation", "image-text-to-text")
+# Repos whose card declares neither a pipeline nor a library, so nothing on
+# the Hub says they generate text; read by a person and named here.
+UNTAGGED_GENERATORS = {"gqszhanshijin/Steel-LLM"}
 
 PER_ORG_CAP = 40  # top downloads per org; long-tail checkpoints add noise
 
@@ -108,8 +114,9 @@ def in_scope(row: dict) -> bool:
     tags = set(row["tags"].lower().split("|"))
     # Mistral ships its weights in its own format, so the Hub infers no
     # pipeline tag; a repo that declares vLLM serving is still a generator.
-    untagged_generator = not row["pipeline_tag"] and "vllm" in tags
-    if row["pipeline_tag"] not in ("text-generation", "image-text-to-text") and not untagged_generator:
+    untagged_generator = not row["pipeline_tag"] and (
+        "vllm" in tags or row["repo_id"] in UNTAGGED_GENERATORS)
+    if row["pipeline_tag"] not in IN_SCOPE_PIPELINES and not untagged_generator:
         return False
     name = row["repo_id"].split("/")[-1]
     if EXCLUDE_NAME_RE.search(name):
@@ -126,13 +133,17 @@ def include(row: dict) -> bool:
 
 
 def unmapped_namespace_leads(repos: list) -> list:
-    """One review row per namespace with in-scope repos and no org mapping,
-    so a new lab is noticed instead of silently skipped."""
-    counts = Counter(r["namespace"] for r in repos if not r["org_id"] and in_scope(r))
+    """One review row per namespace with no org mapping and in-scope repos
+    that name no base model, so a new lab is noticed instead of silently
+    skipped. A namespace of finetunes and requantized copies only is not
+    a lab's release and is not queued."""
+    counts = Counter(r["namespace"] for r in repos
+                     if not r["org_id"] and in_scope(r) and "base_model:" not in r["tags"])
     return [{
         "kind": "hf_unmapped_namespace", "left_source": "huggingface", "left_key": ns,
         "right_source": "", "right_key": "", "score": "",
-        "note": f"{n} in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss",
+        "note": f"{n} in-scope repos naming no base model; "
+                "add to pull_hf.NAMESPACE_TO_ORG or dismiss",
     } for ns, n in sorted(counts.items())]
 
 

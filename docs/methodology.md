@@ -24,9 +24,14 @@ We care most about LLMs, VLMs, and multimodal models, in this order:
    Xiaohongshu), and US labs outside tier 1 (Apple, Salesforce, ServiceNow,
    Arcee, Prime Intellect, Zyphra, Writer, Inception Labs, Thinking
    Machines, Poolside, Perceptron), plus BigScience
-   and TinyLlama for the open-model history
+   and TinyLlama for the open-model history, and small releases that
+   publish their training data and code (M-A-P's MAP-Neo, ChuXin, INF's
+   OpenCoder, Steel-LLM)
 4. Other open-weight models (Hugging Face; ModelScope for the Chinese
-   labs)
+   labs). The Hub's top 300 `text-generation` repos by downloads, by
+   likes and by trending score are read every day; a namespace in them
+   that no lab maps to, with a repo that names no base model, is queued
+   as `hf_unmapped_namespace` for a person to add or dismiss
 5. Older models (GPT-1/2/3, BERT era), usually as leads first
 
 ## How we date a row
@@ -219,6 +224,10 @@ match. We keep that bar high on purpose.
   Hub is sweepable and vendor blogs are not.
 - Wayback first captures lag by months for small repos, so many Hub
   dates stay `inferred` even when they are right.
+- No Hub ranking reaches a model with a few dozen likes. A small lab
+  enters only when a person adds its namespace to
+  `pull_hf.NAMESPACE_TO_ORG`; ChuXin (16 likes) and Steel-LLM (5 likes)
+  came in that way.
 - ModelScope is swept for the Chinese labs' namespaces only; a Hub
   model whose lab has no ModelScope presence gets no twin and stays
   `inferred` until a capture or a curated source dates it.

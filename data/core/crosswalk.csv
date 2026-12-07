@@ -12,6 +12,8 @@ afm-4-5b-base-pre-anneal,semantic_scholar,97803ac38c2dedd85fde1e96f2ba799fedd0b7
 afm-4-5b-preview,huggingface,arcee-ai/AFM-4.5B-Preview
 afm-4-5b-preview,openalex,W4403345223
 afm-4-5b-preview,semantic_scholar,97803ac38c2dedd85fde1e96f2ba799fedd0b7f9
+agentcpm-explore,huggingface,openbmb/AgentCPM-Explore
+agentcpm-report,huggingface,openbmb/AgentCPM-Report
 ahn-dn-for-qwen-2-5-instruct-14b,huggingface,ByteDance-Seed/AHN-DN-for-Qwen-2.5-Instruct-14B
 ahn-dn-for-qwen-2-5-instruct-14b,openalex,W4415098413
 ahn-dn-for-qwen-2-5-instruct-14b,semantic_scholar,c7e97e22da90d07382a0588e6df74002ed195409
@@ -44,6 +46,7 @@ ai21-jamba-reasoning-3b,semantic_scholar,93e6a281f02d0269c4d7730595727e821857a76
 ai21-jamba2-3b,huggingface,ai21labs/AI21-Jamba2-3B
 ai21-jamba2-mini,huggingface,ai21labs/AI21-Jamba2-Mini
 ai21-jamba2-mini,huggingface,ai21labs/AI21-Jamba2-Mini-FP8
+aion-1-0-instruct-2-3b,huggingface,microsoft/Aion-1.0-Instruct-2.3B
 aliceai-foundation-80b-a3b-base,huggingface,yandex/AliceAI-Foundation-80B-A3B-Base
 alpaca-dragon-smaug-slerp,huggingface,arcee-ai/Alpaca-Dragon-Smaug-Slerp
 amazon-nova-lite,epoch,Amazon Nova Lite
@@ -115,6 +118,8 @@ apriel-h1-15b-thinker-sft,huggingface,ServiceNow-AI/Apriel-H1-15b-Thinker-SFT
 apriel-nemotron-15b-thinker,huggingface,ServiceNow-AI/Apriel-Nemotron-15b-Thinker
 apriel-nemotron-15b-thinker,semantic_scholar,730cb00fcd153103c8a73cd9f2b73753cb461c0f
 aprielguard,huggingface,ServiceNow-AI/AprielGuard
+ar-stablelm-2-base,huggingface,stabilityai/ar-stablelm-2-base
+arcee-agent,huggingface,arcee-ai/Arcee-Agent
 arcee-blitz,huggingface,arcee-ai/Arcee-Blitz
 arcee-lite,huggingface,arcee-ai/arcee-lite
 arcee-maestro-7b-preview,huggingface,arcee-ai/Arcee-Maestro-7B-Preview
@@ -187,6 +192,7 @@ bilingual-gpt-neox-4b-8k,huggingface,rinna/bilingual-gpt-neox-4b-8k
 bilingual-gpt-neox-4b-instruction-ppo,huggingface,rinna/bilingual-gpt-neox-4b-instruction-ppo
 bilingual-gpt-neox-4b-instruction-sft,huggingface,rinna/bilingual-gpt-neox-4b-instruction-sft
 bilingual-gpt-neox-4b-instruction-sft,semantic_scholar,29f8472d8d762cb04a754c5a4c6761d325a0b328
+bilingual-gpt-neox-4b-minigpt4,huggingface,rinna/bilingual-gpt-neox-4b-minigpt4
 bimedix2-4b,huggingface,MBZUAI/BiMediX2-4B
 bimedix2-4b,openalex,W4405281491
 bimedix2-4b,semantic_scholar,24e3840c055df7aab74013fedfa7f8140f1e8186
@@ -206,6 +212,8 @@ bitcpm-cann-3b,huggingface,openbmb/BitCPM-CANN-3B
 bitcpm-cann-3b-unquantized,huggingface,openbmb/BitCPM-CANN-3B-unquantized
 bitcpm-cann-8b,huggingface,openbmb/BitCPM-CANN-8B
 bitcpm-cann-8b-unquantized,huggingface,openbmb/BitCPM-CANN-8B-unquantized
+bitnet-b1-58-2b-4t,huggingface,microsoft/bitnet-b1.58-2B-4T
+bitnet-b1-58-2b-4t,huggingface,microsoft/bitnet-b1.58-2B-4T-bf16
 blip2-flan-t5-xl,huggingface,Salesforce/blip2-flan-t5-xl
 blip2-flan-t5-xxl,huggingface,Salesforce/blip2-flan-t5-xxl
 blip2-opt-2-7b,huggingface,Salesforce/blip2-opt-2.7b
@@ -289,6 +297,11 @@ casa-qwen2-5-vl-3b,huggingface,kyutai/CASA-Qwen2_5-VL-3B
 casa-qwen2-5-vl-3b,semantic_scholar,86fd8f4be80a7124c973eed252ac7b256f4f80fb
 casa-qwen2-5-vl-3b-shared,huggingface,kyutai/CASA-Qwen2_5-VL-3B-Shared
 casa-qwen2-5-vl-3b-shared,semantic_scholar,86fd8f4be80a7124c973eed252ac7b256f4f80fb
+cellgemma-e4b,huggingface,google/cellgemma-e4b
+chatmusician,huggingface,m-a-p/ChatMusician
+chatmusician-base,huggingface,m-a-p/ChatMusician-Base
+chuxin-1-6b-1m,huggingface,chuxin-llm/Chuxin-1.6B-1M
+chuxin-1-6b-base,huggingface,chuxin-llm/Chuxin-1.6B-Base
 circuit-sparsity,huggingface,openai/circuit-sparsity
 claude-2,anthropic_api,claude-2.0
 claude-2,text_surface_forms,Claude
@@ -432,6 +445,8 @@ coda-v0-instruct,huggingface,Salesforce/CoDA-v0-Instruct
 coda-v0-instruct,openalex,W4414968642
 coda-v0-instruct,semantic_scholar,8c01a7f1ab8d2856a63210cb32c459dc5a166f08
 codegeex4-all-9b,huggingface,zai-org/codegeex4-all-9b
+codegen-16b-mono,huggingface,Salesforce/codegen-16B-mono
+codegen-16b-multi,huggingface,Salesforce/codegen-16B-multi
 codegen-2b-mono,huggingface,Salesforce/codegen-2B-mono
 codegen-2b-mono,openalex,W4226485558
 codegen-2b-mono,semantic_scholar,38115e80d805fb0fb8f090dc88ced4b24be07878
@@ -462,6 +477,7 @@ codegen2-1b-p,semantic_scholar,886e0962479ec6dac563666399ca4c96a468fcaa
 codegen25-7b-instruct-p,huggingface,Salesforce/codegen25-7b-instruct_P
 codegen25-7b-instruct-p,openalex,W4368755703
 codegen25-7b-instruct-p,semantic_scholar,886e0962479ec6dac563666399ca4c96a468fcaa
+codegen25-7b-mono-p,huggingface,Salesforce/codegen25-7b-mono_P
 codegen25-7b-multi-p,huggingface,Salesforce/codegen25-7b-multi_P
 codegen25-7b-multi-p,openalex,W4368755703
 codegen25-7b-multi-p,semantic_scholar,886e0962479ec6dac563666399ca4c96a468fcaa
@@ -491,6 +507,7 @@ codellama-7b-python,huggingface,codellama/CodeLlama-7b-Python-hf
 codellama-7b-python,huggingface,meta-llama/CodeLlama-7b-Python-hf
 codellama-7b-python,openalex,W4386185625
 codellama-7b-python,semantic_scholar,0b0debb710366cdff461938c80763eace1651af6
+codellama13b-instruct-260k-synthesis,huggingface,stabilityai/codellama13b_instruct_260k_synthesis
 codestral,epoch,Codestral
 codestral,huggingface,mistralai/Codestral-22B-v0.1
 codestral,models_dev,kilo/mistralai/codestral
@@ -544,7 +561,9 @@ contextpilot-e4b,huggingface,tencent/ContextPilot-E4B
 contextpilot-e4b,openalex,W7204779959
 contextpilot-e4b,semantic_scholar,382f16965bf78745586bbe36d53cc07f39340312
 cosmo-1b,huggingface,HuggingFaceTB/cosmo-1b
+cosmos-reason1-7b,huggingface,nvidia/Cosmos-Reason1-7B
 cosmos-reason2-2b,huggingface,nvidia/Cosmos-Reason2-2B
+cosmos-reason2-32b,huggingface,nvidia/Cosmos-Reason2-32B
 cosmos-reason2-8b,huggingface,nvidia/Cosmos-Reason2-8B
 cosmos3-nano,huggingface,nvidia/Cosmos3-Nano
 cosmos3-super,huggingface,nvidia/Cosmos3-Super
@@ -555,6 +574,9 @@ crystal,semantic_scholar,9266dc3c65334e36a12fef7e4b231091d346b8a4
 crystalchat,huggingface,IFM/CrystalChat
 crystalchat,openalex,W4389708455
 crystalchat,semantic_scholar,9266dc3c65334e36a12fef7e4b231091d346b8a4
+ct-llm-base,huggingface,m-a-p/CT-LLM-Base
+ct-llm-sft,huggingface,m-a-p/CT-LLM-SFT
+ct-llm-sft-dpo,huggingface,m-a-p/CT-LLM-SFT-DPO
 ctm-imagenet,huggingface,SakanaAI/ctm-imagenet
 ctm-imagenet,semantic_scholar,3dbd7498fe5d6b0eb6db113b1ceafb654dc55378
 ctm-maze-large,huggingface,SakanaAI/ctm-maze-large
@@ -895,6 +917,8 @@ doubao-seed-evolving,epoch,Doubao Seed Evolving
 doubao-seed-evolving,models_dev,ofox/volcengine/doubao-seed-evolving
 e1-acereason-14b,huggingface,Salesforce/E1-AceReason-14B
 e1-code-14b,huggingface,Salesforce/E1-Code-14B
+eagle2-2b,huggingface,nvidia/Eagle2-2B
+eagle2-5-8b,huggingface,nvidia/Eagle2.5-8B
 ergo-1-0,models_dev,engy/ergo-1.0
 ergo-1-0,models_dev,kilo/amazon/ergo-1.0
 ergo-1-0,openrouter,amazon/ergo-1.0
@@ -1064,6 +1088,9 @@ falcon3-mamba-7b-base,semantic_scholar,9a43f2744e70b122b4e2b8d017d3cb968d939f1d
 falcon3-mamba-7b-instruct,huggingface,tiiuae/Falcon3-Mamba-7B-Instruct
 falcon3-mamba-7b-instruct,openalex,W4403346143
 falcon3-mamba-7b-instruct,semantic_scholar,9a43f2744e70b122b4e2b8d017d3cb968d939f1d
+fara-7b,huggingface,microsoft/Fara-7B
+fara1-5-27b,huggingface,microsoft/Fara1.5-27B
+fara1-5-9b,huggingface,microsoft/Fara1.5-9B
 fastvlm-0-5b,huggingface,apple/FastVLM-0.5B
 fastvlm-0-5b,semantic_scholar,947a12e4f09ecc8d2abfe577bbdf978d79b2c556
 fastvlm-1-5b,huggingface,apple/FastVLM-1.5B
@@ -1079,6 +1106,7 @@ florence-2-base-ft,huggingface,microsoft/Florence-2-base-ft
 florence-2-base-ft,semantic_scholar,441bada9aa6dfd1f94d45d20e0f7eb060d59dd30
 florence-2-large,huggingface,microsoft/Florence-2-large
 florence-2-large,semantic_scholar,441bada9aa6dfd1f94d45d20e0f7eb060d59dd30
+florence-2-large-ft,huggingface,microsoft/Florence-2-large-ft
 fugu-max,models_dev,aimlapi/sakana/fugu-max
 fugu-max,models_dev,vercel/sakana/fugu-max
 fugu-max,openrouter,sakana/fugu-max
@@ -1088,6 +1116,7 @@ fugu-ultra,openrouter,sakana/fugu-ultra
 fugu-ultra-v2,models_dev,aimlapi/sakana/fugu-ultra-v2
 fugu-ultra-v2,models_dev,vercel/sakana/fugu-ultra-v2
 fugu-ultra-v2,openrouter,sakana/fugu-ultra-v2
+functiongemma-270m-it,huggingface,google/functiongemma-270m-it
 gelab-zero-4b-preview,huggingface,stepfun-ai/GELab-Zero-4B-preview
 gemini-1-0-pro,google_api,gemini-1.0-pro
 gemini-1-0-pro,google_api,gemini-pro
@@ -1236,6 +1265,7 @@ gemma-2-2b,huggingface,google/gemma-2-2b
 gemma-2-2b-it,epoch,Gemma 2 2B
 gemma-2-2b-it,huggingface,google/gemma-2-2b-it
 gemma-2-2b-it,models_dev,nvidia/google/gemma-2-2b-it
+gemma-2-9b,huggingface,google/gemma-2-9b
 gemma-2-9b-it,epoch,Gemma 2 9B
 gemma-2-9b-it,huggingface,google/gemma-2-9b-it
 gemma-2-9b-it,models_dev,helicone/gemma2-9b-it
@@ -1245,8 +1275,11 @@ gemma-3-12b-it,models_dev,aimlapi/google/gemma-3-12b-it
 gemma-3-12b-it,models_dev,helicone/gemma-3-12b-it
 gemma-3-12b-it,models_dev,nano-gpt/unsloth/gemma-3-12b-it
 gemma-3-12b-it,openrouter,google/gemma-3-12b-it
+gemma-3-12b-pt,huggingface,google/gemma-3-12b-pt
 gemma-3-1b-it,huggingface,google/gemma-3-1b-it
+gemma-3-1b-pt,huggingface,google/gemma-3-1b-pt
 gemma-3-270m,huggingface,google/gemma-3-270m
+gemma-3-270m-it,huggingface,google/gemma-3-270m-it
 gemma-3-27b-it,epoch,Gemma 3 27B
 gemma-3-27b-it,huggingface,google/gemma-3-27b-it
 gemma-3-27b-it,models_dev,aimlapi/google/gemma-3-27b-it
@@ -1260,10 +1293,12 @@ gemma-3-4b-it,models_dev,nano-gpt/unsloth/gemma-3-4b-it
 gemma-3-4b-it,openrouter,google/gemma-3-4b-it
 gemma-3-4b-pt,huggingface,google/gemma-3-4b-pt
 gemma-3n-e2b-it,huggingface,google/gemma-3n-E2B-it
+gemma-3n-e4b-it,huggingface,google/gemma-3n-E4B-it
 gemma-4-12b-it,epoch,Gemma 4 12B
 gemma-4-12b-it,models_dev,kitani/google/gemma-4-12b-it
 gemma-4-12b-it,models_dev,nano-gpt/gemma-4-12b-it
 gemma-4-12b-it,models_dev,pioneer/google/gemma-4-12B-it
+gemma-4-26b-a4b,huggingface,google/gemma-4-26B-A4B
 gemma-4-26b-a4b-it,epoch,Gemma 4 26B A4B
 gemma-4-26b-a4b-it,google_api,gemma-4-26b-a4b-it
 gemma-4-26b-a4b-it,huggingface,google/gemma-4-26B-A4B-it
@@ -1842,6 +1877,7 @@ granite-3-0-8b-instruct,huggingface,ibm-granite/granite-3.0-8b-instruct
 granite-3-1-1b-a400m-base,huggingface,ibm-granite/granite-3.1-1b-a400m-base
 granite-3-1-1b-a400m-instruct,huggingface,ibm-granite/granite-3.1-1b-a400m-instruct
 granite-3-1-2b-instruct,huggingface,ibm-granite/granite-3.1-2b-instruct
+granite-3-1-3b-a800m-base,huggingface,ibm-granite/granite-3.1-3b-a800m-base
 granite-3-1-3b-a800m-instruct,huggingface,ibm-granite/granite-3.1-3b-a800m-instruct
 granite-3-1-8b-instruct,huggingface,ibm-granite/granite-3.1-8b-instruct
 granite-3-2-2b-instruct,huggingface,ibm-granite/granite-3.2-2b-instruct
@@ -1859,6 +1895,8 @@ granite-4-0-1b-base,huggingface,ibm-granite/granite-4.0-1b-base
 granite-4-0-350m,huggingface,ibm-granite/granite-4.0-350m
 granite-4-0-350m-base,huggingface,ibm-granite/granite-4.0-350m-base
 granite-4-0-3b-vision,huggingface,ibm-granite/granite-4.0-3b-vision
+granite-4-0-h-1b,huggingface,ibm-granite/granite-4.0-h-1b
+granite-4-0-h-350m,huggingface,ibm-granite/granite-4.0-h-350m
 granite-4-0-h-micro,epoch,Granite-4.0-H-Micro
 granite-4-0-h-micro,huggingface,ibm-granite/granite-4.0-h-micro
 granite-4-0-h-micro,models_dev,aimlapi/ibm-granite/granite-4.0-h-micro
@@ -1890,6 +1928,7 @@ granite-4-2-8b,models_dev,kilo/ibm-granite/granite-4.2-8b
 granite-4-2-8b,models_dev,wandb/ibm-granite/granite-4.2-8b
 granite-4-2-8b,openrouter,ibm-granite/granite-4.2-8b
 granite-docling-258m,huggingface,ibm-granite/granite-docling-258M
+granite-docling-v2-500m,huggingface,ibm-granite/granite-docling-v2-500m
 granite-guardian-3-3-8b,huggingface,ibm-granite/granite-guardian-3.3-8b
 granite-guardian-3-3-8b,openalex,W4405273924
 granite-guardian-3-3-8b,semantic_scholar,f6fc87f309be11abbdfa123e2351562c3f4d81f5
@@ -1898,6 +1937,8 @@ granite-guardian-4-1-8b,openalex,W4405273924
 granite-guardian-4-1-8b,semantic_scholar,f6fc87f309be11abbdfa123e2351562c3f4d81f5
 granite-swash-2b,huggingface,ibm-granite/granite-swash-2b
 granite-swash-3b-a600m,huggingface,ibm-granite/granite-swash-3b-a600m
+granite-switch-4-1-8b,huggingface,ibm-granite/granite-switch-4.1-8b
+granite-vision-3-2-2b,huggingface,ibm-granite/granite-vision-3.2-2b
 granite-vision-4-1-4b,huggingface,ibm-granite/granite-vision-4.1-4b
 grok-1,huggingface,xai-org/grok-1
 grok-3,epoch,Grok 3
@@ -2049,10 +2090,12 @@ hy3-preview,huggingface,tencent/Hy3-preview
 hy3-preview,models_dev,aihubmix/hy3-preview
 hy3-preview,openrouter,tencent/hy3-preview
 hy3-preview-base,huggingface,tencent/Hy3-preview-Base
+hy4-base,huggingface,tencent/Hy4-base
 hy4-flash,huggingface,tencent/Hy4-flash
 hy4-flash,huggingface,tencent/Hy4-flash-FP8
 hy4-flash,models_dev,crossmodel/tencent/hy4-flash
 hy4-flash,openrouter,tencent/hy4-flash
+hy4-flash-base,huggingface,tencent/Hy4-flash-base
 hy4-preview,huggingface,tencent/Hy4-preview
 hy4-preview,huggingface,tencent/Hy4-preview-FP8
 hy4-preview,models_dev,aihubmix/hy4-preview
@@ -2066,6 +2109,13 @@ hyperclovax-seed-think-14b,openalex,W4416843751
 hyperclovax-seed-think-14b,semantic_scholar,e98f668a188c919d7e3089d8c2bce3eb154fb01d
 hyperclovax-seed-think-32b,huggingface,naver-hyperclovax/HyperCLOVAX-SEED-Think-32B
 hyperclovax-seed-vision-instruct-3b,huggingface,naver-hyperclovax/HyperCLOVAX-SEED-Vision-Instruct-3B
+inf-34b-base,huggingface,infly/INF-34B-Base
+inf-34b-chat,huggingface,infly/INF-34B-Chat
+inf-az-7b,huggingface,infly/INF-AZ-7B-0524
+infindo-qwen3-32b-preview,huggingface,infly/INFIndo-Qwen3-32B-Preview
+infinity-parser2-flash,huggingface,infly/Infinity-Parser2-Flash
+infinity-parser2-pro,huggingface,infly/Infinity-Parser2-Pro
+inflogic-qwen2-5-32b-rl-preview,huggingface,infly/INFLogic-Qwen2.5-32B-RL-Preview
 inkling,epoch,Inkling
 inkling,huggingface,thinkingmachines/Inkling
 inkling,models_dev,thinkingmachines/thinkingmachines/Inkling
@@ -2218,6 +2268,10 @@ japanese-gpt-neox-3-6b-instruction-ppo,huggingface,rinna/japanese-gpt-neox-3.6b-
 japanese-gpt-neox-3-6b-instruction-sft-v2,huggingface,rinna/japanese-gpt-neox-3.6b-instruction-sft-v2
 japanese-gpt-neox-3-6b-instruction-sft-v2,semantic_scholar,29f8472d8d762cb04a754c5a4c6761d325a0b328
 japanese-gpt-neox-small,huggingface,rinna/japanese-gpt-neox-small
+japanese-stablelm-2-base-1-6b,huggingface,stabilityai/japanese-stablelm-2-base-1_6b
+japanese-stablelm-2-instruct-1-6b,huggingface,stabilityai/japanese-stablelm-2-instruct-1_6b
+japanese-stablelm-3b-4e1t-base,huggingface,stabilityai/japanese-stablelm-3b-4e1t-base
+japanese-stablelm-3b-4e1t-instruct,huggingface,stabilityai/japanese-stablelm-3b-4e1t-instruct
 japanese-stablelm-base-alpha-7b,huggingface,stabilityai/japanese-stablelm-base-alpha-7b
 japanese-stablelm-base-beta-70b,huggingface,stabilityai/japanese-stablelm-base-beta-70b
 japanese-stablelm-base-beta-7b,huggingface,stabilityai/japanese-stablelm-base-beta-7b
@@ -2225,12 +2279,15 @@ japanese-stablelm-base-gamma-7b,huggingface,stabilityai/japanese-stablelm-base-g
 japanese-stablelm-base-gamma-7b,openalex,W4387561528
 japanese-stablelm-base-gamma-7b,semantic_scholar,db633c6b1c286c0386f0078d8a2e6224e03a6227
 japanese-stablelm-base-ja-vocab-beta-7b,huggingface,stabilityai/japanese-stablelm-base-ja_vocab-beta-7b
+japanese-stablelm-instruct-alpha-7b,huggingface,stabilityai/japanese-stablelm-instruct-alpha-7b
+japanese-stablelm-instruct-alpha-7b-v2,huggingface,stabilityai/japanese-stablelm-instruct-alpha-7b-v2
 japanese-stablelm-instruct-beta-70b,huggingface,stabilityai/japanese-stablelm-instruct-beta-70b
 japanese-stablelm-instruct-beta-7b,huggingface,stabilityai/japanese-stablelm-instruct-beta-7b
 japanese-stablelm-instruct-gamma-7b,huggingface,stabilityai/japanese-stablelm-instruct-gamma-7b
 japanese-stablelm-instruct-gamma-7b,openalex,W4387561528
 japanese-stablelm-instruct-gamma-7b,semantic_scholar,db633c6b1c286c0386f0078d8a2e6224e03a6227
 japanese-stablelm-instruct-ja-vocab-beta-7b,huggingface,stabilityai/japanese-stablelm-instruct-ja_vocab-beta-7b
+justrl-ii-base-model,huggingface,openbmb/JustRL-II-base-model
 k-exaone-2-0-750b-a37b,huggingface,LGAI-EXAONE/K-EXAONE-2.0-750B-A37B
 k-exaone-2-0-750b-a37b,huggingface,LGAI-EXAONE/K-EXAONE-2.0-750B-A37B-FP8
 k-exaone-2-0-750b-a37b,openalex,W7196990022
@@ -2374,6 +2431,7 @@ kimi-vl-a3b-thinking-2506,semantic_scholar,0da15253f25c1b3581216a818f1c2709adae1
 kolibri-1,huggingface,Aleph-Alpha/Kolibri-1
 kolibri-1,huggingface,Aleph-Alpha/Kolibri-1-BF16
 kolibri-1-1,huggingface,Aleph-Alpha/Kolibri-1.1
+kun-labelmodel,huggingface,m-a-p/Kun-LabelModel
 kwaicoder-23b-a4b-v1,huggingface,Kwaipilot/KwaiCoder-23B-A4B-v1
 kwaicoder-ds-v2-lite-base,huggingface,Kwaipilot/KwaiCoder-DS-V2-Lite-Base
 laguna-m-1,huggingface,poolside/Laguna-M.1
@@ -2455,9 +2513,11 @@ lfm2-1-2b,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
 lfm2-1-2b-extract,huggingface,LiquidAI/LFM2-1.2B-Extract
 lfm2-1-2b-extract,openalex,W4416982472
 lfm2-1-2b-extract,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
+lfm2-1-2b-rag,huggingface,LiquidAI/LFM2-1.2B-RAG
 lfm2-2-6b,huggingface,LiquidAI/LFM2-2.6B
 lfm2-2-6b,openalex,W4416982472
 lfm2-2-6b,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
+lfm2-2-6b-exp,huggingface,LiquidAI/LFM2-2.6B-Exp
 lfm2-2-6b-longevity,huggingface,LiquidAI/LFM2-2.6B-Longevity
 lfm2-2-6b-longevity,openalex,W4416982472
 lfm2-2-6b-longevity,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
@@ -2467,6 +2527,9 @@ lfm2-24b-a2b,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
 lfm2-350m,huggingface,LiquidAI/LFM2-350M
 lfm2-350m,openalex,W4416982472
 lfm2-350m,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
+lfm2-350m-extract,huggingface,LiquidAI/LFM2-350M-Extract
+lfm2-350m-math,huggingface,LiquidAI/LFM2-350M-Math
+lfm2-350m-pii-extract-jp,huggingface,LiquidAI/LFM2-350M-PII-Extract-JP
 lfm2-5-1-2b-base,huggingface,LiquidAI/LFM2.5-1.2B-Base
 lfm2-5-1-2b-base,openalex,W4416982472
 lfm2-5-1-2b-base,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
@@ -2504,15 +2567,18 @@ lfm2-5-350m-base,huggingface,LiquidAI/LFM2.5-350M-Base
 lfm2-5-350m-base,openalex,W4416982472
 lfm2-5-350m-base,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
 lfm2-5-8b-a1b,huggingface,LiquidAI/LFM2.5-8B-A1B
+lfm2-5-8b-a1b-base,huggingface,LiquidAI/LFM2.5-8B-A1B-Base
 lfm2-5-8b-a1b-dspark,huggingface,LiquidAI/LFM2.5-8B-A1B-DSpark
 lfm2-5-vl-1-6b,huggingface,LiquidAI/LFM2.5-VL-1.6B
 lfm2-5-vl-1-6b,openalex,W4416982472
 lfm2-5-vl-1-6b,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
+lfm2-5-vl-1-6b-extract,huggingface,LiquidAI/LFM2.5-VL-1.6B-Extract
 lfm2-5-vl-3b,huggingface,LiquidAI/LFM2.5-VL-3B
 lfm2-5-vl-3b,semantic_scholar,88b556a6108b98cd0e12ae2945cc6597fff9101c
 lfm2-5-vl-450m,huggingface,LiquidAI/LFM2.5-VL-450M
 lfm2-5-vl-450m,openalex,W4416982472
 lfm2-5-vl-450m,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
+lfm2-5-vl-450m-extract,huggingface,LiquidAI/LFM2.5-VL-450M-Extract
 lfm2-700m,huggingface,LiquidAI/LFM2-700M
 lfm2-700m,openalex,W4416982472
 lfm2-700m,semantic_scholar,dcedb2b0f21d5731144d6475363b37deaf634ce0
@@ -2541,6 +2607,7 @@ ling-2-5-1t,huggingface,inclusionAI/Ling-2.5-1T
 ling-2-6-1t,huggingface,inclusionAI/Ling-2.6-1T
 ling-2-6-1t,openalex,W7164921163
 ling-2-6-1t,semantic_scholar,5ef7aa7efaf62e28fe9402f4d31da8190257403f
+ling-2-6-1t-base,huggingface,inclusionAI/Ling-2.6-1T-base
 ling-2-6-flash,epoch,Ling-2.6-flash
 ling-2-6-flash,huggingface,inclusionAI/Ling-2.6-flash
 ling-2-6-flash,models_dev,requesty/ling-2.6-flash
@@ -2614,11 +2681,13 @@ ling-lite-1-5,huggingface,inclusionAI/Ling-lite-1.5
 ling-lite-1-5,semantic_scholar,075ed3f43edc114b1942ee8f98a0894a16fee3f5
 ling-lite-1-5-2507,huggingface,inclusionAI/Ling-lite-1.5-2507
 ling-lite-1-5-2507,semantic_scholar,075ed3f43edc114b1942ee8f98a0894a16fee3f5
+ling-lite-base-1-5,huggingface,inclusionAI/Ling-lite-base-1.5
 ling-mini-2-0,huggingface,inclusionAI/Ling-mini-2.0
 ling-mini-2-0,openalex,W4415203133
 ling-mini-2-0,semantic_scholar,fe100060a35c19a6c538e0453cdf3662ec015199
 ling-plus,huggingface,inclusionAI/Ling-plus
 ling-plus,semantic_scholar,075ed3f43edc114b1942ee8f98a0894a16fee3f5
+ling-plus-base,huggingface,inclusionAI/Ling-plus-base
 lingsante-3-1-air-vl,huggingface,inclusionAI/LingSante-3.1-air-VL
 lingsante-3-1-air-vl,models_dev,deepinfra/inclusionAI/LingSante-3.1-air-VL
 lingsante-3-1-air-vl,openrouter,inclusionai/lingsante-3.1-air-vl
@@ -2807,6 +2876,7 @@ llama-guard-4-12b,models_dev,deepinfra/meta-llama/Llama-Guard-4-12B
 llama-guard-4-12b,models_dev,nvidia/meta/llama-guard-4-12b
 llama-guard-4-12b,openrouter,meta-llama/llama-guard-4-12b
 llamaguard-7b,huggingface,meta-llama/LlamaGuard-7b
+llava-med-v1-5-mistral-7b,huggingface,microsoft/llava-med-v1.5-mistral-7b
 llava-meta-llama-3-8b-instruct,huggingface,MBZUAI/LLaVA-Meta-Llama-3-8B-Instruct
 llava-meta-llama-3-8b-instruct-ft,huggingface,MBZUAI/LLaVA-Meta-Llama-3-8B-Instruct-FT
 llava-phi-3-mini-4k-instruct,huggingface,MBZUAI/LLaVA-Phi-3-mini-4k-instruct
@@ -2903,12 +2973,14 @@ loopedlm-p2-huginn-s-parcae,semantic_scholar,115f31acf6bfbbbb76a51ff96e2f39cecee
 mage-vl,huggingface,microsoft/Mage-VL
 mage-vl,openalex,W7171699370
 mage-vl,semantic_scholar,625e912e2c03834747c1ab8240aec6cc8b62ec99
+mage-vl-cowork,huggingface,microsoft/Mage-VL-Cowork
 magistral-small-2506,huggingface,mistralai/Magistral-Small-2506
 magistral-small-2506,openalex,W4417357103
 magistral-small-2506,semantic_scholar,568dde53ebd55103129eb9cdbe86014d34d8a47d
 magistral-small-2509,huggingface,mistralai/Magistral-Small-2509
 magistral-small-2509,openalex,W4417357103
 magistral-small-2509,semantic_scholar,568dde53ebd55103129eb9cdbe86014d34d8a47d
+maira-2,huggingface,microsoft/maira-2
 mamba-codestral-7b-v0-1,huggingface,mistralai/Mamba-Codestral-7B-v0.1
 marin-32b-base,huggingface,marin-community/marin-32b-base
 marin-8b-base,huggingface,marin-community/marin-8b-base
@@ -2920,7 +2992,9 @@ mbzuai-ain,semantic_scholar,1e17cce2e4f0a4731a47759b16f961c4448d29f5
 mbzuai-k2,huggingface,IFM/K2
 medgemma-1-5-4b-it,huggingface,google/medgemma-1.5-4b-it
 medgemma-27b-it,huggingface,google/medgemma-27b-it
+medgemma-27b-text-it,huggingface,google/medgemma-27b-text-it
 medgemma-4b-it,huggingface,google/medgemma-4b-it
+mediphi-instruct,huggingface,microsoft/MediPhi-Instruct
 medix-r1-2b,huggingface,MBZUAI/MediX-R1-2B
 medix-r1-2b,openalex,W7131887876
 medix-r1-2b,semantic_scholar,739ad45c3fe363823623a695cf2c1eff38281d68
@@ -3451,6 +3525,7 @@ nemotron-3-5-content-safety,openrouter,nvidia/nemotron-3.5-content-safety:free
 nemotron-3-5-lightning,epoch,Nemotron 3.5 Lightning
 nemotron-3-5-lightning,models_dev,kilo/nvidia/nemotron-3.5-lightning
 nemotron-3-5-lightning,openrouter,nvidia/nemotron-3.5-lightning
+nemotron-3-5-parse,huggingface,nvidia/Nemotron-3.5-Parse
 nemotron-3-5-super-vl,models_dev,cheapest-token/nemotron-3.5-super-vl
 nemotron-3-5-super-vl,models_dev,digitalocean/nemotron-3.5-super-vl
 nemotron-3-5-super-vl,openrouter,nvidia/nemotron-3.5-super-vl
@@ -3477,10 +3552,15 @@ nemotron-3-ultra,openalex,W7117311976
 nemotron-3-ultra,semantic_scholar,4324fc31d90cd55b64f8fc7ed16e77fd1e46b890
 nemotron-3-ultra-550b-a55b,models_dev,nvidia/nvidia/nemotron-3-ultra-550b-a55b
 nemotron-3-ultra-550b-a55b,openrouter,nvidia/nemotron-3-ultra-550b-a55b
+nemotron-h-56b-base-8k,huggingface,nvidia/Nemotron-H-56B-Base-8K
+nemotron-h-8b-base-8k,huggingface,nvidia/Nemotron-H-8B-Base-8K
 nemotron-labs-diffusion-3b,huggingface,nvidia/Nemotron-Labs-Diffusion-3B
 nemotron-labs-diffusion-8b,huggingface,nvidia/Nemotron-Labs-Diffusion-8B
 nemotron-labs-diffusion-8b-base,huggingface,nvidia/Nemotron-Labs-Diffusion-8B-Base
 nemotron-mini-4b-instruct,huggingface,nvidia/Nemotron-Mini-4B-Instruct
+neo-7b,huggingface,m-a-p/neo_7b
+neo-7b-instruct-v0-1,huggingface,m-a-p/neo_7b_instruct_v0.1
+neo-7b-sft-v0-1,huggingface,m-a-p/neo_7b_sft_v0.1
 nex-n2-5-max,huggingface,nex-agi/Nex-N2.5-Max
 nex-n2-5-max-dspark,huggingface,nex-agi/Nex-N2.5-Max-DSpark
 nex-n2-5-mini,huggingface,nex-agi/Nex-N2.5-mini
@@ -3528,16 +3608,22 @@ nova-premier-v1,openrouter,amazon/nova-premier-v1
 nova-pro-v1,models_dev,aimlapi/amazon/nova-pro-v1
 nova-pro-v1,models_dev,cortecs/nova-pro-v1
 nova-pro-v1,openrouter,amazon/nova-pro-v1
+nvidia-nemotron-3-5-bolt-74b-a9b-24gb,huggingface,nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB
+nvidia-nemotron-3-5-bolt-e4b,huggingface,nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16
 nvidia-nemotron-3-5-lightning-30b-a3b,huggingface,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
 nvidia-nemotron-3-5-lightning-30b-a3b-base,huggingface,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Base-BF16
 nvidia-nemotron-3-5-super-vl-120b-a12b,huggingface,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
 nvidia-nemotron-3-nano-30b-a3b,huggingface,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16
 nvidia-nemotron-3-nano-30b-a3b,huggingface,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8
+nvidia-nemotron-3-nano-30b-a3b-base,huggingface,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16
 nvidia-nemotron-3-nano-4b,huggingface,nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
+nvidia-nemotron-3-nano-4b,huggingface,nvidia/NVIDIA-Nemotron-3-Nano-4B-FP8
 nvidia-nemotron-3-super-120b-a12b,huggingface,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16
+nvidia-nemotron-3-super-120b-a12b,huggingface,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8
 nvidia-nemotron-3-ultra-550b-a55b,huggingface,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
 nvidia-nemotron-nano-12b-v2,epoch,NVIDIA-Nemotron-Nano-12B-v2
 nvidia-nemotron-nano-12b-v2,models_dev,amazon-bedrock/nvidia.nemotron-nano-12b-v2
+nvidia-nemotron-nano-12b-v2-vl,huggingface,nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16
 nvidia-nemotron-nano-12b-v2-vl,huggingface,nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-FP8
 nvidia-nemotron-nano-9b-v2,epoch,NVIDIA-Nemotron-Nano-9B-v2
 nvidia-nemotron-nano-9b-v2,huggingface,nvidia/NVIDIA-Nemotron-Nano-9B-v2
@@ -3686,6 +3772,20 @@ openai-o3,openrouter,openai/o3
 openai-o3,text_surface_forms,OpenAI o3
 openai-o3,text_surface_forms,o3
 openai-o3,wikipedia,OpenAI o3
+opencodeinterpreter-cl-13b,huggingface,m-a-p/OpenCodeInterpreter-CL-13B
+opencodeinterpreter-cl-34b,huggingface,m-a-p/OpenCodeInterpreter-CL-34B
+opencodeinterpreter-cl-70b,huggingface,m-a-p/OpenCodeInterpreter-CL-70B
+opencodeinterpreter-cl-7b,huggingface,m-a-p/OpenCodeInterpreter-CL-7B
+opencodeinterpreter-ds-1-3b,huggingface,m-a-p/OpenCodeInterpreter-DS-1.3B
+opencodeinterpreter-ds-33b,huggingface,m-a-p/OpenCodeInterpreter-DS-33B
+opencodeinterpreter-ds-6-7b,huggingface,m-a-p/OpenCodeInterpreter-DS-6.7B
+opencodeinterpreter-sc2-15b,huggingface,m-a-p/OpenCodeInterpreter-SC2-15B
+opencodeinterpreter-sc2-3b,huggingface,m-a-p/OpenCodeInterpreter-SC2-3B
+opencodeinterpreter-sc2-7b,huggingface,m-a-p/OpenCodeInterpreter-SC2-7B
+opencoder-1-5b-base,huggingface,infly/OpenCoder-1.5B-Base
+opencoder-1-5b-instruct,huggingface,infly/OpenCoder-1.5B-Instruct
+opencoder-8b-base,huggingface,infly/OpenCoder-8B-Base
+opencoder-8b-instruct,huggingface,infly/OpenCoder-8B-Instruct
 openearthagent,huggingface,MBZUAI/OpenEarthAgent
 openearthagent,semantic_scholar,12004cdde5adbf853753d231b82905d0bf49112b
 openelm-1-1b,huggingface,apple/OpenELM-1_1B
@@ -3714,8 +3814,19 @@ openelm-450m-instruct,openalex,W4395443230
 openelm-450m-instruct,semantic_scholar,db229da82d4821446fb14d084ec58da7d964b7ce
 openreasoning-nemotron-32b,epoch,OpenReasoning-Nemotron-32B
 openreasoning-nemotron-32b,models_dev,nano-gpt/pamanseau/OpenReasoning-Nemotron-32B
+oprover-32b,huggingface,m-a-p/OProver-32B
+oprover-32b-base,huggingface,m-a-p/OProver-32B-Base
+oprover-32b-round1,huggingface,m-a-p/OProver-32B-Round1
+oprover-8b,huggingface,m-a-p/OProver-8B
+oprover-8b-base,huggingface,m-a-p/OProver-8B-Base
+oprover-8b-round1,huggingface,m-a-p/OProver-8B-Round1
+oprover-8b-round2,huggingface,m-a-p/OProver-8B-Round2
+opt-1-3b,huggingface,facebook/opt-1.3b
 opt-125m,huggingface,facebook/opt-125m
+opt-13b,huggingface,facebook/opt-13b
+opt-2-7b,huggingface,facebook/opt-2.7b
 opt-350m,huggingface,facebook/opt-350m
+opt-6-7b,huggingface,facebook/opt-6.7b
 oreal-7b,huggingface,internlm/OREAL-7B
 oreal-7b,openalex,W4407359585
 oreal-7b,semantic_scholar,d53a8091159e7cce328b8cf7b923e21b7b57189a
@@ -3739,7 +3850,10 @@ paligemma,models_dev,nvidia/google/google-paligemma
 paligemma,openalex,W4400601172
 paligemma,semantic_scholar,440d7944dc701dbe4030d3fbad49036700fba788
 paligemma-3b-ft-cococap-448,huggingface,google/paligemma-3b-ft-cococap-448
+paligemma-3b-mix-224,huggingface,google/paligemma-3b-mix-224
 paligemma-3b-pt-224,huggingface,google/paligemma-3b-pt-224
+paligemma2-3b-ft-docci-448,huggingface,google/paligemma2-3b-ft-docci-448
+paligemma2-3b-mix-224,huggingface,google/paligemma2-3b-mix-224
 palmyra-20b-chat,huggingface,Writer/palmyra-20b-chat
 palmyra-3b,huggingface,Writer/palmyra-3B
 palmyra-56b-instruct,huggingface,Writer/Palmyra-56B-Instruct
@@ -3765,6 +3879,10 @@ palmyra-x5,models_dev,merge-gateway/writer/palmyra-x5
 palmyra-x5,openrouter,writer/palmyra-x5
 palo-7b,huggingface,MBZUAI/PALO-7B
 paralleltubedecoding-qwen3-vl-4b,huggingface,MBZUAI/ParallelTubeDecoding-Qwen3-VL-4B
+patent-instruct-extended-40,huggingface,arcee-ai/Patent-Instruct-Extended-40
+patent-instruct-llama-pro,huggingface,arcee-ai/Patent-Instruct-LLaMA-Pro
+patent-instruct-orca-2,huggingface,arcee-ai/Patent-Instruct-Orca-2
+patent-instruct-pro,huggingface,arcee-ai/Patent-Instruct-Pro
 perceptron-mk1,models_dev,kilo/perceptron/perceptron-mk1
 perceptron-mk1,openrouter,perceptron/perceptron-mk1
 perceptron-mk1-5,models_dev,aimlapi/perceptron/perceptron-mk1.5
@@ -3774,6 +3892,7 @@ pharia-1-llm-7b-control,huggingface,Aleph-Alpha/Pharia-1-LLM-7B-control
 pharia-1-llm-7b-control,huggingface,Aleph-Alpha/Pharia-1-LLM-7B-control-hf
 pharia-1-llm-7b-control-aligned,huggingface,Aleph-Alpha/Pharia-1-LLM-7B-control-aligned
 pharia-1-llm-7b-control-aligned,huggingface,Aleph-Alpha/Pharia-1-LLM-7B-control-aligned-hf
+phi-1,huggingface,microsoft/phi-1
 phi-1-5,huggingface,microsoft/phi-1_5
 phi-1-5,openalex,W4386655575
 phi-1-5,semantic_scholar,e26888285436bc7998e5c95102a9beb60144be5e
@@ -3783,8 +3902,11 @@ phi-3-5-moe-instruct,huggingface,microsoft/Phi-3.5-MoE-instruct
 phi-3-5-vision-instruct,huggingface,microsoft/Phi-3.5-vision-instruct
 phi-3-5-vision-instruct,openalex,W4395474395
 phi-3-5-vision-instruct,semantic_scholar,abdceff7d7983cdede9a5aabe6a476d4c72e41a3
+phi-3-medium-128k-instruct,huggingface,microsoft/Phi-3-medium-128k-instruct
+phi-3-medium-4k-instruct,huggingface,microsoft/Phi-3-medium-4k-instruct
 phi-3-mini-128k-instruct,huggingface,microsoft/Phi-3-mini-128k-instruct
 phi-3-mini-4k-instruct,huggingface,microsoft/Phi-3-mini-4k-instruct
+phi-3-small-8k-instruct,huggingface,microsoft/Phi-3-small-8k-instruct
 phi-3-vision-128k-instruct,huggingface,microsoft/Phi-3-vision-128k-instruct
 phi-4,epoch,Phi-4
 phi-4,huggingface,microsoft/phi-4
@@ -3803,13 +3925,16 @@ phi-4-multimodal,models_dev,azure/phi-4-multimodal
 phi-4-multimodal,openalex,W4415085804
 phi-4-multimodal,semantic_scholar,f6e39cee044a03747fbb4b20e335b640b43b884c
 phi-4-reasoning,epoch,Phi-4-Reasoning
+phi-4-reasoning,huggingface,microsoft/Phi-4-reasoning
 phi-4-reasoning,models_dev,azure/phi-4-reasoning
 phi-4-reasoning,openalex,W4417522340
 phi-4-reasoning,semantic_scholar,6f132f22dd19d89ef9eacd6d6d48bd56934a5fd1
 phi-4-reasoning-plus,epoch,Phi-4-Reasoning-plus
+phi-4-reasoning-plus,huggingface,microsoft/Phi-4-reasoning-plus
 phi-4-reasoning-plus,models_dev,azure/phi-4-reasoning-plus
 phi-4-reasoning-plus,openalex,W4417522340
 phi-4-reasoning-plus,semantic_scholar,6f132f22dd19d89ef9eacd6d6d48bd56934a5fd1
+phi-4-reasoning-vision-15b,huggingface,microsoft/Phi-4-reasoning-vision-15B
 phi-mini-moe-instruct,huggingface,microsoft/Phi-mini-MoE-instruct
 phi-tiny-moe-instruct,huggingface,microsoft/Phi-tiny-MoE-instruct
 pixtral-12b,epoch,Pixtral 12B
@@ -3845,6 +3970,7 @@ plamo-3-nict-8b-base,huggingface,pfnet/plamo-3-nict-8b-base
 points-gui-g,huggingface,tencent/POINTS-GUI-G
 points-gui-g,openalex,W7128354292
 points-gui-g,semantic_scholar,a45407d54624676e6c5548e0ba99eb94a792b17f
+points-reader,huggingface,tencent/POINTS-Reader
 polyglot-ko-1-3b,huggingface,EleutherAI/polyglot-ko-1.3b
 preferred-medllm-qwen-72b,huggingface,pfnet/Preferred-MedLLM-Qwen-72B
 preferred-medllm-qwen-72b,openalex,W4416379415
@@ -4358,6 +4484,7 @@ qwq-32b,models_dev,alibaba-cn/qwq-32b
 qwq-bakeneko-32b,huggingface,rinna/qwq-bakeneko-32b
 qwq-plus,epoch,QWQ-Plus
 qwq-plus,models_dev,alibaba/qwq-plus
+raspberry-3b,huggingface,arcee-ai/raspberry-3B
 reka-edge,epoch,Reka Edge
 reka-edge,models_dev,aimlapi/rekaai/reka-edge
 reka-edge,models_dev,kilo/rekaai/reka-edge
@@ -4593,6 +4720,7 @@ sensenova-si-1-5-internvl3-8b,semantic_scholar,1c14b22e6852dd9e17062e697bfcb0877
 sequential-helium-6b,huggingface,kyutai/Sequential_Helium_6B
 sequential-helium-6b,openalex,W7162091396
 sequential-helium-6b,semantic_scholar,de9bc66f54bcd84380f41efe0fe8a62fced4252d
+shieldgemma-2-4b-it,huggingface,google/shieldgemma-2-4b-it
 shieldgemma-9b,huggingface,google/shieldgemma-9b
 shieldstral-1-0-3b,huggingface,mistralai/Shieldstral-1.0-3B
 shieldstral-1-0-3b,openalex,W7171739582
@@ -4635,6 +4763,7 @@ skywork-r1v2-38b,huggingface,Skywork/Skywork-R1V2-38B
 skywork-r1v3-38b,huggingface,Skywork/Skywork-R1V3-38B
 skywork-r1v3-38b,openalex,W4416283139
 skywork-r1v3-38b,semantic_scholar,822a806a5bb969f5a20665761b8566faf66a6fb8
+skywork-r1v4,huggingface,Skywork/R1V4
 skywork-swe-32b,huggingface,Skywork/Skywork-SWE-32B
 skywork-swe-32b,openalex,W4414683761
 skywork-swe-32b,semantic_scholar,e09229591e42c1286b176e4a670bc2cc14d21369
@@ -4746,6 +4875,7 @@ stablebeluga1-delta,huggingface,stabilityai/StableBeluga1-Delta
 stablebeluga2,huggingface,stabilityai/StableBeluga2
 stablecode-completion-alpha-3b,huggingface,stabilityai/stablecode-completion-alpha-3b
 stablecode-completion-alpha-3b-4k,huggingface,stabilityai/stablecode-completion-alpha-3b-4k
+stablecode-instruct-alpha-3b,huggingface,stabilityai/stablecode-instruct-alpha-3b
 stablelm-2-1-6b,huggingface,stabilityai/stablelm-2-1_6b
 stablelm-2-1-6b-chat,huggingface,stabilityai/stablelm-2-1_6b-chat
 stablelm-2-1-6b-chat,openalex,W4378771755
@@ -4760,6 +4890,7 @@ stablelm-base-alpha-7b-v2,huggingface,stabilityai/stablelm-base-alpha-7b-v2
 stablelm-tuned-alpha-3b,huggingface,stabilityai/stablelm-tuned-alpha-3b
 stablelm-tuned-alpha-7b,huggingface,stabilityai/stablelm-tuned-alpha-7b
 stablelm-zephyr-3b,huggingface,stabilityai/stablelm-zephyr-3b
+steel-llm,huggingface,gqszhanshijin/Steel-LLM
 step-3-5-flash,epoch,Step 3.5 Flash
 step-3-5-flash,huggingface,stepfun-ai/Step-3.5-Flash
 step-3-5-flash,huggingface,stepfun-ai/Step-3.5-Flash-FP8
@@ -4812,11 +4943,15 @@ synlogic-7b,huggingface,MiniMaxAI/SynLogic-7B
 synlogic-7b,semantic_scholar,c4b20ea0556444a870e94ad58076ced9e21d57de
 synlogic-mix-3-32b,huggingface,MiniMaxAI/SynLogic-Mix-3-32B
 synlogic-mix-3-32b,semantic_scholar,c4b20ea0556444a870e94ad58076ced9e21d57de
+t5gemma-2-1b-1b,huggingface,google/t5gemma-2-1b-1b
+t5gemma-2-270m-270m,huggingface,google/t5gemma-2-270m-270m
 t5gemma-2b-2b-ul2-it,huggingface,google/t5gemma-2b-2b-ul2-it
+t5gemma-b-b-ul2,huggingface,google/t5gemma-b-b-ul2
 t5gemma-s-s-prefixlm,huggingface,google/t5gemma-s-s-prefixlm
 taid-llm-1-5b,huggingface,SakanaAI/TAID-LLM-1.5B
 taid-llm-1-5b,openalex,W4406960744
 taid-llm-1-5b,semantic_scholar,58c7aed0229d8709718321f2d38a93a192b1e416
+tcandon-router,huggingface,tencent/TCAndon-Router
 teeny-tiny-mixtral,huggingface,arcee-ai/teeny-tiny-mixtral
 tencent-hy3,huggingface,tencent/Hy3
 tencent-hy3,huggingface,tencent/Hy3-FP8
@@ -4824,6 +4959,7 @@ tencent-hy3,models_dev,aihubmix/hy3
 tencent-hy3,models_dev,crossmodel/tencent/hy3
 tencent-hy3,openrouter,tencent/hy3
 tencent-hy4,huggingface,tencent/Hy4
+tencent-hy4,huggingface,tencent/Hy4-FP8
 tencent-hy4,models_dev,chutes/tencent/Hy4
 tencent-hy4,models_dev,concentrate/hy4
 tencent-hy4,models_dev,vercel/tencent/hy4
@@ -4887,6 +5023,8 @@ tinyswallow-1-5b-instruct-q4f32-1-mlc,huggingface,SakanaAI/TinySwallow-1.5B-Inst
 tinyswallow-1-5b-instruct-q4f32-1-mlc,openalex,W4406960744
 tinyswallow-1-5b-instruct-q4f32-1-mlc,semantic_scholar,58c7aed0229d8709718321f2d38a93a192b1e416
 tml-d24-varloop-research,huggingface,thinkingmachines/TML-d24-varloop-research
+translategemma-4b-it,huggingface,google/translategemma-4b-it
+treepo-qwen2-5-7b,huggingface,m-a-p/TreePO-Qwen2.5-7B
 trinity-large-base,huggingface,arcee-ai/Trinity-Large-Base
 trinity-large-preview,huggingface,arcee-ai/Trinity-Large-Preview
 trinity-large-preview,huggingface,arcee-ai/Trinity-Large-Preview-FP8
@@ -4914,6 +5052,7 @@ truthfulqa-truth-judge-llama2-7b,huggingface,allenai/truthfulqa-truth-judge-llam
 tulu-2-7b,huggingface,allenai/tulu-2-7b
 tulu-2-7b,openalex,W4388890574
 tulu-2-7b,semantic_scholar,37680e5cb6030e01f1a44a5abe2257972196ae26
+txgemma-2b-predict,huggingface,google/txgemma-2b-predict
 ui-mate-27b,huggingface,tencent/UI-Mate-27B
 ui-mate-27b,openalex,W7203700829
 ui-mate-27b,semantic_scholar,fd52f9642b39280b33c630df729022cf11c5bdc9
@@ -4943,6 +5082,7 @@ ui-venus-1-5-2b,huggingface,inclusionAI/UI-Venus-1.5-2B
 ui-venus-1-5-30b-a3b,huggingface,inclusionAI/UI-Venus-1.5-30B-A3B
 ui-venus-1-5-8b,huggingface,inclusionAI/UI-Venus-1.5-8B
 ui-venus-2-9b,huggingface,inclusionAI/UI-Venus-2-9B
+ui-venus-ground-72b,huggingface,inclusionAI/UI-Venus-Ground-72B
 ui-venus-ground-7b,huggingface,inclusionAI/UI-Venus-Ground-7B
 ui-venus-ground-7b,semantic_scholar,50fdb40b7865528754b5b516de9cc6e48597b646
 umup-research-1b,huggingface,Aleph-Alpha/umup-research-1b-bf16
@@ -4961,6 +5101,7 @@ unlimited-ocr-2,huggingface,baidu/Unlimited-OCR-2
 unlimited-ocr-2,openalex,W7165678383
 unlimited-ocr-2,semantic_scholar,37be0477679eea7c983980346636db5a968e6969
 unlimited-svg,huggingface,baidu/Unlimited-SVG
+userlm-8b,huggingface,microsoft/UserLM-8b
 v5-eagle-7b,huggingface,RWKV/v5-Eagle-7B-HF
 v6-finch-14b,huggingface,RWKV/v6-Finch-14B-HF
 v6-finch-1b6,huggingface,RWKV/v6-Finch-1B6-HF
@@ -4978,7 +5119,15 @@ voxtral-mini-3b-2507,openalex,W4415310554
 voxtral-mini-3b-2507,semantic_scholar,3555773184b1814eeb37e048c217894d4d96b43d
 voxtral-small-24b-2507,models_dev,evroc/mistralai/Voxtral-Small-24B-2507
 voxtral-small-24b-2507,openrouter,mistralai/voxtral-small-24b-2507
+wemm-ecom-0-8b,huggingface,tencent/WeMM-Ecom-0.8B
+wemm-ecom-2b,huggingface,tencent/WeMM-Ecom-2B
 wemm-ecom-35b-a3b,huggingface,tencent/WeMM-Ecom-35B-A3B
+wemm-ecom-35b-a3b,huggingface,tencent/WeMM-Ecom-35B-A3B-FP8
+wemm-ecom-4b,huggingface,tencent/WeMM-Ecom-4B
+wemm-ecom-4b,huggingface,tencent/WeMM-Ecom-4B-FP8
+wemm-ecom-9b,huggingface,tencent/WeMM-Ecom-9B
+wemm-ecom-9b,huggingface,tencent/WeMM-Ecom-9B-FP8
+wepocketmodel1-0-4b,huggingface,tencent/WePocketModel1.0-4B
 wevisone-vl-2b,huggingface,tencent/WeVisOne-VL-2B
 wevisone-vl-2b,openalex,W7223278749
 wevisone-vl-2b,semantic_scholar,c9c05406cca2aa86674a6e0ead1ea0f024084a12
@@ -5005,7 +5154,9 @@ xgen-small-4b-base-r,huggingface,Salesforce/xgen-small-4B-base-r
 xgen-small-4b-instruct-r,huggingface,Salesforce/xgen-small-4B-instruct-r
 xlam-1b-fc-r,huggingface,Salesforce/xLAM-1b-fc-r
 xlam-2-1b-fc-r,huggingface,Salesforce/xLAM-2-1b-fc-r
+xlam-2-32b-fc-r,huggingface,Salesforce/xLAM-2-32b-fc-r
 xlam-2-3b-fc-r,huggingface,Salesforce/xLAM-2-3b-fc-r
+xlam-7b-fc-r,huggingface,Salesforce/xLAM-7b-fc-r
 xlam-7b-r,huggingface,Salesforce/xLAM-7b-r
 xlam-8x22b-r,huggingface,Salesforce/xLAM-8x22b-r
 xrouter,huggingface,Salesforce/xRouter

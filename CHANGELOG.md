@@ -3,6 +3,41 @@
 All notable changes to the llm-ledger dataset and pipeline are recorded here.
 Data corrections update rows in place; this file preserves the history.
 
+## 2026-12-07
+
+- Four publishers of small open research models are swept by name
+  (`pull_hf.NAMESPACE_TO_ORG`): Multimodal Art Projection (`m-a-p`,
+  MAP-Neo and CT-LLM), ChuXin (`chuxin-llm`), INF Technology (`infly`,
+  OpenCoder) and Steel-LLM (`gqszhanshijin`). 41 models and 4
+  organizations enter. Steel-LLM's card declares no pipeline and no
+  library, so the repo is named in `hf_census.UNTAGGED_GENERATORS`.
+- The openness columns are filled for ten of them from the cards,
+  license texts, code repositories and reports. MAP-Neo 7B base is fully
+  open (Matrix corpus, pretraining code). Its SFT and instruct
+  checkpoints, ChuXin, Steel-LLM and OpenCoder are `partial` on data:
+  a stage is missing, `bigcode/starcoderdata` is gated, or the raw code
+  corpus is released as metadata only. ChuXin's repository holds no
+  training code (`false`). OpenCoder's license is INF's own (`inf`,
+  `open_weights_restricted`).
+- The namespace sweep read a lab's 60 most downloaded repos of any kind,
+  so a lab whose top repos are encoders or audio models lost its
+  generators (Google, Microsoft, NVIDIA, M-A-P). A namespace that fills
+  the page is now also asked for its `text-generation` and
+  `image-text-to-text` repos. 100 models of 14 labs already in the
+  ledger enter, among them Gemma 2 9B, Gemma 4 26B-A4B, Phi-3 Medium,
+  Granite 4.0 H, Hy4 Base and Ling 2.6 1T Base. Their weights dates are
+  `inferred` until an Archive capture agrees.
+- The global `text-generation` sweep reads the top 300 by likes and by
+  trending score as well as by downloads. An unmapped namespace is
+  queued only when one of its in-scope repos names no base model, which
+  drops requantizers and finetune accounts: 63 `hf_unmapped_namespace`
+  leads, up from 25 (BigCode, OpenChat, Together, KRAFTON, Phind, ...).
+- Out of scope by name or tag: music generators (the `music` tag,
+  `MuPT`), process reward models (`PRM`) and reproduction-run
+  checkpoints (`-Reproduce-`).
+- `organizations.org_type` may be empty when no source read states the
+  type (ChuXin) or none of the six fits (Steel-LLM, a personal project).
+
 ## 2026-10-28
 
 - Price history back to 2023: `pipeline/pull_litellm_history.py` reads

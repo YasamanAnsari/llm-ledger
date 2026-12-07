@@ -1,9 +1,10 @@
 """Pull Hugging Face Hub repo metadata for the census.
 
 Sweeps the curated lab namespaces (Chinese labs enumerated per the coverage
-priorities, plus Western open-weight publishers) and the global
-`text-generation` top downloads. Stores a normalized CSV snapshot under
-data/raw/hf/{date}/; loading into core tables is done by hf_census.py.
+priorities, Western open-weight publishers, and small fully open research
+releases) and the Hub's global `text-generation` rankings. Stores a
+normalized CSV snapshot under data/raw/hf/{date}/; loading into core tables
+is done by hf_census.py.
 
 The repo `createdAt` timestamp is the primary machine source for
 `weights_released` events - except the 2022-03-02 backfill artifact, which
@@ -22,9 +23,12 @@ from huggingface_hub import HfApi
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import schema
+from hf_census import IN_SCOPE_PIPELINES
 
 # HF namespace -> ledger org_id. Chinese labs from the coverage priority
-# list first, then Western open-weight publishers.
+# list first, then Western open-weight publishers, then small releases
+# that publish their training data and code: no Hub ranking reaches a
+# model with a few dozen likes, so these are named by hand.
 NAMESPACE_TO_ORG = {
     "Qwen": "alibaba",
     "deepseek-ai": "deepseek",
@@ -100,11 +104,17 @@ NAMESPACE_TO_ORG = {
     "reflection": "reflection",
     "marin-community": "marin",
     "nex-agi": "nex-agi",
+    "m-a-p": "m-a-p",
+    "chuxin-llm": "chuxin",
+    "infly": "inf-tech",
+    "gqszhanshijin": "steel-llm",
 }
 
-IN_SCOPE_PIPELINES = {"text-generation", "image-text-to-text"}
 PER_NAMESPACE_LIMIT = 60
 GLOBAL_TOP_LIMIT = 300
+# Downloads alone rank CI fixtures and requantized copies first; likes and
+# trending reach the labs people follow that the list above does not name.
+GLOBAL_SORTS = ("downloads", "likes", "trending_score")
 
 COLUMNS = ["repo_id", "namespace", "org_id", "created_at", "downloads",
            "pipeline_tag", "license", "tags", "sha", "last_modified"]
@@ -141,12 +151,19 @@ def main() -> int:
     all_rows: dict = {}
 
     for namespace, org_id in NAMESPACE_TO_ORG.items():
+        def top(tag=None):
+            return _rows_from(api.list_models(
+                author=namespace, pipeline_tag=tag, expand=expand,
+                limit=PER_NAMESPACE_LIMIT, sort="downloads"), org_id)
         try:
-            models = api.list_models(
-                author=namespace, expand=expand, limit=PER_NAMESPACE_LIMIT,
-                sort="downloads",
-            )
-            rows = _rows_from(models, org_id)
+            rows = top()
+            # A full page: the namespace holds more repos than one pass
+            # shows, and its most downloaded can all be encoders or audio
+            # models (Google, Microsoft, M-A-P). Ask for its generators by
+            # pipeline tag as well. Each call is one unit of the Hub's
+            # 500-per-5-minutes anonymous limit, so small labs get one.
+            if len(rows) == PER_NAMESPACE_LIMIT:
+                rows += [row for tag in IN_SCOPE_PIPELINES for row in top(tag)]
         except Exception as exc:  # network/HTTP failure for one org: report, continue
             print(f"pull_hf: WARN namespace {namespace} failed: {exc}")
             continue
@@ -154,17 +171,17 @@ def main() -> int:
             all_rows[row["repo_id"]] = row
         print(f"pull_hf: {namespace}: {len(rows)} repos")
 
-    try:
-        top = api.list_models(
-            pipeline_tag="text-generation", expand=expand,
-            limit=GLOBAL_TOP_LIMIT, sort="downloads",
-        )
-        top_rows = _rows_from(top)
+    for sort in GLOBAL_SORTS:
+        try:
+            top_rows = _rows_from(api.list_models(
+                pipeline_tag="text-generation", expand=expand,
+                limit=GLOBAL_TOP_LIMIT, sort=sort))
+        except Exception as exc:
+            print(f"pull_hf: WARN global sweep by {sort} failed: {exc}")
+            continue
         for row in top_rows:
             all_rows.setdefault(row["repo_id"], row)
-        print(f"pull_hf: global text-generation top: {len(top_rows)} repos")
-    except Exception as exc:
-        print(f"pull_hf: WARN global sweep failed: {exc}")
+        print(f"pull_hf: global text-generation top by {sort}: {len(top_rows)} repos")
 
     # Repos already in the ledger stay tracked even after they fall out of
     # the download-ranked sweep; otherwise their weights date would vanish.
@@ -193,7 +210,7 @@ def main() -> int:
     # document); the manifest records its URL family, sha256 and size like
     # every other source.
     out = schema.write_snapshot("hf", "normalized.csv", buf.getvalue().encode("utf-8"),
-                                "https://huggingface.co/api/models (org sweep + top downloads)")
+                                "https://huggingface.co/api/models (org sweep + global rankings)")
     print(f"pull_hf: {len(all_rows)} repos -> {out}")
     return 0
 

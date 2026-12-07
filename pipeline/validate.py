@@ -271,7 +271,7 @@ def check_rule8_vocabularies(tables: dict) -> list:
 
     for row in tables["organizations"]:
         key = f"org {row['org_id']}"
-        check(key, "org_type", row.get("org_type", ""), ORG_TYPES, required=True)
+        check(key, "org_type", row.get("org_type", ""), ORG_TYPES)
         check(key, "is_active", row.get("is_active", ""), BOOL_VALUES, required=True)
 
     for row in tables["models"]:

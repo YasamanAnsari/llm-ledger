@@ -6302,8 +6302,8 @@ date,model_id,canonical_name,developer_org_id,access_type,license_family,provide
 2026-12-06,phi-4-mini,Phi-4 Mini,microsoft,open_weights,osi_approved,azure-cognitive-services,models_dev,phi-4-mini,0.075,0.3,,131072,4096,text,text,false,,false,2026-12-02,https://models.dev/api.json
 2026-12-06,phi-4-multimodal,Phi-4-Multimodal,microsoft,open_weights,,azure,models_dev,phi-4-multimodal,0.08,0.32,,131072,4096,text|image|audio,text,false,,false,2026-12-02,https://models.dev/api.json
 2026-12-06,phi-4-multimodal,Phi-4-Multimodal,microsoft,open_weights,,azure-cognitive-services,models_dev,phi-4-multimodal,0.08,0.32,,131072,4096,text|image|audio,text,false,,false,2026-12-02,https://models.dev/api.json
-2026-12-06,phi-4-reasoning,Phi-4-Reasoning,microsoft,open_weights,,azure,models_dev,phi-4-reasoning,0.125,0.5,,32768,32768,text,text,false,,true,2026-12-02,https://models.dev/api.json
-2026-12-06,phi-4-reasoning,Phi-4-Reasoning,microsoft,open_weights,,azure-cognitive-services,models_dev,phi-4-reasoning,0.125,0.5,,32768,32768,text,text,false,,true,2026-12-02,https://models.dev/api.json
+2026-12-06,phi-4-reasoning,Phi-4-Reasoning,microsoft,open_weights,osi_approved,azure,models_dev,phi-4-reasoning,0.125,0.5,,32768,32768,text,text,false,,true,2026-12-02,https://models.dev/api.json
+2026-12-06,phi-4-reasoning,Phi-4-Reasoning,microsoft,open_weights,osi_approved,azure-cognitive-services,models_dev,phi-4-reasoning,0.125,0.5,,32768,32768,text,text,false,,true,2026-12-02,https://models.dev/api.json
 2026-12-06,pixtral-large-2502,pixtral-large-2502,mistral,api_only,proprietary,cortecs,models_dev,pixtral-large-2502,1.993,5.978,,128000,128000,text|image|pdf,text,true,,true,2026-12-02,https://models.dev/api.json
 2026-12-06,pixtral-large-2502,pixtral-large-2502,mistral,api_only,proprietary,edenai,models_dev,pixtral-large-2502,2,6,,128000,8192,text|image,text,true,,false,2026-12-02,https://models.dev/api.json
 2026-12-06,pixtral-large-2502,pixtral-large-2502,mistral,api_only,proprietary,kilo,models_dev,mistralai/pixtral-large-2502,2,6,,128000,102400,text|image,text,false,,false,2026-12-02,https://models.dev/api.json

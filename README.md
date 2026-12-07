@@ -128,7 +128,10 @@ Operating rules that fall out of this:
   stay tracked when they fall out of the top 40. A repo counts when the
   Hub tags it `text-generation` or `image-text-to-text`, or when it has no
   tag but declares vLLM serving (Mistral's own-format weights carry no
-  tag). Intermediate training checkpoints are not releases.
+  tag). Intermediate training checkpoints are not releases. A lab whose
+  most downloaded repos fill the first page is asked for its generators
+  by pipeline tag as well, so encoders and audio models cannot crowd
+  them out.
 - Names: exact match first. Fuzzy score >= 97 joins; 92-97 waits for a
   person; below 92 is no match.
 - We looked for Chinese labs on purpose: their Hugging Face namespaces
@@ -193,9 +196,9 @@ For research:
 ## How much is in it
 
 <!-- stats:start -->
-Data as of 2026-12-06, the latest source pull. Exact counts: 2031 models from 75 organizations, 3201 dated events, backed by 5059 live source claims. First availability runs from 2021-11-18 to 2026-12-04. 87% of the models are open-weight; Chinese labs make up 34% of those.
+Data as of 2026-12-07, the latest source pull. Exact counts: 2172 models from 79 organizations, 3342 dated events, backed by 5202 live source claims. First availability runs from 2021-11-18 to 2026-12-04. 88% of the models are open-weight; Chinese labs make up 33% of those.
 
-Read the counts together with their confidence labels. 40% of events are `verified` (two independent sources agreed within two days, or a platform reported its own listing); 29% of those are a platform's own listing timestamp, and 0 were checked by a named person. Per model: 4% have a verified event a person read from a primary page such as a vendor blog or deprecation table, 36% have only machine-corroborated events, and the remaining 61% rest on a single source. Filter on `events.confidence` before treating a date as settled.
+Read the counts together with their confidence labels. 38% of events are `verified` (two independent sources agreed within two days, or a platform reported its own listing); 29% of those are a platform's own listing timestamp, and 0 were checked by a named person. Per model: 3% have a verified event a person read from a primary page such as a vendor blog or deprecation table, 33% have only machine-corroborated events, and the remaining 63% rest on a single source. Filter on `events.confidence` before treating a date as settled.
 <!-- stats:end -->
 
 Per-lab detail is in [`coverage_report.md`](data/generated/coverage_report.md),

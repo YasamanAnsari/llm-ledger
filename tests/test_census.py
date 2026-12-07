@@ -123,17 +123,33 @@ def test_unmapped_namespaces_become_one_lead_each():
     repos = [_repo("newlab/NewLab-7B", "", "2026-01-01"),
              _repo("newlab/NewLab-70B", "", "2026-01-02"),
              _repo("quantizer/NewLab-7B-GGUF", "", "2026-01-03"),   # excluded by name
+             # a namespace of finetunes only is not a lab's release
+             _repo("tuner/Storyteller-7B", "", "2026-01-04",
+                   tags="base_model:newlab/NewLab-7B|base_model:finetune:newlab/NewLab-7B"),
              _repo("meta-llama/Llama-3.1-70B", "meta", "2024-07-16")]
     (lead,) = unmapped_namespace_leads(repos)
     assert (lead["kind"], lead["left_key"]) == ("hf_unmapped_namespace", "newlab")
     assert lead["note"].startswith("2 in-scope repos")
 
 
-def test_untagged_repo_counts_only_when_it_declares_vllm_serving():
+def test_untagged_repo_counts_only_when_it_declares_vllm_serving_or_is_named():
     # Real Hub rows: Mistral's own-format weights carry no pipeline tag.
     assert in_scope(_repo("mistralai/Magistral-Small-2506", "mistral", "2025-06-04", tag="",
                           tags="vllm|safetensors|mistral|mistral-common"))
+    # Steel-LLM's card declares no pipeline and no library; it is named by hand.
+    assert in_scope(_repo("gqszhanshijin/Steel-LLM", "steel-llm", "2024-06-30", tag="",
+                          tags="safetensors|license:apache-2.0|region:us"))
     assert not in_scope(_repo("google/electra-base-discriminator", "google", "2022-03-02", tag="",
                               tags="transformers|pytorch|electra|pretraining|en"))
     assert not in_scope(_repo("google/flan-t5-base", "google", "2022-10-21", tag="",
                               tags="transformers|text-generation-inference"))
+
+
+def test_music_generators_reward_models_and_run_checkpoints_stay_out():
+    # Real Hub rows, all filed under text-generation.
+    assert in_scope(_repo("m-a-p/neo_7b", "m-a-p", "2024-05-09", tags="transformers|llama"))
+    for repo_id, tags in (("m-a-p/YuE-s1-7B-anneal-en-cot", "llama|music|art"),
+                          ("m-a-p/MuPT-v1.1-8192-1.07B", "transformers|llama"),
+                          ("m-a-p/OpenLLaMA-Reproduce-100.66B", "transformers|llama"),
+                          ("infly/Universal-PRM-7B", "qwen2|feature-extraction")):
+        assert not in_scope(_repo(repo_id, "x", "2025-01-26", tags=tags)), repo_id

@@ -58,7 +58,7 @@ A base checkpoint and its instruct or chat checkpoint are two models.
 | `aliases` | pipe-separated list | all observed spellings and lab names |
 | `parent_org_id` | FK nullable | subsidiaries/labs point to parent |
 | `country` | ISO 3166-1 alpha-2 | headquarters; coding aligned with Epoch |
-| `org_type` | enum | `big_tech, ai_lab, startup, academic, government, nonprofit` |
+| `org_type` | enum nullable | `big_tech, ai_lab, startup, academic, government, nonprofit`; empty when no source read states it (ChuXin) or none fits (Steel-LLM, a personal project) |
 | `is_active` | bool (`true`/`false`) | |
 | `epoch_org_name` | string nullable | exact organization string used by Epoch, for joining |
 | `notes` | string | |
@@ -98,7 +98,8 @@ A base checkpoint and its instruct or chat checkpoint are two models.
 The four openness columns are blank until a person has read the license
 and the release's data and code statements; blank means unchecked, not
 `false`. They are filled for the fully open families (OLMo, OLMo 2, OLMoE,
-Olmo 3, Pythia, SmolLM2, SmolLM3, BLOOM/BLOOMZ, Marin, Tulu 2 and Tulu 3).
+Olmo 3, Pythia, SmolLM2, SmolLM3, BLOOM/BLOOMZ, Marin, Tulu 2 and Tulu 3)
+and for MAP-Neo, ChuXin, Steel-LLM and OpenCoder.
 
 Derived columns are recomputed by `pipeline/build.py` on every run and must
 never be hand-edited. Filter on `events.confidence` (or

@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2031; events: 3201
-- Models: curated 73, corroborated 725, single-source 1233
-- Event confidence: verified 1274, inferred 1921, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 462 of 1763
+- Models: 2172; events: 3342
+- Models: curated 73, corroborated 725, single-source 1374
+- Event confidence: verified 1274, inferred 2062, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 500 of 1904
 
 ## By organization
 
@@ -20,59 +20,61 @@ as settled.
 |---|---|---|---|---|---|---|
 | Alibaba | 93 | 210 | 2 | 72 | 19 | 51% |
 | OpenAI | 81 | 326 | 19 | 53 | 9 | 73% |
+| Google | 80 | 194 | 7 | 31 | 42 | 37% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
+| Ant Group | 68 | 82 | 0 | 34 | 34 | 44% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Marin | 67 | 67 | 0 | 0 | 67 | 0% |
 | Mistral | 66 | 131 | 4 | 32 | 30 | 40% |
-| Ant Group | 64 | 78 | 0 | 34 | 30 | 46% |
 | RWKV | 64 | 64 | 0 | 4 | 60 | 6% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
-| Google | 62 | 176 | 7 | 31 | 24 | 40% |
+| Meta | 62 | 130 | 4 | 29 | 29 | 35% |
 | AI2 | 59 | 59 | 0 | 14 | 45 | 24% |
-| Meta | 58 | 126 | 4 | 29 | 25 | 36% |
 | Shanghai AI Lab | 53 | 53 | 0 | 13 | 40 | 25% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | DeepSeek | 48 | 109 | 3 | 28 | 17 | 52% |
+| NVIDIA | 48 | 70 | 0 | 14 | 34 | 21% |
+| IBM | 47 | 52 | 0 | 4 | 43 | 8% |
+| Tencent | 46 | 58 | 1 | 16 | 29 | 36% |
+| Liquid AI | 43 | 48 | 0 | 25 | 18 | 56% |
+| OpenBMB | 43 | 43 | 0 | 7 | 36 | 16% |
 | Zhipu | 42 | 92 | 3 | 19 | 20 | 48% |
-| IBM | 41 | 46 | 0 | 4 | 37 | 9% |
-| OpenBMB | 40 | 40 | 0 | 7 | 33 | 18% |
+| Salesforce | 40 | 40 | 0 | 6 | 34 | 15% |
+| Microsoft | 39 | 56 | 0 | 14 | 25 | 32% |
 | Cohere | 38 | 52 | 1 | 10 | 27 | 23% |
-| NVIDIA | 38 | 60 | 0 | 14 | 24 | 25% |
-| Tencent | 37 | 49 | 1 | 16 | 20 | 43% |
-| Liquid AI | 35 | 40 | 0 | 25 | 10 | 68% |
-| Salesforce | 35 | 35 | 0 | 6 | 29 | 17% |
+| Arcee | 37 | 41 | 0 | 18 | 19 | 49% |
+| Stability | 37 | 37 | 0 | 9 | 28 | 24% |
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
 | Nous | 32 | 40 | 0 | 9 | 23 | 28% |
-| Arcee | 31 | 35 | 0 | 18 | 13 | 57% |
 | Anthropic | 30 | 174 | 25 | 3 | 2 | 72% |
-| Stability | 28 | 28 | 0 | 9 | 19 | 32% |
+| M-A-P | 27 | 27 | 0 | 0 | 27 | 0% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
 | Kakao | 24 | 24 | 0 | 3 | 21 | 12% |
 | PFN | 24 | 24 | 0 | 2 | 22 | 8% |
 | Swiss AI | 24 | 25 | 0 | 5 | 19 | 20% |
 | 01.AI | 23 | 24 | 1 | 8 | 14 | 38% |
 | BigScience | 23 | 23 | 0 | 2 | 21 | 9% |
-| Microsoft | 23 | 40 | 0 | 14 | 9 | 45% |
 | Sakana | 19 | 23 | 0 | 5 | 14 | 22% |
 | StepFun | 18 | 22 | 0 | 11 | 7 | 50% |
 | Apple | 17 | 17 | 0 | 3 | 14 | 18% |
 | MiniMax | 17 | 42 | 1 | 11 | 5 | 55% |
+| rinna | 17 | 17 | 0 | 6 | 11 | 35% |
 | SenseTime | 17 | 17 | 0 | 2 | 15 | 12% |
 | Writer | 17 | 19 | 0 | 1 | 16 | 5% |
 | Kyutai | 16 | 16 | 0 | 1 | 15 | 6% |
 | Moonshot | 16 | 43 | 0 | 15 | 1 | 60% |
-| rinna | 16 | 16 | 0 | 6 | 10 | 38% |
 | Sber | 16 | 16 | 0 | 4 | 12 | 25% |
+| Skywork | 16 | 16 | 0 | 6 | 10 | 38% |
 | Upstage | 16 | 21 | 0 | 8 | 8 | 48% |
 | xAI | 16 | 49 | 2 | 11 | 3 | 41% |
 | Hugging Face | 15 | 15 | 0 | 4 | 11 | 27% |
-| Skywork | 15 | 15 | 0 | 6 | 9 | 40% |
 | LG AI Research | 14 | 14 | 0 | 2 | 12 | 14% |
 | Zyphra | 13 | 13 | 0 | 0 | 13 | 0% |
 | Aleph Alpha | 12 | 12 | 0 | 1 | 11 | 8% |
 | Kuaishou | 12 | 13 | 0 | 6 | 6 | 46% |
 | Meituan | 12 | 15 | 0 | 9 | 3 | 60% |
 | Baichuan | 11 | 11 | 0 | 5 | 6 | 45% |
+| INF | 11 | 11 | 0 | 0 | 11 | 0% |
 | RedNote | 10 | 12 | 0 | 1 | 9 | 17% |
 | AI21 | 9 | 9 | 0 | 1 | 8 | 11% |
 | Amazon | 9 | 18 | 0 | 6 | 3 | 33% |
@@ -90,15 +92,17 @@ as settled.
 | Inception | 5 | 15 | 0 | 3 | 2 | 40% |
 | Thinking Machines | 5 | 15 | 0 | 4 | 1 | 40% |
 | Snowflake | 3 | 3 | 0 | 1 | 2 | 33% |
+| ChuXin | 2 | 2 | 0 | 0 | 2 | 0% |
 | Reflection | 2 | 5 | 0 | 1 | 1 | 40% |
 | Reka | 2 | 6 | 0 | 2 | 0 | 33% |
 | Yandex | 2 | 2 | 0 | 0 | 2 | 0% |
+| Steel-LLM | 1 | 1 | 0 | 0 | 1 | 0% |
 
 ## By event type
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1745 | 440 | 1304 | 1 |
+| weights_released | 1886 | 440 | 1445 | 1 |
 | platform_availability | 379 | 372 | 5 | 2 |
 | retired | 370 | 218 | 152 | 0 |
 | api_ga | 280 | 65 | 214 | 1 |

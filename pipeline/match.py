@@ -95,8 +95,8 @@ VENDOR_ALIAS_KEYS = {"deepseek-v4-flash", "deepseek-v4-flash-vision-exp"}
 # generator families are named here.
 OUT_OF_SCOPE_RE = re.compile(
     r"(^|-)(embed|embedding|embeddings|rerank|tts|transcribe|transcription|"
-    r"moderation|reward|esm\d*|visionreward|image|imagen|dall-?e\d*|sora|veo\d*|"
-    r"lyria|flux|kontext)(-|$)")
+    r"moderation|reward|prm|esm\d*|visionreward|image|imagen|dall-?e\d*|sora|veo\d*|"
+    r"lyria|mupt|flux|kontext)(-|$)")
 
 
 def is_alias_key(key: str) -> bool:

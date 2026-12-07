@@ -81,6 +81,9 @@ hf_backfill_date,huggingface,EleutherAI/gpt-neo-1.3B,,,,createdAt is the HF back
 hf_backfill_date,huggingface,EleutherAI/gpt-neo-125m,,,,createdAt is the HF backfill artifact; weights date needs another primary source
 hf_backfill_date,huggingface,EleutherAI/gpt-neo-2.7B,,,,createdAt is the HF backfill artifact; weights date needs another primary source
 hf_backfill_date,huggingface,Salesforce/ctrl,,,,createdAt is the HF backfill artifact; weights date needs another primary source
+hf_backfill_date,huggingface,facebook/xglm-564M,,,,createdAt is the HF backfill artifact; weights date needs another primary source
+hf_backfill_date,huggingface,microsoft/CodeGPT-small-java-adaptedGPT2,,,,createdAt is the HF backfill artifact; weights date needs another primary source
+hf_backfill_date,huggingface,microsoft/CodeGPT-small-py,,,,createdAt is the HF backfill artifact; weights date needs another primary source
 hf_backfill_date,huggingface,microsoft/DialoGPT-medium,,,,createdAt is the HF backfill artifact; weights date needs another primary source
 hf_backfill_date,huggingface,microsoft/DialoGPT-small,,,,createdAt is the HF backfill artifact; weights date needs another primary source
 hf_backfill_date,huggingface,rinna/japanese-gpt-1b,,,,createdAt is the HF backfill artifact; weights date needs another primary source
@@ -137,17 +140,23 @@ hf_mirror_repo,huggingface,SakanaAI/Llama-3-8B-Instruct-OS-Expert,ledger,meta,,r
 hf_mirror_repo,huggingface,SakanaAI/Llama-3-Karamaru-v1,ledger,meta,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,Salesforce/Llama-xLAM-2-70b-fc-r,ledger,meta,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,Salesforce/Llama-xLAM-2-8b-fc-r,ledger,meta,,re-hosted copy of another lab's weights; not a release
+hf_mirror_repo,huggingface,apple/mistral-coreml,ledger,mistral,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/DeepSeek-R1-bf16,ledger,deepseek,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/DeepSeek-V3-0324-bf16,ledger,deepseek,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/GLM-4-32B-Base-32K,ledger,zhipu,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/Llama-3-SEC-Base,ledger,meta,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/Llama-3.1-SuperNova-Lite,ledger,meta,,re-hosted copy of another lab's weights; not a release
+hf_mirror_repo,huggingface,arcee-ai/Llama-Spark,ledger,meta,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/Mistral-7B-Instruct-v0.2-sliced-24-layer,ledger,mistral,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/mistral-sliced,ledger,mistral,,re-hosted copy of another lab's weights; not a release
+hf_mirror_repo,huggingface,inclusionAI/Qwen3-32B-AWorld,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
+hf_mirror_repo,huggingface,m-a-p/Qwen2.5-Instruct-7B-COIG-P,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,nex-agi/DeepSeek-V3.1-Nex-N1,ledger,deepseek,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,nex-agi/DeepSeek-V3.1-Nex-N1.1,ledger,deepseek,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,nex-agi/Qwen3-32B-Nex-N1,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,nex-agi/internlm3-8B-Nex-N1,ledger,shanghai-ai-lab,,re-hosted copy of another lab's weights; not a release
+hf_mirror_repo,huggingface,nvidia/Llama-3.1-8B-Instruct-FP8,ledger,meta,,re-hosted copy of another lab's weights; not a release
+hf_mirror_repo,huggingface,nvidia/Llama3-ChatQA-1.5-8B,ledger,meta,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,nvidia/Qwen3-8B-FP8,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,pfnet/Llama3-Preferred-MedSwallow-70B,ledger,meta,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,pfnet/Qwen2.5-1.5B-pfn-qfin,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
@@ -205,31 +214,69 @@ hf_recreated_repo,huggingface,allenai/OLMo-2-1124-7B-Instruct,ledger,olmo-2-1124
 hf_recreated_repo,huggingface,allenai/OLMo-2-1124-7B-SFT,ledger,olmo-2-1124-7b-sft,,first archive capture 2024-11-27 predates repo creation 2024-12-18; weights date needs a primary source
 hf_recreated_repo,huggingface,openbmb/MiniCPM-V-4.7-35B-A3B,ledger,minicpm-v-4-7-35b-a3b,,first archive capture 2026-10-06 predates repo creation 2026-10-07; weights date needs a primary source
 hf_recreated_repo,huggingface,tencent/Hunyuan-7B-Instruct,ledger,hunyuan-7b-instruct,,first archive capture 2025-01-24 predates repo creation 2025-07-30; weights date needs a primary source
-hf_unmapped_namespace,huggingface,Cactus-Compute,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,HuggingFaceM4,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,IlyaGusev,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,Kling-Keye-Official,,,,3 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,RedHatAI,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,XLabs-AI,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,cjvt,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,datificate,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,distilbert,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,dphn,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,erwanf,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,farbodtavakkoli,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,incoai,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,katuni4ka,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,kindlingai,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,lenalibon,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,litert-community,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,llamafactory,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,ornith-ai,,,,10 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,peft-internal-testing,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,prem-research,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,roneneldan,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,trl-internal-testing,,,,6 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,unsloth,,,,3 in-scope repos; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,ATH-MaaS,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Alibaba-NLP,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Amazon-FMR,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,AxiomicLabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Cactus-Compute,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Emergent-Knowledge,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Gustavosta,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,HuggingFaceM4,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,IlyaGusev,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,InfiX-ai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,InternScience,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,KRAFTON,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Kling-Keye-Official,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,LuxiaSL,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,MinimaLabs,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Open-Orca,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,PCL-RSI-lab,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Phind,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,PreTrainBench,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,PygmalionAI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,QuixiAI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Recension,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,RecursiveSI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,SupraLabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,UDream,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,WizardLMTeam,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,XLabs-AI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,XingChen-AGI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,YuyaoTechnology,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,alfredplpl,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,audnai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,berkeley-nest,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,bigcode,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,black-forest-labs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,cortexist,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,datificate,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,distilbert,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,dphn,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,erwanf,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,farbodtavakkoli,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,gradientai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,guibibeau,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,jinaai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,katuni4ka,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,lenalibon,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,litert-community,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,llamafactory,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,luka0x12,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,maxwell-model,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,mistral-community,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,ml-resources,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,openchat,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,ornith-ai,,,,10 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,peft-internal-testing,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,replit,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,roneneldan,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,rwb-ai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,sapientinc,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,soketlabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,starvector,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,togethercomputer,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,trl-internal-testing,,,,6 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 lifecycle_ambiguous,litellm,azure_ai/DeepSeek-V4-Flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,azure_ai/deepseek-v4.1-flash-1017,ledger,crosswalk:deepseek-v4-1-flash-1017|name:deepseek-v4-1-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,fireworks_ai/accounts/fireworks/models/deepseek-v4-flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
@@ -773,6 +820,7 @@ predecessor_lead,ledger,nex-n2-5-pro,ledger,nex-n2-pro,,"Nex-N2 (2026-06-03) -> 
 predecessor_lead,ledger,o3-pro,ledger,o1-pro,,"o1 (2025-03-19) -> o3 (2025-06-10); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,olmo-3-1-32b-think,ledger,olmo-3-32b-think,,"Olmo-3 (2025-11-19) -> Olmo-3.1 (2025-12-10); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,perceptron-mk1-5,ledger,perceptron-mk1,,"perceptron-mk1 (2026-05-12) -> perceptron-mk1.5 (2026-09-25); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,phi-1-5,ledger,phi-1,,"phi-1 (2023-09-10) -> phi-1_5 (2023-09-10); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,phi-2,ledger,phi-1-5,,"phi-1_5 (2023-09-10) -> phi-2 (2023-12-13); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,phi-4,ledger,phi-2,,"phi-2 (2023-12-13) -> Phi-4 (2024-12-12); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen3-5-4b,ledger,qwen3-4b,,"Qwen3 (2025-04-29) -> Qwen3.5 (2026-03-02); set predecessor_id / successor_id in models.csv, or reject"
