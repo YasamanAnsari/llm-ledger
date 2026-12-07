@@ -69,8 +69,6 @@ VENDOR_APIS = {
 # OpenRouter uses far-future expiration sentinels for "no planned shutdown".
 EXPIRATION_SENTINEL_HORIZON_DAYS = 3 * 365
 
-IN_SCOPE_TYPES = {"llm", "vlm", "multimodal"}
-
 # Review rows collected during a run; main() writes them to the shared queue.
 pending_review: list = []
 

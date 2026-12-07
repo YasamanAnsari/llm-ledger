@@ -337,7 +337,6 @@ CITATION_OBSERVATIONS = Table(
 )
 PAPER_LINKS = {"paper_published_event", "epoch_link", "hf_card_arxiv_tag"}
 MENTION_SOURCES = {"abstract", "fulltext"}
-TABLES_BY_NAME = {t.name: t for t in CORE_TABLES}
 
 # ---------------------------------------------------------------------------
 # Deterministic CSV I/O

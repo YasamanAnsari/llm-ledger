@@ -256,7 +256,7 @@ PROVIDER_TO_ORG = {
     "pfnet": "pfn", "plamo": "pfn",
     "rinna": "rinna",
     # Family-name tokens (used when no curated vendor namespace is present)
-    "gpt": "openai", "claude": "anthropic", "gemma": "google",
+    "gpt": "openai", "gemma": "google",
     "mixtral": "mistral", "ministral": "mistral", "codestral": "mistral",
     "devstral": "mistral", "pixtral": "mistral", "voxtral": "mistral",
     "magistral": "mistral", "command": "cohere", "granite": "ibm",
