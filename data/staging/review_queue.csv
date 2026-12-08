@@ -23,7 +23,6 @@ catalog_unmapped_vendor,openrouter,particle-ai,ledger,,,e.g. particle-1; add to 
 catalog_unmapped_vendor,openrouter,radixark,ledger,,,e.g. daisyrose-27b; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 catalog_unmapped_vendor,openrouter,recursive,ledger,,,e.g. flint-v1-1; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 catalog_unmapped_vendor,openrouter,ricursiveai,ledger,,,e.g. ripple-65b-preview; add to orgs_seed.PROVIDER_TO_ORG or dismiss
-catalog_unmapped_vendor,openrouter,stealth,ledger,,,e.g. tinsel-alpha; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 fuzzy_match,epoch,allam-7b,ledger_cluster,allam-2-7b,94.1,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,claude-3-5-sonnet,ledger_cluster,claude-4-5-sonnet,94.1,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,claude-3-opus,ledger_cluster,claude-4-opus,92.3,92-97 band: confirm or reject before crosswalking
@@ -77,6 +76,7 @@ fuzzy_match,epoch,rerank-3-5,ledger_cluster,rerank-v3-5,95.2,92-97 band: confirm
 fuzzy_match,epoch,ring-flash-2-0,ledger_cluster,ling-flash-2-0,92.9,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,solar-pro,ledger_cluster,solar-pro4,94.7,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,whisper,ledger_cluster,whisper-1,93.3,92-97 band: confirm or reject before crosswalking
+fuzzy_match,openrouter,muse-ember-1-1,models_dev,muse-ember-1-0,92.9,92-97 band: confirm or reject before crosswalking
 hf_backfill_date,huggingface,EleutherAI/gpt-j-6b,,,,createdAt is the HF backfill artifact; weights date needs another primary source
 hf_backfill_date,huggingface,EleutherAI/gpt-neo-1.3B,,,,createdAt is the HF backfill artifact; weights date needs another primary source
 hf_backfill_date,huggingface,EleutherAI/gpt-neo-125m,,,,createdAt is the HF backfill artifact; weights date needs another primary source
@@ -151,6 +151,7 @@ hf_mirror_repo,huggingface,arcee-ai/Llama-Spark,ledger,meta,,re-hosted copy of a
 hf_mirror_repo,huggingface,arcee-ai/Mistral-7B-Instruct-v0.2-sliced-24-layer,ledger,mistral,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,arcee-ai/mistral-sliced,ledger,mistral,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,inclusionAI/Qwen3-32B-AWorld,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
+hf_mirror_repo,huggingface,inclusionAI/Qwen3.8-27B-UBTree,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,m-a-p/Qwen2.5-Instruct-7B-COIG-P,ledger,alibaba,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,nex-agi/DeepSeek-V3.1-Nex-N1,ledger,deepseek,,re-hosted copy of another lab's weights; not a release
 hf_mirror_repo,huggingface,nex-agi/DeepSeek-V3.1-Nex-N1.1,ledger,deepseek,,re-hosted copy of another lab's weights; not a release
@@ -236,10 +237,11 @@ hf_unmapped_namespace,huggingface,PCL-RSI-lab,,,,1 in-scope repos naming no base
 hf_unmapped_namespace,huggingface,Phind,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,PreTrainBench,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,PygmalionAI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,QuixiAI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,QuixiAI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Recension,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,RecursiveSI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,SupraLabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Teriminal-RSI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,UDream,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,WizardLMTeam,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,XLabs-AI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -256,18 +258,15 @@ hf_unmapped_namespace,huggingface,distilbert,,,,1 in-scope repos naming no base 
 hf_unmapped_namespace,huggingface,dphn,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,erwanf,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,farbodtavakkoli,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,fastino,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,gradientai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,guibibeau,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,jinaai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,katuni4ka,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,lenalibon,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,litert-community,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,llamafactory,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,luka0x12,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,maxwell-model,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,mistral-community,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,ml-resources,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,open-athena,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,openchat,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,ornith-ai,,,,10 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,peft-internal-testing,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -300,7 +299,6 @@ md_no_consensus,models_dev,grok-3,ledger,grok-3,,resellers disagree: helicone:20
 md_no_consensus,models_dev,grok-3-mini,ledger,grok-3-mini,,resellers disagree: helicone:2024-06-01|poe:2025-04-11
 md_no_consensus,models_dev,grok-4,ledger,grok-4,,resellers disagree: helicone:2024-07-09|jiekou:2026-01|llmgateway:2025-07-09|llmgateway-providers:2025-07-09|poe:2025-07-10
 md_no_consensus,models_dev,mistralai/ministral-3b,ledger,ministral-3b,,resellers disagree: azure:2024-10-22|azure-cognitive-services:2024-10-22|kilo:2024-10-16|vercel:2024-10-16
-md_no_consensus,models_dev,upstage/solar-mini-4-5,ledger,solar-mini-4-5,,resellers disagree: kilo:2026-11-24|nano-gpt:2026-11-25|nano-gpt:2026-11-25|openrouter:2026-11-24
 md_no_consensus,models_dev,upstage/solar-pro-4-contributor,ledger,solar-pro-4-contributor,,resellers disagree: kilo:2026-11-24|nano-gpt:2026-11-25|nano-gpt:2026-11-25|openrouter:2026-11-24
 nhlocal_lead,nhlocal_aitimeline,10 gigawatts@2025-09-01,,,,month-precision community-timeline lead: OpenAI and NVIDIA announced a strategic partnership for NVIDIA to supply at least 10 gigawatts of AI systems for OpenAI's infrastructure.
 nhlocal_lead,nhlocal_aitimeline,2.0@2024-12-01,,,,"month-precision community-timeline lead: Pika Labs released 2.0, the latest version of its AI-powered video generator."
@@ -666,6 +664,8 @@ paper_lead,ledger,lg/K-EXAONE-2.0,arxiv,https://arxiv.org/abs/2608.04505,,"v1 20
 paper_lead,ledger,liquid-ai/LFM2,arxiv,https://arxiv.org/abs/2511.23404,,"v1 2025-11-28 'LFM2 Technical Report'; family first available 2025-07-10; members: lfm2-1-2b, lfm2-2-6b, lfm2-24b-a2b, lfm2-350m, lfm2-700m, lfm2-8b-a1b ...; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,mbzuai/AIN,arxiv,https://arxiv.org/abs/2502.00094,,"v1 2025-01-31 'AIN: The Arabic INclusive Large Multimodal Model'; family first available 2025-01-07; members: mbzuai-ain; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,mbzuai/BiMediX2,arxiv,https://arxiv.org/abs/2412.07769,,"v1 2024-12-10 'BiMediX2: Bio-Medical EXpert LMM for Diverse Medical Modalities'; family first available 2024-12-15; members: bimedix2-4b, bimedix2-8b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,mbzuai/Jais-3,arxiv,https://arxiv.org/abs/2611.10224,,"v1 2026-11-06 'Jais 3: Introducing Arabic-centric Agentic AI'; family first available 2026-09-29; members: jais-3-3-7b, jais-3-32b, jais-3-375b-a23b, jais-3-7b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,mbzuai/K2-Horizon,arxiv,https://arxiv.org/abs/2611.21003,,"v1 2026-11-16 'K2-Horizon: A Frontier Fleet of Open Source Language Models'; family first available 2026-09-01; members: k2-horizon-0-9b, k2-horizon-3-7b, k2-horizon-32b, k2-horizon-375b-a23b, k2-horizon-7b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,mbzuai/K2-V2,arxiv,https://arxiv.org/abs/2512.06201,,"v1 2025-12-05 'K2-V2: A 360-Open, Reasoning-Enhanced LLM'; family first available 2026-01-08; members: k2-think-v2; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,mbzuai/MedMO,arxiv,https://arxiv.org/abs/2602.06965,,"v1 2026-02-06 'MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images'; family first available 2026-02-06; members: medmo-4b, medmo-8b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,mbzuai/MediX-R1,arxiv,https://arxiv.org/abs/2602.23363,,"v1 2026-02-26 'MediX-R1: Open Ended Medical Reinforcement Learning'; family first available 2026-02-27; members: medix-r1-2b, medix-r1-30b, medix-r1-8b; add paper_published to the model the paper describes, or reject"

@@ -185,6 +185,7 @@ bfs-prover-v2-7b,semantic_scholar,4f261fff2b730e268250591c2eb19dfbc5d20a92
 bienenelfe-1,huggingface,Aleph-Alpha/Bienenelfe-1
 bienenelfe-1,huggingface,Aleph-Alpha/Bienenelfe-1-BF16
 bienenelfe-1-1,huggingface,Aleph-Alpha/Bienenelfe-1.1
+bienenelfe-mini-base,huggingface,Aleph-Alpha/Bienenelfe-Mini-Base
 bigscience-small-testing,huggingface,bigscience/bigscience-small-testing
 bilingual-gpt-neox-4b,huggingface,rinna/bilingual-gpt-neox-4b
 bilingual-gpt-neox-4b,semantic_scholar,29f8472d8d762cb04a754c5a4c6761d325a0b328
@@ -838,6 +839,7 @@ delphi-9e19-1-9bparams-7-4btokens,huggingface,marin-community/delphi-9e19-1.9Bpa
 delphi-9e19-11-8bparams-1-2btokens,huggingface,marin-community/delphi-9e19-11.8Bparams-1.2Btokens
 delphi-9e19-2-5bparams-5-6btokens,huggingface,marin-community/delphi-9e19-2.5Bparams-5.6Btokens
 delphi-9e19-273mparams-66-8btokens,huggingface,marin-community/delphi-9e19-273Mparams-66.8Btokens
+delphi-9e19-3-4bparams-4-2btokens,huggingface,marin-community/delphi-9e19-3.4Bparams-4.2Btokens
 delphi-9e19-4-3bparams-3-3btokens,huggingface,marin-community/delphi-9e19-4.3Bparams-3.3Btokens
 delphi-9e19-447mparams-36-7btokens,huggingface,marin-community/delphi-9e19-447Mparams-36.7Btokens
 delphi-9e19-5-3bparams-2-6btokens,huggingface,marin-community/delphi-9e19-5.3Bparams-2.6Btokens
@@ -924,6 +926,7 @@ e1-acereason-14b,huggingface,Salesforce/E1-AceReason-14B
 e1-code-14b,huggingface,Salesforce/E1-Code-14B
 eagle2-2b,huggingface,nvidia/Eagle2-2B
 eagle2-5-8b,huggingface,nvidia/Eagle2.5-8B
+ergo-1-0,models_dev,concentrate/ergo-1.0
 ergo-1-0,models_dev,engy/ergo-1.0
 ergo-1-0,models_dev,kilo/amazon/ergo-1.0
 ergo-1-0,openrouter,amazon/ergo-1.0
@@ -1237,12 +1240,14 @@ gemini-4-carbon,models_dev,edenai/google/gemini-4-carbon
 gemini-4-carbon,openrouter,google/gemini-4-carbon
 gemini-4-hydrogen,epoch,Gemini 4 Hydrogen
 gemini-4-hydrogen,google_api,gemini-4-hydrogen
+gemini-4-hydrogen,models_dev,aigrow/gemini-4-hydrogen
 gemini-4-hydrogen,models_dev,aihubmix/gemini-4-hydrogen
 gemini-4-hydrogen,models_dev,cloudflare-ai-gateway/google/gemini-4-hydrogen
 gemini-4-hydrogen,models_dev,cortecs/gemini-4-hydrogen
 gemini-4-hydrogen,openrouter,google/gemini-4-hydrogen
 gemini-4-neon,epoch,Gemini 4 Neon
 gemini-4-neon,google_api,gemini-4-neon
+gemini-4-neon,models_dev,aigrow/gemini-4-neon
 gemini-4-neon,models_dev,aihubmix/gemini-4-neon
 gemini-4-neon,models_dev,cloudflare-ai-gateway/google/gemini-4-neon
 gemini-4-neon,models_dev,concentrate/gemini-4-neon
@@ -1807,6 +1812,7 @@ gpt-6-1-terra,openrouter,openai/gpt-6.1-terra
 gpt-6-1-terra-pro,models_dev,kilo/openai/gpt-6.1-terra-pro
 gpt-6-1-terra-pro,openrouter,openai/gpt-6.1-terra-pro
 gpt-6-2-astra,epoch,GPT-6.2 Astra
+gpt-6-2-astra,models_dev,aigrow/gpt-6.2-astra
 gpt-6-2-astra,models_dev,aihubmix/gpt-6.2-astra
 gpt-6-2-astra,models_dev,amazon-bedrock/openai.gpt-6.2-astra
 gpt-6-2-astra,models_dev,crossmodel/openai/gpt-6.2-astra
@@ -1815,6 +1821,7 @@ gpt-6-2-astra,openrouter,openai/gpt-6.2-astra
 gpt-6-2-astra-pro,models_dev,kilo/openai/gpt-6.2-astra-pro
 gpt-6-2-astra-pro,openrouter,openai/gpt-6.2-astra-pro
 gpt-6-2-sol,epoch,GPT-6.2 Sol
+gpt-6-2-sol,models_dev,aigrow/gpt-6.2-sol
 gpt-6-2-sol,models_dev,aihubmix/gpt-6.2-sol
 gpt-6-2-sol,models_dev,amazon-bedrock/openai.gpt-6.2-sol
 gpt-6-2-sol,models_dev,crossmodel/openai/gpt-6.2-sol
@@ -3587,6 +3594,8 @@ nex-n2-6,openrouter,nex-agi/nex-n2.6
 nex-n2-mini,huggingface,nex-agi/Nex-N2-mini
 nex-n2-pro,huggingface,nex-agi/Nex-N2-Pro
 nex-n2-pro,huggingface,nex-agi/Nex-N2-Pro-fp8
+nex-n3-266b-base,huggingface,nex-agi/Nex-N3-266B-Base
+nex-n3-266b-phase3,huggingface,nex-agi/Nex-N3-266B-Phase3
 north-micro-vision-instruct,huggingface,CohereLabs/North-Micro-Vision-Instruct
 north-mini-code,epoch,North Mini Code
 north-mini-code,models_dev,kilo/cohere/north-mini-code:free

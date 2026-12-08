@@ -197,7 +197,7 @@ For research:
 ## How much is in it
 
 <!-- stats:start -->
-Data as of 2026-12-07, the latest source pull. Exact counts: 2181 models from 79 organizations, 3350 dated events, backed by 5320 live source claims. First availability runs from 2021-11-18 to 2026-12-04. 88% of the models are open-weight; Chinese labs make up 33% of those.
+Data as of 2026-12-08, the latest source pull. Exact counts: 2185 models from 79 organizations, 3358 dated events, backed by 5353 live source claims. First availability runs from 2021-11-18 to 2026-12-06. 88% of the models are open-weight; Chinese labs make up 33% of those.
 
 Read the counts together with their confidence labels. 39% of events are `verified` (two independent sources agreed within two days, or a platform reported its own listing); 29% of those are a platform's own listing timestamp, and 0 were checked by a named person. Per model: 3% have a verified event a person read from a primary page such as a vendor blog or deprecation table, 34% have only machine-corroborated events, and the remaining 63% rest on a single source. Filter on `events.confidence` before treating a date as settled.
 <!-- stats:end -->
