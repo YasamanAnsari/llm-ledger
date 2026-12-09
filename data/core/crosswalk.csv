@@ -570,6 +570,7 @@ cosmos-reason2-8b,huggingface,nvidia/Cosmos-Reason2-8B
 cosmos3-nano,huggingface,nvidia/Cosmos3-Nano
 cosmos3-super,huggingface,nvidia/Cosmos3-Super
 cpm-ant-10b,huggingface,openbmb/cpm-ant-10b
+criticleangpt-qwen2-5-32b-instruct-sft,huggingface,m-a-p/CriticLeanGPT-Qwen2.5-32B-Instruct-SFT
 crystal,huggingface,IFM/Crystal
 crystal,openalex,W4389708455
 crystal,semantic_scholar,9266dc3c65334e36a12fef7e4b231091d346b8a4
@@ -818,6 +819,7 @@ delphi-3e20-11-8bparams-4btokens,huggingface,marin-community/delphi-3e20-11.8Bpa
 delphi-3e20-2-5bparams-18-6btokens,huggingface,marin-community/delphi-3e20-2.5Bparams-18.6Btokens
 delphi-3e20-273mparams-223btokens,huggingface,marin-community/delphi-3e20-273Mparams-223Btokens
 delphi-3e20-3-4bparams-13-9btokens,huggingface,marin-community/delphi-3e20-3.4Bparams-13.9Btokens
+delphi-3e20-4-3bparams-11btokens,huggingface,marin-community/delphi-3e20-4.3Bparams-11Btokens
 delphi-3e20-447mparams-122btokens,huggingface,marin-community/delphi-3e20-447Mparams-122Btokens
 delphi-3e20-5-3bparams-8-8btokens,huggingface,marin-community/delphi-3e20-5.3Bparams-8.8Btokens
 delphi-3e20-6-7bparams-7btokens,huggingface,marin-community/delphi-3e20-6.7Bparams-7Btokens
@@ -1259,6 +1261,9 @@ gemini-nano-banana-2-1,models_dev,edenai/gemini-nano-banana-2.1
 gemini-nano-banana-2-1,models_dev,edenai/google/gemini-nano-banana-2.1
 gemini-nano-banana-2-1,models_dev,kilo/google/gemini-nano-banana-2.1
 gemini-nano-banana-2-1,openrouter,google/gemini-nano-banana-2.1
+gemini-nano-banana-3,google_api,gemini-nano-banana-3
+gemini-nano-banana-3,models_dev,kilo/google/gemini-nano-banana-3
+gemini-nano-banana-3,openrouter,google/gemini-nano-banana-3
 gemini-omni-1-1-flash,google_api,gemini-omni-1.1-flash
 gemini-omni-1-1-flash,models_dev,kilo/google/gemini-omni-1.1-flash
 gemini-omni-1-1-flash,openrouter,google/gemini-omni-1.1-flash
@@ -2128,6 +2133,7 @@ inf-34b-base,huggingface,infly/INF-34B-Base
 inf-34b-chat,huggingface,infly/INF-34B-Chat
 inf-az-7b,huggingface,infly/INF-AZ-7B-0524
 infindo-qwen3-32b-preview,huggingface,infly/INFIndo-Qwen3-32B-Preview
+infinity-instruct-3m-0625-llama3-8b-coig-p,huggingface,m-a-p/Infinity-Instruct-3M-0625-Llama3-8B-COIG-P
 infinity-parser2-flash,huggingface,infly/Infinity-Parser2-Flash
 infinity-parser2-pro,huggingface,infly/Infinity-Parser2-Pro
 inflogic-qwen2-5-32b-rl-preview,huggingface,infly/INFLogic-Qwen2.5-32B-RL-Preview
@@ -3440,6 +3446,7 @@ molmo2-er,huggingface,allenai/Molmo2-ER
 molmo2-er,openalex,W7160304585
 molmo2-er,semantic_scholar,2f855da9ef51476e994b1e368dab303c4ab6fd0c
 molmo2-o-7b,huggingface,allenai/Molmo2-O-7B
+molmo3-4b,huggingface,allenai/Molmo3-4B
 molmopoint-8b,huggingface,allenai/MolmoPoint-8B
 moonlight-16b-a3b,huggingface,moonshotai/Moonlight-16B-A3B
 moonlight-16b-a3b,openalex,W4414846785
@@ -3483,6 +3490,8 @@ muse-ember,epoch,Muse Ember
 muse-ember,models_dev,concentrate/muse-ember
 muse-ember,models_dev,kilo/meta/muse-ember
 muse-ember,openrouter,meta/muse-ember
+muse-ember-1-1,models_dev,cloudflare-ai-gateway/meta/muse-ember-1.1
+muse-ember-1-1,openrouter,meta/muse-ember-1.1:free
 muse-glimmer-30b,huggingface,meta-models/Muse-Glimmer-30B
 muse-glimmer-30b,models_dev,aimlapi/meta/muse-glimmer-30b
 muse-glimmer-30b,models_dev,edenai/flexai/Muse-Glimmer-30B
@@ -3981,8 +3990,10 @@ plamo-2-1-8b-vl,huggingface,pfnet/plamo-2.1-8b-vl
 plamo-2-1b,huggingface,pfnet/plamo-2-1b
 plamo-2-8b,huggingface,pfnet/plamo-2-8b
 plamo-3-0-8b-fin-instruct,huggingface,pfnet/plamo-3-0.8b-fin-instruct
+plamo-3-0-8b-fin-omni-exp1,huggingface,pfnet/plamo-3-0.8b-fin-omni-exp1
 plamo-3-610m-fin-instruct,huggingface,pfnet/plamo-3-610m-fin-instruct
 plamo-3-8b-fin-instruct,huggingface,pfnet/plamo-3-8b-fin-instruct
+plamo-3-8b-fin-omni-exp1,huggingface,pfnet/plamo-3-8b-fin-omni-exp1
 plamo-3-nict-2604-31b-base,huggingface,pfnet/plamo-3-nict-2604-31b-base
 plamo-3-nict-2b-base,huggingface,pfnet/plamo-3-nict-2b-base
 plamo-3-nict-31b-base,huggingface,pfnet/plamo-3-nict-31b-base
@@ -4490,6 +4501,7 @@ qwen3-vl-8b-instruct,models_dev,kilo/qwen/qwen3-vl-8b-instruct
 qwen3-vl-8b-instruct,openrouter,qwen/qwen3-vl-8b-instruct
 qwen3-vl-8b-thinking,models_dev,kilo/qwen/qwen3-vl-8b-thinking
 qwen3-vl-8b-thinking,openrouter,qwen/qwen3-vl-8b-thinking
+qwen4-35b-a3b,epoch,Qwen4-35B-A3B
 qwen4-35b-a3b,models_dev,alibaba/qwen4-35b-a3b
 qwen4-35b-a3b,models_dev,kilo/qwen/qwen4-35b-a3b
 qwen4-35b-a3b,openrouter,qwen/qwen4-35b-a3b

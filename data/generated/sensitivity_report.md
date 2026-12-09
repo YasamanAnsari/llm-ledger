@@ -36,12 +36,12 @@ Per-organization medians (n>=3):
 
 ## announced -> weights_released
 
-- median 0d (IQR 0-1d, n=116)
+- median 0d (IQR 0-1d, n=117)
 - range: 0d to 869d
 
 | gap | models |
 |---|---|
-| same day | 80 |
+| same day | 81 |
 | 1-7d | 20 |
 | 8-30d | 3 |
 | 31-90d | 6 |
@@ -62,7 +62,7 @@ Per-organization medians (n>=3):
 - meta: 0d (n=10)
 - minimax: 0d (n=5)
 - microsoft: 0d (n=3)
-- alibaba: 0d (n=17)
+- alibaba: 0d (n=18)
 
 ## announced -> consumer_rollout
 
@@ -151,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 2180
-- models with announced + an availability event: 256
+- models with an anchor event: 2188
+- models with announced + an availability event: 257

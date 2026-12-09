@@ -9,30 +9,30 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2185; events: 3358
-- Models: curated 73, corroborated 743, single-source 1369
-- Event confidence: verified 1295, inferred 2057, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 500 of 1915
+- Models: 2193; events: 3371
+- Models: curated 73, corroborated 745, single-source 1375
+- Event confidence: verified 1297, inferred 2068, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 503 of 1921
 
 ## By organization
 
 | org | models | events | curated | corroborated | single-source | events verified |
 |---|---|---|---|---|---|---|
-| Alibaba | 93 | 210 | 2 | 72 | 19 | 51% |
-| Google | 81 | 195 | 7 | 33 | 41 | 37% |
+| Alibaba | 93 | 211 | 2 | 72 | 19 | 51% |
+| Google | 82 | 197 | 7 | 34 | 41 | 38% |
 | OpenAI | 81 | 326 | 19 | 53 | 9 | 73% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
-| Marin | 72 | 72 | 0 | 0 | 72 | 0% |
+| Marin | 73 | 73 | 0 | 0 | 73 | 0% |
 | Ant Group | 68 | 83 | 0 | 34 | 34 | 45% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Mistral | 66 | 132 | 4 | 32 | 30 | 40% |
 | RWKV | 64 | 64 | 0 | 4 | 60 | 6% |
+| Meta | 63 | 132 | 4 | 30 | 29 | 35% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
-| Meta | 62 | 130 | 4 | 29 | 29 | 35% |
-| AI2 | 60 | 60 | 0 | 14 | 46 | 23% |
+| AI2 | 61 | 61 | 0 | 14 | 47 | 23% |
 | Shanghai AI Lab | 53 | 53 | 0 | 13 | 40 | 25% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
-| DeepSeek | 48 | 109 | 3 | 28 | 17 | 52% |
+| DeepSeek | 48 | 111 | 3 | 28 | 17 | 51% |
 | NVIDIA | 48 | 70 | 0 | 15 | 33 | 23% |
 | IBM | 47 | 52 | 0 | 4 | 43 | 8% |
 | Tencent | 46 | 59 | 1 | 17 | 28 | 39% |
@@ -47,10 +47,10 @@ as settled.
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
 | Nous | 32 | 40 | 0 | 9 | 23 | 28% |
 | Anthropic | 30 | 174 | 25 | 3 | 2 | 72% |
-| M-A-P | 27 | 27 | 0 | 3 | 24 | 11% |
+| M-A-P | 29 | 29 | 0 | 3 | 26 | 10% |
+| PFN | 26 | 26 | 0 | 2 | 24 | 8% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
 | Kakao | 24 | 24 | 0 | 3 | 21 | 12% |
-| PFN | 24 | 24 | 0 | 2 | 22 | 8% |
 | Swiss AI | 24 | 25 | 0 | 5 | 19 | 20% |
 | 01.AI | 23 | 24 | 1 | 8 | 14 | 38% |
 | BigScience | 23 | 23 | 0 | 2 | 21 | 9% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1897 | 458 | 1438 | 1 |
-| platform_availability | 379 | 372 | 5 | 2 |
-| retired | 373 | 221 | 152 | 0 |
-| announced | 281 | 56 | 224 | 1 |
-| api_ga | 280 | 65 | 214 | 1 |
+| weights_released | 1903 | 458 | 1444 | 1 |
+| platform_availability | 381 | 374 | 5 | 2 |
+| retired | 375 | 221 | 154 | 0 |
+| announced | 282 | 56 | 225 | 1 |
+| api_ga | 282 | 65 | 216 | 1 |
 | system_card | 35 | 31 | 4 | 0 |
 | consumer_rollout | 34 | 23 | 11 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -123,18 +123,17 @@ as settled.
 - Events it wrote: 63 (verified 12, single-source inferred 51)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 19
 
-Declined in the 7 days to 2026-12-08, by reason:
+Declined in the 7 days to 2026-12-09, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 48 |
-| community_lead | 16 |
-| launch_event_required | 4 |
+| no_dated_event | 44 |
+| community_lead | 12 |
 | already_recorded | 3 |
-| validation_failed | 3 |
 | would_touch_verified | 3 |
 | implausible_date | 2 |
-| third_party_claim | 2 |
+| launch_event_required | 2 |
+| validation_failed | 2 |
 | malformed_candidate | 1 |
 | never_cataloged | 1 |
 | not_a_model | 1 |

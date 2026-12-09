@@ -120,6 +120,7 @@ gemini-4-carbon,true,,,,,,1048576,65536,text|image|video|audio|pdf,text,2026-03,
 gemini-4-hydrogen,true,,,,,,1048576,65536,text|image|audio|pdf,text,2026-03,true,,,1.688,8.437,0.085,2026-11-16,https://models.dev/api.json
 gemini-4-neon,true,,,,,,1048576,65536,text|image|audio|video,text,2026-03,true,,,3,15,0.15,2026-11-19,https://models.dev/api.json
 gemini-nano-banana-2-1,true,,,,,,65536,58982,image|text|pdf,image|text,,true,,,1.5,7.5,,2026-10-07,https://models.dev/api.json
+gemini-nano-banana-3,true,,,,,,131072,65536,image|text|pdf,text|image,,true,,,1.5,7.5,0.15,2026-12-09,https://models.dev/api.json
 gemini-omni-1-1-flash,true,,,,,,131072,65536,text|image|video|pdf,text|video,,false,,,1.5,9,,2026-11-06,https://models.dev/api.json
 gemini-omni-1-2-flash,true,,,,,,131072,65536,text|image|video|pdf,text|video,,false,,,1.5,9,,2026-11-06,https://models.dev/api.json
 gemma-2-27b-it,false,none,,,,,8192,2048,text,text,,false,,,0.65,0.65,,2026-09-01,https://models.dev/api.json
@@ -349,6 +350,7 @@ mixtral-8x22b-instruct,false,none,,,,,65536,52428,text|pdf,text,,true,,,2,6,0.2,
 mixtral-8x7b-instruct,,none,,,,,32768,,text,text,,,,,,,,,https://mistral.ai/news/mixtral-of-experts
 motif-3,true,,,,,,262144,262144,text,text,,true,,,0.5,2,0.2,2026-10-15,https://models.dev/api.json
 muse-ember,true,,,,,,1048576,943718,text|image|video|pdf|audio,text,,true,,,0.1,0.5,0.004,2026-11-10,https://models.dev/api.json
+muse-ember-1-1,true,,,,,,1048576,524288,text|image|video|pdf|audio,text,,true,,,0.07,0.35,0.002,2026-12-09,https://models.dev/api.json
 muse-glimmer-30b,true,,,,,,131072,131072,text|image,text,2026-01-04,false,,,0.3,1.1,,2026-09-01,https://models.dev/api.json
 muse-spark-1-1,true,,,,,,1000000,32000,text|image|video,text,,true,,,1.25,4.25,0.15,2026-09-01,https://models.dev/api.json
 muse-spark-1-2,true,,,,,,1048576,131072,text|image|audio|video,text,,true,,,1.25,4.25,0.15,2026-09-01,https://models.dev/api.json
