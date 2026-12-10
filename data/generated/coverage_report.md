@@ -9,17 +9,17 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2193; events: 3371
-- Models: curated 73, corroborated 745, single-source 1375
-- Event confidence: verified 1297, inferred 2068, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 503 of 1921
+- Models: 2199; events: 3377
+- Models: curated 73, corroborated 746, single-source 1380
+- Event confidence: verified 1298, inferred 2073, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 506 of 1928
 
 ## By organization
 
 | org | models | events | curated | corroborated | single-source | events verified |
 |---|---|---|---|---|---|---|
 | Alibaba | 93 | 211 | 2 | 72 | 19 | 51% |
-| Google | 82 | 197 | 7 | 34 | 41 | 38% |
+| Google | 83 | 198 | 7 | 34 | 42 | 37% |
 | OpenAI | 81 | 326 | 19 | 53 | 9 | 73% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 73 | 73 | 0 | 0 | 73 | 0% |
@@ -30,13 +30,13 @@ as settled.
 | Meta | 63 | 132 | 4 | 30 | 29 | 35% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
 | AI2 | 61 | 61 | 0 | 14 | 47 | 23% |
-| Shanghai AI Lab | 53 | 53 | 0 | 13 | 40 | 25% |
+| Shanghai AI Lab | 54 | 54 | 0 | 13 | 41 | 24% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
+| NVIDIA | 49 | 71 | 0 | 15 | 34 | 23% |
 | DeepSeek | 48 | 111 | 3 | 28 | 17 | 51% |
-| NVIDIA | 48 | 70 | 0 | 15 | 33 | 23% |
 | IBM | 47 | 52 | 0 | 4 | 43 | 8% |
 | Tencent | 46 | 59 | 1 | 17 | 28 | 39% |
-| OpenBMB | 44 | 44 | 0 | 8 | 36 | 18% |
+| OpenBMB | 44 | 44 | 0 | 9 | 35 | 20% |
 | Liquid AI | 43 | 47 | 0 | 27 | 16 | 62% |
 | Zhipu | 42 | 92 | 3 | 19 | 20 | 48% |
 | Cohere | 40 | 54 | 1 | 10 | 29 | 22% |
@@ -69,10 +69,10 @@ as settled.
 | xAI | 16 | 49 | 2 | 11 | 3 | 41% |
 | Hugging Face | 15 | 15 | 0 | 4 | 11 | 27% |
 | LG AI Research | 14 | 14 | 0 | 2 | 12 | 14% |
+| Meituan | 14 | 17 | 0 | 9 | 5 | 53% |
+| Zyphra | 14 | 14 | 0 | 0 | 14 | 0% |
 | Aleph Alpha | 13 | 13 | 0 | 1 | 12 | 8% |
-| Zyphra | 13 | 13 | 0 | 0 | 13 | 0% |
 | Kuaishou | 12 | 13 | 0 | 6 | 6 | 46% |
-| Meituan | 12 | 15 | 0 | 9 | 3 | 60% |
 | Baichuan | 11 | 11 | 0 | 5 | 6 | 45% |
 | INF | 11 | 11 | 0 | 1 | 10 | 9% |
 | Nex | 10 | 14 | 0 | 5 | 5 | 57% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1903 | 458 | 1444 | 1 |
+| weights_released | 1910 | 459 | 1450 | 1 |
 | platform_availability | 381 | 374 | 5 | 2 |
 | retired | 375 | 221 | 154 | 0 |
 | announced | 282 | 56 | 225 | 1 |
-| api_ga | 282 | 65 | 216 | 1 |
+| api_ga | 281 | 65 | 215 | 1 |
 | system_card | 35 | 31 | 4 | 0 |
 | consumer_rollout | 34 | 23 | 11 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -123,17 +123,17 @@ as settled.
 - Events it wrote: 63 (verified 12, single-source inferred 51)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 19
 
-Declined in the 7 days to 2026-12-09, by reason:
+Declined in the 7 days to 2026-12-10, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 44 |
-| community_lead | 12 |
+| no_dated_event | 42 |
+| community_lead | 16 |
+| launch_event_required | 4 |
 | already_recorded | 3 |
+| not_a_model | 3 |
 | would_touch_verified | 3 |
 | implausible_date | 2 |
-| launch_event_required | 2 |
+| third_party_claim | 2 |
 | validation_failed | 2 |
-| malformed_candidate | 1 |
 | never_cataloged | 1 |
-| not_a_model | 1 |

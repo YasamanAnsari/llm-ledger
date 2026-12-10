@@ -222,6 +222,7 @@ hf_unmapped_namespace,huggingface,AuroraAI-Research,,,,1 in-scope repos naming n
 hf_unmapped_namespace,huggingface,AxiomicLabs,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Cactus-Compute,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Emergent-Knowledge,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,FINAL-Bench,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Gustavosta,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,HuggingFaceM4,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,IlyaGusev,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -229,7 +230,7 @@ hf_unmapped_namespace,huggingface,InfiX-ai,,,,1 in-scope repos naming no base mo
 hf_unmapped_namespace,huggingface,InternScience,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,KRAFTON,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Kling-Keye-Official,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,MinimaLabs,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,MinimaLabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Negix,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Open-Orca,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Phind,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -250,12 +251,10 @@ hf_unmapped_namespace,huggingface,audnai,,,,1 in-scope repos naming no base mode
 hf_unmapped_namespace,huggingface,berkeley-nest,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,bigcode,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,black-forest-labs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,cortexist,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,datificate,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,distilbert,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,dphn,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,erwanf,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,farbodtavakkoli,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,gradientai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,jinaai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,katuni4ka,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -274,7 +273,7 @@ hf_unmapped_namespace,huggingface,sapientinc,,,,1 in-scope repos naming no base 
 hf_unmapped_namespace,huggingface,soketlabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,starvector,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,togethercomputer,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,togethercomputer,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,trl-internal-testing,,,,4 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 lifecycle_ambiguous,litellm,azure_ai/DeepSeek-V4-Flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,azure_ai/deepseek-v4.1-flash-1017,ledger,crosswalk:deepseek-v4-1-flash-1017|name:deepseek-v4-1-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
@@ -621,6 +620,7 @@ paper_lead,ledger,apple/OpenELM,arxiv,https://arxiv.org/abs/2404.14619,,"v1 2024
 paper_lead,ledger,arcee/arcee,arxiv,https://arxiv.org/abs/2411.17596,,"v1 2024-11-26 'Arcee: An OCM-Solver'; family first available 2024-08-01; members: arcee-lite; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,baichuan/Baichuan-M2,arxiv,https://arxiv.org/abs/2509.02208,,"v1 2025-09-02 'Baichuan-M2: Scaling Medical Capability with Large Verifier System'; family first available 2025-08-10; members: baichuan-m2-32b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,baichuan/Baichuan-M3,arxiv,https://arxiv.org/abs/2602.06570,,"v1 2026-02-06 'Baichuan-M3: Modeling Clinical Inquiry for Reliable Medical Decision-Making'; family first available 2026-01-13; members: baichuan-m3-235b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,bytedance/Cola2,arxiv,https://arxiv.org/abs/2610.31305,,"v1 2026-10-22 'Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation'; family first available 2026-11-06; members: cola2; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,bytedance/Dolphin-v2,arxiv,https://arxiv.org/abs/2602.05384,,"v1 2026-02-05 'Dolphin-v2: Universal Document Parsing via Scalable Anchor Prompting'; family first available 2025-12-01; members: dolphin-v2; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,bytedance/Sa2VA,arxiv,https://arxiv.org/abs/2501.04001,,"v1 2025-01-07 'Sa2VA: Marrying SAM2 with MLLM for Dense Grounded Understanding of Images and Videos'; family first available 2025-01-07; members: sa2va-1b, sa2va-26b, sa2va-4b, sa2va-8b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,bytedance/Stable-DiffCoder,arxiv,https://arxiv.org/abs/2601.15892,,"v1 2026-01-22 'Stable-DiffCoder: Pushing the Frontier of Code Diffusion Large Language Model'; family first available 2026-01-15; members: stable-diffcoder-8b-base, stable-diffcoder-8b-instruct; add paper_published to the model the paper describes, or reject"

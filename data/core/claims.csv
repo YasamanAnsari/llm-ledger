@@ -339,6 +339,7 @@ casa-helium1-vl-2b-weights_released-1,https://web.archive.org/web/20260102/https
 casa-qwen2-5-vl-3b-shared-weights_released-1,https://huggingface.co/kyutai/CASA-Qwen2_5-VL-3B-Shared,hf_hub,2026-08-26,day,hub repo created,true,false,,2026-10-03
 casa-qwen2-5-vl-3b-weights_released-1,https://huggingface.co/kyutai/CASA-Qwen2_5-VL-3B,hf_hub,2025-12-10,day,hub repo created,true,false,,2026-10-03
 cellgemma-e4b-weights_released-1,https://huggingface.co/google/cellgemma-e4b,hf_hub,2026-09-27,day,hub repo created,true,false,,2026-12-07
+cellgemma-e4b-weights_released-1,https://web.archive.org/web/20261201/https://huggingface.co/google/cellgemma-e4b,wayback,2026-12-01,day,first public capture,true,false,,2026-12-10
 chatmusician-base-weights_released-1,https://huggingface.co/m-a-p/ChatMusician-Base,hf_hub,2024-02-27,day,hub repo created,true,false,,2026-12-07
 chatmusician-base-weights_released-1,https://web.archive.org/web/20260208/https://huggingface.co/m-a-p/ChatMusician-Base,wayback,2026-02-08,day,first public capture,true,false,,2026-12-07
 chatmusician-weights_released-1,https://huggingface.co/m-a-p/ChatMusician,hf_hub,2023-11-30,day,hub repo created,true,false,,2026-12-07
@@ -830,7 +831,8 @@ deepseek-v4-1-flash-announced-1,https://epoch.ai/data/all_ai_models.csv,api_meta
 deepseek-v4-1-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-09-10,day,openrouter,false,true,,2026-09-10
 deepseek-v4-1-flash-retired-1,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,lifecycle_table,2026-12-15,day,azure_lifecycle (DeepSeek-V4.1-Flash-2026-09-10),false,true,2026-12-08,2026-11-19
 deepseek-v4-1-flash-retired-1,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,lifecycle_table,2027-03-06,day,azure_lifecycle (DeepSeek-V4.1-Flash-2026-09-10),false,true,,2026-12-08
-deepseek-v4-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-15,day,litellm (azure_ai/deepseek-v4.1-flash),false,false,,2026-10-03
+deepseek-v4-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-15,day,litellm (azure_ai/deepseek-v4.1-flash),false,false,2026-12-10,2026-10-03
+deepseek-v4-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-03-06,day,litellm (azure_ai/deepseek-v4.1-flash),false,false,,2026-12-10
 deepseek-v4-1-flash-weights_released-1,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash,hf_hub,2026-09-10,day,hub repo created,true,false,,2026-09-11
 deepseek-v4-1-flash-weights_released-1,https://models.dev/api.json,api_metadata,2026-09-10,day,models.dev (majority),false,false,2026-12-02,2026-09-10
 deepseek-v4-1-flash-weights_released-1,https://models.dev/api.json,api_metadata,2026-10-17,day,models.dev (majority),false,false,,2026-12-02
@@ -1378,7 +1380,8 @@ gemini-nano-banana-3-api_ga-1,https://models.dev/api.json,api_metadata,2026-12-0
 gemini-nano-banana-3-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-12-08,day,openrouter,false,true,,2026-12-09
 gemini-omni-1-1-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-08-27,day,models.dev (majority),false,false,,2026-11-06
 gemini-omni-1-1-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-04,day,openrouter,false,true,,2026-11-06
-gemini-omni-1-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-03,day,litellm (gemini/gemini-omni-1.1-flash),false,false,,2026-11-06
+gemini-omni-1-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-03,day,litellm (gemini/gemini-omni-1.1-flash),false,false,2026-12-10,2026-11-06
+gemini-omni-1-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-10,day,litellm (gemini/gemini-omni-1.1-flash),false,false,,2026-12-10
 gemini-omni-1-2-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-05,day,models.dev (majority),false,false,,2026-11-06
 gemini-omni-1-2-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-05,day,openrouter,false,true,,2026-11-06
 gemma-2-27b-it-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2024-07-13,day,openrouter,false,true,,2026-09-01
@@ -1571,6 +1574,7 @@ glm-5-1-weights_released-1,https://models.dev/api.json,api_metadata,2026-04-07,d
 glm-5-1-weights_released-1,https://modelscope.cn/models/ZhipuAI/GLM-5.1,modelscope,2026-04-04,day,modelscope repo created,true,false,,2026-09-10
 glm-5-2-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-06-16,day,openrouter,false,true,,2026-09-01
 glm-5-2-weights_released-1,https://huggingface.co/zai-org/GLM-5.2,hf_hub,2026-06-16,day,hub repo created,true,false,,2026-09-01
+glm-5-2-weights_released-1,https://models.dev/api.json,api_metadata,2026-06-16,day,models.dev (first_party),false,false,,2026-12-10
 glm-5-2-weights_released-1,https://modelscope.cn/models/ZhipuAI/GLM-5.2,modelscope,2026-06-16,day,modelscope repo created,true,false,,2026-09-10
 glm-5-2-weights_released-1,https://web.archive.org/web/20260616/https://huggingface.co/zai-org/GLM-5.2,wayback,2026-06-16,day,first public capture,true,false,,2026-09-06
 glm-5-3-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-08-14,day,epoch.ai,false,false,,2026-09-01
@@ -1597,11 +1601,13 @@ glm-5-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2
 glm-5-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-06-22,day,litellm (together_ai/zai-org/GLM-5),false,false,,2026-09-13
 glm-5-retired-2,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,lifecycle_table,2027-07-01,day,azure_lifecycle (FW-GLM-5),false,true,,2026-09-14
 glm-5-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-07-01,day,litellm (azure_ai/FW-GLM-5),false,false,,2026-09-14
-glm-5-turbo-api_ga-1,https://models.dev/api.json,api_metadata,2026-03-16,day,models.dev (majority),false,false,,2026-09-10
+glm-5-turbo-api_ga-1,https://models.dev/api.json,api_metadata,2026-03-15,day,models.dev (majority),false,false,,2026-12-10
+glm-5-turbo-api_ga-1,https://models.dev/api.json,api_metadata,2026-03-16,day,models.dev (majority),false,false,2026-12-10,2026-09-10
 glm-5-turbo-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-03-15,day,openrouter,false,true,,2026-09-01
 glm-5-turbo-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2098-12-31,day,litellm (openrouter/z-ai/glm-5-turbo),false,false,,2026-09-18
 glm-5-weights_released-1,https://models.dev/api.json,api_metadata,2026-02-12,day,models.dev (first_party),false,false,,2026-10-20
-glm-5v-turbo-api_ga-1,https://models.dev/api.json,api_metadata,2026-04-01,day,models.dev (first_party),false,false,,2026-09-01
+glm-5v-turbo-api_ga-1,https://models.dev/api.json,api_metadata,2026-04-01,day,models.dev (first_party),false,false,2026-12-10,2026-09-01
+glm-5v-turbo-api_ga-1,https://models.dev/api.json,api_metadata,2026-04-02,day,models.dev (first_party),false,false,,2026-12-10
 glm-5v-turbo-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-04-01,day,openrouter,false,true,,2026-09-01
 glm-5v-turbo-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2098-12-31,day,litellm (openrouter/z-ai/glm-5v-turbo),false,false,,2026-09-18
 glm-edge-1-5b-chat-weights_released-1,https://huggingface.co/zai-org/glm-edge-1.5b-chat,hf_hub,2024-11-20,day,hub repo created,true,false,,2026-09-01
@@ -2473,6 +2479,7 @@ japanese-stablelm-instruct-ja-vocab-beta-7b-weights_released-1,https://huggingfa
 japanese-stablelm-instruct-ja-vocab-beta-7b-weights_released-1,https://web.archive.org/web/20231106/https://huggingface.co/stabilityai/japanese-stablelm-instruct-ja_vocab-beta-7b,wayback,2023-11-06,day,first public capture,true,false,,2026-10-04
 justrl-ii-base-model-weights_released-1,https://huggingface.co/openbmb/JustRL-II-base-model,hf_hub,2026-09-07,day,hub repo created,true,false,,2026-12-07
 justrl-ii-base-model-weights_released-1,https://modelscope.cn/models/OpenBMB/JustRL-II-base-model,modelscope,2026-09-07,day,modelscope repo created,true,false,,2026-12-07
+justrl-ii-base-model-weights_released-1,https://web.archive.org/web/20260908/https://huggingface.co/openbmb/JustRL-II-base-model,wayback,2026-09-08,day,first public capture,true,false,,2026-12-10
 k-exaone-2-0-750b-a37b-dspark-weights_released-1,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B-DSpark,hf_hub,2026-07-30,day,hub repo created,true,false,,2026-10-03
 k-exaone-2-0-750b-a37b-dspark-weights_released-1,https://web.archive.org/web/20260801/https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B-DSpark,wayback,2026-08-01,day,first public capture,true,false,,2026-10-08
 k-exaone-2-0-750b-a37b-weights_released-1,https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B,hf_hub,2026-07-29,day,hub repo created,true,false,,2026-10-03
@@ -2857,8 +2864,8 @@ ling-3-1-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_m
 ling-3-1-flash-weights_released-1,https://huggingface.co/inclusionAI/Ling-3.1-flash,hf_hub,2026-10-13,day,hub repo created,true,false,,2026-10-15
 ling-3-1-flash-weights_released-1,https://models.dev/api.json,api_metadata,2026-09-29,day,models.dev (first_party),false,false,,2026-10-20
 ling-3-1-flash-weights_released-1,https://modelscope.cn/models/inclusionAI/Ling-3.1-flash,modelscope,2026-10-14,day,modelscope repo created,true,false,,2026-10-15
-ling-3-2-air-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-25,day,models.dev (majority),false,false,,2026-12-02
 ling-3-2-air-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-25,day,openrouter,false,true,,2026-12-02
+ling-3-2-air-weights_released-1,https://models.dev/api.json,api_metadata,2026-11-24,day,models.dev (majority),false,false,,2026-12-10
 ling-3-2-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-05,day,models.dev (first_party),false,false,,2026-11-16
 ling-3-2-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-13,day,openrouter,false,true,,2026-11-16
 ling-coder-lite-weights_released-1,https://huggingface.co/inclusionAI/Ling-Coder-lite,hf_hub,2025-03-08,day,hub repo created,true,false,,2026-11-04
@@ -3164,6 +3171,7 @@ mbzuai-k2-weights_released-1,https://huggingface.co/IFM/K2,hf_hub,2024-04-17,day
 mbzuai-k2-weights_released-1,https://web.archive.org/web/20260806/https://huggingface.co/IFM/K2,wayback,2026-08-06,day,first public capture,true,false,,2026-10-26
 medgemma-1-5-4b-it-weights_released-1,https://huggingface.co/google/medgemma-1.5-4b-it,hf_hub,2026-01-07,day,hub repo created,true,false,,2026-09-01
 medgemma-1-5-4b-it-weights_released-1,https://web.archive.org/web/20260113/https://huggingface.co/google/medgemma-1.5-4b-it,wayback,2026-01-13,day,first public capture,true,false,,2026-09-05
+medgemma-2-26b-a4b-it-weights_released-1,https://huggingface.co/google/medgemma-2-26B-A4B-it,hf_hub,2026-12-01,day,hub repo created,true,false,,2026-12-10
 medgemma-27b-it-weights_released-1,https://huggingface.co/google/medgemma-27b-it,hf_hub,2025-07-09,day,hub repo created,true,false,,2026-09-01
 medgemma-27b-it-weights_released-1,https://web.archive.org/web/20250709/https://huggingface.co/google/medgemma-27b-it,wayback,2025-07-09,day,first public capture,true,false,,2026-09-04
 medgemma-27b-text-it-weights_released-1,https://huggingface.co/google/medgemma-27b-text-it,hf_hub,2025-05-19,day,hub repo created,true,false,,2026-12-07
@@ -3680,6 +3688,7 @@ nemotron-3-5-lightning-announced-1,https://epoch.ai/data/all_ai_models.csv,api_m
 nemotron-3-5-lightning-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-08-11,day,openrouter,false,true,,2026-09-01
 nemotron-3-5-lightning-weights_released-1,https://models.dev/api.json,api_metadata,2026-08-11,day,models.dev (majority),false,false,,2026-09-01
 nemotron-3-5-parse-weights_released-1,https://huggingface.co/nvidia/Nemotron-3.5-Parse,hf_hub,2026-09-03,day,hub repo created,true,false,,2026-12-07
+nemotron-3-5-parse-weights_released-1,https://web.archive.org/web/20261022/https://huggingface.co/nvidia/Nemotron-3.5-Parse,wayback,2026-10-22,day,first public capture,true,false,,2026-12-10
 nemotron-3-5-super-vl-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-10-15,day,openrouter,false,true,,2026-10-19
 nemotron-3-5-super-vl-weights_released-1,https://models.dev/api.json,api_metadata,2026-10-15,day,models.dev (majority),false,false,,2026-10-20
 nemotron-3-nano-30b-a3b-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-12-14,day,openrouter,false,true,,2026-09-01
@@ -3791,6 +3800,7 @@ nvidia-nemotron-3-super-120b-a12b-weights_released-1,https://huggingface.co/nvid
 nvidia-nemotron-3-super-120b-a12b-weights_released-1,https://web.archive.org/web/20260311/https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16,wayback,2026-03-11,day,first public capture,true,false,,2026-09-10
 nvidia-nemotron-3-ultra-550b-a55b-weights_released-1,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,hf_hub,2026-06-03,day,hub repo created,true,false,,2026-09-10
 nvidia-nemotron-3-ultra-550b-a55b-weights_released-1,https://web.archive.org/web/20260604/https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,wayback,2026-06-04,day,first public capture,true,false,,2026-09-10
+nvidia-nemotron-labs-dory1-0-4b-weights_released-1,https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16,hf_hub,2026-10-16,day,hub repo created,true,false,,2026-12-10
 nvidia-nemotron-nano-12b-v2-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2025-08-18,day,epoch.ai,false,false,,2026-09-12
 nvidia-nemotron-nano-12b-v2-retired-1,https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html,lifecycle_table,2027-03-30,day,bedrock_lifecycle (nvidia.nemotron-nano-12b-v2),false,true,,2026-10-14
 nvidia-nemotron-nano-12b-v2-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-03-30,day,"litellm (bedrock/ap-northeast-1/nvidia.nemotron-nano-12b-v2, bedrock/ap-south-1/nvidia.nemotron-nano-12b-v2, bedrock/eu-south-1/nvidia.nemotron-nano-12b-v2, bedrock/eu-west-1/nvidia.nemotron-nano-12b-v2, bedrock/eu-west-2/nvidia.nemotron-nano-12b-v2, bedrock/sa-east-1/nvidia.nemotron-nano-12b-v2, bedrock/us-gov-east-1/nvidia.nemotron-nano-12b-v2, bedrock/us-gov-west-1/nvidia.nemotron-nano-12b-v2, nvidia.nemotron-nano-12b-v2)",false,false,,2026-10-09
@@ -4848,6 +4858,8 @@ sa2va-qwen3-vl-4b-sam3-weights_released-1,https://huggingface.co/ByteDance/Sa2VA
 sa2va-qwen3-vl-4b-sam3-weights_released-1,https://web.archive.org/web/20261002/https://huggingface.co/ByteDance/Sa2VA-Qwen3-VL-4B-SAM3,wayback,2026-10-02,day,first public capture,true,false,,2026-10-03
 sa2va-qwen3-vl-4b-weights_released-1,https://huggingface.co/ByteDance/Sa2VA-Qwen3-VL-4B,hf_hub,2025-10-21,day,hub repo created,true,false,,2026-09-01
 sa2va-qwen3-vl-4b-weights_released-1,https://web.archive.org/web/20251027/https://huggingface.co/ByteDance/Sa2VA-Qwen3-VL-4B,wayback,2025-10-27,day,first public capture,true,false,,2026-09-05
+sage-evolve-35b-weights_released-1,https://huggingface.co/internlm/Sage-Evolve-35B,hf_hub,2026-12-03,day,hub repo created,true,false,,2026-12-10
+sage-evolve-35b-weights_released-1,https://modelscope.cn/models/Shanghai_AI_Laboratory/Sage-Evolve-35B,modelscope,2026-12-08,day,modelscope repo created,true,false,,2026-12-10
 sage-ft-mixtral-8x7b-weights_released-1,https://huggingface.co/apple/sage-ft-mixtral-8x7b,hf_hub,2025-03-12,day,hub repo created,true,false,,2026-10-13
 sage-ft-mixtral-8x7b-weights_released-1,https://web.archive.org/web/20250314/https://huggingface.co/apple/sage-ft-mixtral-8x7b,wayback,2025-03-14,day,first public capture,true,false,,2026-10-14
 sage-med-preview-weights_released-1,https://huggingface.co/internlm/Sage-Med-Preview,hf_hub,2026-11-27,day,hub repo created,true,false,,2026-12-05
@@ -5354,6 +5366,8 @@ v6-finch-1b6-weights_released-1,https://huggingface.co/RWKV/v6-Finch-1B6-HF,hf_h
 v6-finch-1b6-weights_released-1,https://web.archive.org/web/20240803/https://huggingface.co/RWKV/v6-Finch-1B6-HF,wayback,2024-08-03,day,first public capture,true,false,,2026-09-10
 v6-finch-7b-weights_released-1,https://huggingface.co/RWKV/v6-Finch-7B-HF,hf_hub,2024-07-21,day,hub repo created,true,false,,2026-09-10
 v6-finch-7b-weights_released-1,https://web.archive.org/web/20241130/https://huggingface.co/RWKV/v6-Finch-7B-HF,wayback,2024-11-30,day,first public capture,true,false,,2026-09-10
+vgr-searcher-9b-sft-weights_released-1,https://huggingface.co/meituan-longcat/VGR-Searcher-9B-SFT,hf_hub,2026-11-27,day,hub repo created,true,false,,2026-12-10
+vgr-searcher-9b-weights_released-1,https://huggingface.co/meituan-longcat/VGR-Searcher-9B,hf_hub,2026-11-27,day,hub repo created,true,false,,2026-12-10
 vicuna-13b-delta-finetuned-langchain-mrkl-weights_released-1,https://huggingface.co/rinna/vicuna-13b-delta-finetuned-langchain-MRKL,hf_hub,2023-05-25,day,hub repo created,true,false,,2026-10-03
 vicuna-13b-delta-finetuned-langchain-mrkl-weights_released-1,https://web.archive.org/web/20230602/https://huggingface.co/rinna/vicuna-13b-delta-finetuned-langchain-MRKL,wayback,2023-06-02,day,first public capture,true,false,,2026-10-05
 virtuoso-large-weights_released-1,https://huggingface.co/arcee-ai/Virtuoso-Large,hf_hub,2025-06-09,day,hub repo created,true,false,,2026-10-24
@@ -5527,6 +5541,7 @@ zamba2-7b-instruct-v2-weights_released-1,https://huggingface.co/Zyphra/Zamba2-7B
 zamba2-7b-instruct-v2-weights_released-1,https://web.archive.org/web/20250405/https://huggingface.co/Zyphra/Zamba2-7B-Instruct-v2,wayback,2025-04-05,day,first public capture,true,false,,2026-10-08
 zamba2-7b-instruct-weights_released-1,https://huggingface.co/Zyphra/Zamba2-7B-Instruct,hf_hub,2024-10-10,day,hub repo created,true,false,,2026-10-03
 zamba2-7b-instruct-weights_released-1,https://web.archive.org/web/20241029/https://huggingface.co/Zyphra/Zamba2-7B-Instruct,wayback,2024-10-29,day,first public capture,true,false,,2026-10-05
+zaya1-5-8b-diffusion-weights_released-1,https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion,hf_hub,2026-12-09,day,hub repo created,true,false,,2026-12-10
 zaya1-base-weights_released-1,https://huggingface.co/Zyphra/ZAYA1-base,hf_hub,2025-11-19,day,hub repo created,true,false,,2026-10-03
 zaya1-base-weights_released-1,https://web.archive.org/web/20251127/https://huggingface.co/Zyphra/ZAYA1-base,wayback,2025-11-27,day,first public capture,true,false,,2026-10-06
 zaya1-reasoning-base-weights_released-1,https://huggingface.co/Zyphra/ZAYA1-reasoning-base,hf_hub,2025-11-19,day,hub repo created,true,false,,2026-10-03

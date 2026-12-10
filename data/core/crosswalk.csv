@@ -2688,6 +2688,7 @@ ling-3-1-flash,models_dev,commandcode/inclusionai/ling-3.1-flash:free
 ling-3-1-flash,models_dev,llmgateway/ling-3.1-flash
 ling-3-1-flash,models_dev,nano-gpt/inclusionai/ling-3.1-flash
 ling-3-1-flash,openrouter,inclusionai/ling-3.1-flash
+ling-3-2-air,models_dev,alibaba-cn/antdigital/ling-3.2-air
 ling-3-2-air,models_dev,kilo/inclusionai/ling-3.2-air
 ling-3-2-air,openrouter,inclusionai/ling-3.2-air
 ling-3-2-flash,models_dev,bailing/Ling-3.2-flash
@@ -3013,6 +3014,7 @@ mbzuai-ain,openalex,W4407123102
 mbzuai-ain,semantic_scholar,1e17cce2e4f0a4731a47759b16f961c4448d29f5
 mbzuai-k2,huggingface,IFM/K2
 medgemma-1-5-4b-it,huggingface,google/medgemma-1.5-4b-it
+medgemma-2-26b-a4b-it,huggingface,google/medgemma-2-26B-A4B-it
 medgemma-27b-it,huggingface,google/medgemma-27b-it
 medgemma-27b-text-it,huggingface,google/medgemma-27b-text-it
 medgemma-4b-it,huggingface,google/medgemma-4b-it
@@ -3650,6 +3652,7 @@ nvidia-nemotron-3-nano-4b,huggingface,nvidia/NVIDIA-Nemotron-3-Nano-4B-FP8
 nvidia-nemotron-3-super-120b-a12b,huggingface,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16
 nvidia-nemotron-3-super-120b-a12b,huggingface,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8
 nvidia-nemotron-3-ultra-550b-a55b,huggingface,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+nvidia-nemotron-labs-dory1-0-4b,huggingface,nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16
 nvidia-nemotron-nano-12b-v2,epoch,NVIDIA-Nemotron-Nano-12B-v2
 nvidia-nemotron-nano-12b-v2,models_dev,amazon-bedrock/nvidia.nemotron-nano-12b-v2
 nvidia-nemotron-nano-12b-v2-vl,huggingface,nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16
@@ -4657,6 +4660,7 @@ sa2va-qwen3-vl-2b,semantic_scholar,9008b6df6ad1fbf93406911de8d6f233795d5e31
 sa2va-qwen3-vl-4b,huggingface,ByteDance/Sa2VA-Qwen3-VL-4B
 sa2va-qwen3-vl-4b,semantic_scholar,9008b6df6ad1fbf93406911de8d6f233795d5e31
 sa2va-qwen3-vl-4b-sam3,huggingface,ByteDance/Sa2VA-Qwen3-VL-4B-SAM3
+sage-evolve-35b,huggingface,internlm/Sage-Evolve-35B
 sage-ft-mixtral-8x7b,huggingface,apple/sage-ft-mixtral-8x7b
 sage-ft-mixtral-8x7b,semantic_scholar,cbb8faf4d2e529d5351a68c5f326bae42b95e825
 sage-med-preview,huggingface,internlm/Sage-Med-Preview
@@ -4937,6 +4941,7 @@ step-3-7-flash,huggingface,stepfun-ai/Step-3.7-Flash-FP8
 step-3-7-flash,models_dev,aihubmix/step-3.7-flash
 step-3-7-flash,models_dev,nvidia/stepfun-ai/step-3.7-flash
 step-3-7-flash,openrouter,stepfun/step-3.7-flash
+step-5,models_dev,alibaba-cn/stepfun/step-5
 step-5,models_dev,opencode-go/step-5
 step-5,openrouter,stepfun/step-5
 step-5-preview,epoch,Step 5 Preview
@@ -5138,6 +5143,8 @@ v5-eagle-7b,huggingface,RWKV/v5-Eagle-7B-HF
 v6-finch-14b,huggingface,RWKV/v6-Finch-14B-HF
 v6-finch-1b6,huggingface,RWKV/v6-Finch-1B6-HF
 v6-finch-7b,huggingface,RWKV/v6-Finch-7B-HF
+vgr-searcher-9b,huggingface,meituan-longcat/VGR-Searcher-9B
+vgr-searcher-9b-sft,huggingface,meituan-longcat/VGR-Searcher-9B-SFT
 vicuna-13b-delta-finetuned-langchain-mrkl,huggingface,rinna/vicuna-13b-delta-finetuned-langchain-MRKL
 virtuoso-large,huggingface,arcee-ai/Virtuoso-Large
 virtuoso-lite,huggingface,arcee-ai/Virtuoso-Lite
@@ -5303,6 +5310,7 @@ zamba2-2-7b-instruct,huggingface,Zyphra/Zamba2-2.7B-instruct
 zamba2-2-7b-instruct-v2,huggingface,Zyphra/Zamba2-2.7B-Instruct-v2
 zamba2-7b-instruct,huggingface,Zyphra/Zamba2-7B-Instruct
 zamba2-7b-instruct-v2,huggingface,Zyphra/Zamba2-7B-Instruct-v2
+zaya1-5-8b-diffusion,huggingface,Zyphra/ZAYA1.5-8B-Diffusion
 zaya1-base,huggingface,Zyphra/ZAYA1-base
 zaya1-reasoning-base,huggingface,Zyphra/ZAYA1-reasoning-base
 zaya1-vl-8b,huggingface,Zyphra/ZAYA1-VL-8B

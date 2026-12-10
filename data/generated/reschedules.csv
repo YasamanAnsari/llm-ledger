@@ -44,6 +44,7 @@ deepseek-v3-2-retired-1,deepseek-v3-2,retired,azure,litellm,https://raw.githubus
 deepseek-v3-2-retired-1,deepseek-v3-2,retired,azure,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2027-11-01,2027-11-02,1,2026-11-24
 deepseek-v3-weights_released-1,deepseek-v3,weights_released,,models.dev,https://models.dev/api.json,false,2024-12-26,2025-03-24,88,2026-12-02
 deepseek-v4-1-flash-retired-1,deepseek-v4-1-flash,retired,azure,azure_lifecycle,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,true,2026-12-15,2027-03-06,81,2026-12-08
+deepseek-v4-1-flash-retired-1,deepseek-v4-1-flash,retired,azure,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2026-12-15,2027-03-06,81,2026-12-10
 deepseek-v4-1-flash-weights_released-1,deepseek-v4-1-flash,weights_released,,models.dev,https://models.dev/api.json,false,2026-09-10,2026-10-17,37,2026-12-02
 deepseek-v4-flash-0731-retired-1,deepseek-v4-flash-0731,retired,azure,azure_lifecycle,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,true,2026-12-03,2027-03-06,93,2026-12-08
 deepseek-v4-flash-retired-1,deepseek-v4-flash,retired,azure,azure_lifecycle,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,true,2028-02-20,2028-02-22,2,2026-11-19
@@ -68,8 +69,11 @@ gemini-2-5-pro-retired-2,gemini-2-5-pro,retired,openrouter,openrouter expiration
 gemini-3-6-flash-retired-1,gemini-3-6-flash,retired,vertex,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2026-11-19,2027-01-28,70,2026-11-22
 gemini-4-argon-announced-1,gemini-4-argon,announced,,epoch.ai,https://epoch.ai/data/all_ai_models.csv,false,2026-09-30,2026-10-13,13,2026-11-16
 gemini-4-carbon-announced-1,gemini-4-carbon,announced,,epoch.ai,https://epoch.ai/data/all_ai_models.csv,false,2026-10-28,2026-11-10,13,2026-11-16
+gemini-omni-1-1-flash-retired-1,gemini-omni-1-1-flash,retired,,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2026-12-03,2026-12-10,7,2026-12-10
 gemma-4-31b-it-retired-1,gemma-4-31b-it,retired,together,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2026-08-27,2026-09-14,18,2026-09-13
 gemma-4-31b-it-retired-1,gemma-4-31b-it,retired,together,litellm,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,false,2026-09-14,2026-09-15,1,2026-10-03
+glm-5-turbo-api_ga-1,glm-5-turbo,api_ga,,models.dev,https://models.dev/api.json,false,2026-03-16,2026-03-15,-1,2026-12-10
+glm-5v-turbo-api_ga-1,glm-5v-turbo,api_ga,,models.dev,https://models.dev/api.json,false,2026-04-01,2026-04-02,1,2026-12-10
 gpt-3-5-turbo-instruct-api_ga-1,gpt-3-5-turbo-instruct,api_ga,,models.dev,https://models.dev/api.json,false,2023-09-28,2023-09-21,-7,2026-10-25
 gpt-3-5-turbo-platform_availability-1,gpt-3-5-turbo,platform_availability,openrouter,openrouter,https://openrouter.ai/api/v1/models,true,2023-05-28,2024-01-25,242,2026-10-25
 gpt-4-1-nano-retired-2,gpt-4-1-nano,retired,azure,azure_lifecycle,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,true,2026-10-14,2027-04-14,182,2026-10-09
