@@ -1,4 +1,7 @@
 first_public_availability_date,first_availability_via,first_availability_confidence,model_id,canonical_name,developer_org_id,family,variant_role,model_type,access_type,license_family
+2026-12-11,api_ga,inferred,gpt-6-3-astra,GPT-6.3 Astra,openai,GPT-6.3 Astra,,vlm,api_only,proprietary
+2026-12-11,api_ga,inferred,gpt‑6-3-astra,GPT‑6.3 Astra,openai,GPT‑6.3 Astra,,llm,api_only,
+2026-12-09,weights_released,inferred,inkling-2-mini-base,Inkling-2-Mini-Base,thinking-machines,inkling-2,base,vlm,open_weights,osi_approved
 2026-12-09,weights_released,inferred,plamo-3-0-8b-fin-omni-exp1,plamo-3-0.8b-fin-omni-exp1,pfn,plamo-3-fin-omni-exp1,,vlm,open_weights,
 2026-12-09,weights_released,inferred,plamo-3-8b-fin-omni-exp1,plamo-3-8b-fin-omni-exp1,pfn,plamo-3-fin-omni-exp1,,vlm,open_weights,
 2026-12-09,weights_released,inferred,zaya1-5-8b-diffusion,ZAYA1.5-8B-Diffusion,zyphra,ZAYA1.5-Diffusion,,llm,open_weights,osi_approved
@@ -7,9 +10,11 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-06,weights_released,inferred,nex-n3-266b-base,Nex-N3-266B-Base,nex-agi,Nex-N3,base,llm,open_weights,osi_approved
 2026-12-06,weights_released,inferred,nex-n3-266b-phase3,Nex-N3-266B-Phase3,nex-agi,Nex-N3-Phase3,,llm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,qwen4-35b-a3b,qwen4-35b-a3b,alibaba,qwen4,,vlm,open_weights,
+2026-12-04,weights_released,inferred,sico-gui-9b,Sico-GUI-9B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-03,api_ga,inferred,minimax-m4,minimax-m4,minimax,minimax-m4,,vlm,api_only,proprietary
 2026-12-03,weights_released,inferred,sage-evolve-35b,Sage-Evolve-35B,shanghai-ai-lab,Sage-Evolve,,llm,open_weights,osi_approved
 2026-12-03,api_ga,inferred,solar-mini-4-5,solar-mini-4-5,upstage,solar-4-5,mini,llm,api_only,proprietary
+2026-12-02,weights_released,inferred,molmo3-8b,Molmo3-8B,allenai,Molmo3,,vlm,open_weights,osi_approved
 2026-12-01,weights_released,inferred,ergo-1-0,ergo-1.0,amazon,ergo-1.0,,llm,open_weights,
 2026-12-01,weights_released,inferred,medgemma-2-26b-a4b-it,medgemma-2-26B-A4B-it,google,medgemma-2,instruct,vlm,open_weights,
 2026-12-01,weights_released,inferred,rwkv7-g1m-1-5b,RWKV7-G1m-1.5B-20261130,rwkv,RWKV7-G1m,,llm,open_weights,osi_approved
@@ -17,6 +22,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-01,weights_released,inferred,rwkv7-g1m-2-9b,RWKV7-G1m-2.9B-20261130,rwkv,RWKV7-G1m,,llm,open_weights,osi_approved
 2026-12-01,weights_released,inferred,rwkv7-g1m-7-2b,RWKV7-G1m-7.2B-20261130,rwkv,RWKV7-G1m,,llm,open_weights,osi_approved
 2026-12-01,api_ga,inferred,step-5,step-5,stepfun,step-5,,vlm,api_only,proprietary
+2026-11-30,weights_released,inferred,dr-tulu2-4b,DR-Tulu2-4B,allenai,DR-Tulu2,,llm,open_weights,osi_approved
 2026-11-27,weights_released,inferred,bienenelfe-mini-base,Bienenelfe-Mini-Base,aleph-alpha,Bienenelfe,base,llm,open_weights,osi_approved
 2026-11-27,weights_released,inferred,sage-med-preview,Sage-Med-Preview,shanghai-ai-lab,Sage-Med,,vlm,open_weights,
 2026-11-27,weights_released,inferred,vgr-searcher-9b,VGR-Searcher-9B,meituan,VGR-Searcher,,vlm,open_weights,osi_approved
@@ -65,8 +71,8 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-11-15,weights_released,inferred,olmicro-810m-base,olmicro-810m-base,allenai,olmicro,base,llm,open_weights,osi_approved
 2026-11-15,weights_released,inferred,sarvam-105b-1711,sarvam-105b-1711,sarvam,sarvam,,llm,open_weights,osi_approved
 2026-11-12,api_ga,verified,gemini-4-hydrogen,Gemini 4 Hydrogen,google,Gemini 4 Hydrogen,,vlm,api_only,proprietary
+2026-11-11,api_ga,inferred,ernie-5-5-flash-preview,ernie-5.5-flash-preview:free,baidu,ernie-5.5-preview:free,mini,llm,open_weights,osi_approved
 2026-11-11,weights_released,verified,singvl-s1-4b,SingVL_S1_4B,ant-group,SingVL_S1,,vlm,open_weights,
-2026-11-10,api_ga,inferred,ernie-5-5-flash-preview,ernie-5.5-flash-preview:free,baidu,ernie-5.5-preview:free,mini,llm,open_weights,osi_approved
 2026-11-10,api_ga,inferred,ernie-light-dt-1-0-intl,ernie-light-dt-1.0-intl,baidu,ernie-light-dt-1.0-intl,,llm,api_only,proprietary
 2026-11-10,api_ga,inferred,gemini-4-carbon,Gemini 4 Carbon,google,Gemini 4 Carbon,,vlm,api_only,proprietary
 2026-11-10,weights_released,verified,nex-n2-6,nex-n2.6,nex-agi,nex-n2.6,,vlm,open_weights,osi_approved

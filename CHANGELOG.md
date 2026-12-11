@@ -816,3 +816,10 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 - new model `transcribe-2-nano`
 - `cohere-transcribe-2-announced-1` 2026-12-07 inferred (vendor_blog; evidence: "Today, we’re releasing Cohere Transcribe 2 and Transcribe 2 Nano , two open-weight models that set a new standard for transcription accuracy and effi)
 - `transcribe-2-nano-announced-1` 2026-12-07 inferred (vendor_blog; evidence: "Today, we’re releasing Cohere Transcribe 2 and Transcribe 2 Nano , two open-weight models that set a new standard for transcription accuracy and effi)
+
+## 2026-12-11
+
+- new model `gpt‑6-3-astra`
+- `gpt‑6-3-astra-announced-1` 2026-12-11 inferred (vendor_blog; evidence: "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.")
+- `gpt‑6-3-astra-api_ga-1` 2026-12-11 inferred (vendor_blog; evidence: "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt)
+- `gpt‑6-3-astra-consumer_rollout-1` 2026-12-11 inferred (vendor_blog; evidence: "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users")

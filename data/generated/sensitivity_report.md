@@ -7,12 +7,12 @@ positive means the second event happened after the first.
 
 ## announced -> api_ga
 
-- median 0d (IQR 0-1d, n=150)
+- median 0d (IQR 0-1d, n=152)
 - range: 0d to 558d
 
 | gap | models |
 |---|---|
-| same day | 103 |
+| same day | 105 |
 | 1-7d | 15 |
 | 8-30d | 6 |
 | 31-90d | 10 |
@@ -29,9 +29,9 @@ Per-organization medians (n>=3):
 - bytedance: 0d (n=11)
 - google: 0d (n=22)
 - zhipu: 0d (n=5)
-- openai: 0d (n=36)
+- openai: 0d (n=37)
 - xai: 0d (n=10)
-- meta: 0d (n=6)
+- meta: 0d (n=7)
 - inception-labs: 0d (n=4)
 
 ## announced -> weights_released
@@ -66,12 +66,12 @@ Per-organization medians (n>=3):
 
 ## announced -> consumer_rollout
 
-- median 0d (IQR 0-0d, n=33)
+- median 0d (IQR 0-0d, n=34)
 - range: 0d to 117d
 
 | gap | models |
 |---|---|
-| same day | 25 |
+| same day | 26 |
 | 1-7d | 0 |
 | 8-30d | 2 |
 | 31-90d | 5 |
@@ -82,7 +82,7 @@ Per-organization medians (n>=3):
 
 - anthropic: 0d (n=6)
 - google: 0d (n=11)
-- openai: 0d (n=14)
+- openai: 0d (n=15)
 
 ## announced -> free_tier
 
@@ -151,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 2194
-- models with announced + an availability event: 257
+- models with an anchor event: 2200
+- models with announced + an availability event: 259

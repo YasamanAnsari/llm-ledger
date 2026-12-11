@@ -1028,6 +1028,7 @@ doubao-seed-2-1-turbo-announced-1,https://epoch.ai/data/all_ai_models.csv,api_me
 doubao-seed-2-1-turbo-api_ga-1,https://models.dev/api.json,api_metadata,2026-06-23,day,models.dev (single),false,false,,2026-09-01
 doubao-seed-evolving-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-06-23,day,epoch.ai,false,false,,2026-11-04
 doubao-seed-evolving-api_ga-1,https://models.dev/api.json,api_metadata,2026-06-23,day,models.dev (first_party),false,false,,2026-11-04
+dr-tulu2-4b-weights_released-1,https://huggingface.co/allenai/DR-Tulu2-4B,hf_hub,2026-11-30,day,hub repo created,true,false,,2026-12-11
 e1-acereason-14b-weights_released-1,https://huggingface.co/Salesforce/E1-AceReason-14B,hf_hub,2025-05-30,day,hub repo created,true,false,,2026-10-30
 e1-acereason-14b-weights_released-1,https://web.archive.org/web/20260511/https://huggingface.co/Salesforce/E1-AceReason-14B,wayback,2026-05-11,day,first public capture,true,false,,2026-10-31
 e1-code-14b-weights_released-1,https://huggingface.co/Salesforce/E1-Code-14B,hf_hub,2025-05-19,day,hub repo created,true,false,,2026-10-28
@@ -1117,7 +1118,8 @@ ernie-5-1-api_ga-1,https://models.dev/api.json,api_metadata,2026-05-10,day,model
 ernie-5-5-flash-base-weights_released-1,https://huggingface.co/baidu/ERNIE-5.5-Flash-Base,hf_hub,2026-10-21,day,hub repo created,true,false,,2026-11-05
 ernie-5-5-flash-base-weights_released-1,https://modelscope.cn/models/baidu/ERNIE-5.5-Flash-Base,modelscope,2026-10-30,day,modelscope repo created,true,false,,2026-11-05
 ernie-5-5-flash-base-weights_released-1,https://web.archive.org/web/20261105/https://huggingface.co/baidu/ERNIE-5.5-Flash-Base,wayback,2026-11-05,day,first public capture,true,false,,2026-11-07
-ernie-5-5-flash-preview-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-10,day,models.dev (majority),false,false,,2026-11-11
+ernie-5-5-flash-preview-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-10,day,models.dev (majority),false,false,2026-12-11,2026-11-11
+ernie-5-5-flash-preview-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-11,day,models.dev (majority),false,false,,2026-12-11
 ernie-5-5-flash-preview-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-10,day,openrouter,false,true,,2026-11-11
 ernie-5-5-flash-preview-weights_released-1,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,hf_hub,2026-11-23,day,hub repo created,true,false,,2026-11-24
 ernie-5-5-flash-preview-weights_released-1,https://modelscope.cn/models/baidu/ERNIE-5.5-Flash-Preview,modelscope,2026-11-23,day,modelscope repo created,true,false,,2026-11-24
@@ -1893,6 +1895,9 @@ gpt-6-2-sol-platform_availability-1,https://openrouter.ai/api/v1/models,api_meta
 gpt-6-2-sol-pro-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-17,day,models.dev (majority),false,false,,2026-11-18
 gpt-6-2-sol-pro-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-17,day,openrouter,false,true,,2026-11-18
 gpt-6-2-sol-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-11-17,day,"litellm (azure/apac/gpt-6.2-sol, azure/eu/gpt-6.2-sol, azure/gpt-6.2-sol, azure/us/gpt-6.2-sol)",false,false,,2026-11-18
+gpt-6-3-astra-api_ga-1,https://api.openai.com/v1/models,api_metadata,2026-12-06,day,openai_api created,true,false,,2026-12-11
+gpt-6-3-astra-api_ga-1,https://models.dev/api.json,api_metadata,2026-12-11,day,models.dev (first_party),false,false,,2026-12-11
+gpt-6-3-astra-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter,false,true,,2026-12-11
 gpt-6-astra-api_ga-1,https://api.openai.com/v1/models,api_metadata,2026-08-27,day,openai_api created,true,false,,2026-09-05
 gpt-6-astra-api_ga-1,https://models.dev/api.json,api_metadata,2026-09-04,day,models.dev (first_party),false,false,,2026-09-05
 gpt-6-astra-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-09-04,day,openrouter,false,true,,2026-09-05
@@ -2267,6 +2272,7 @@ infinity-parser2-pro-weights_released-1,https://web.archive.org/web/20260415/htt
 inflogic-qwen2-5-32b-rl-preview-weights_released-1,https://huggingface.co/infly/INFLogic-Qwen2.5-32B-RL-Preview,hf_hub,2025-03-27,day,hub repo created,true,false,,2026-12-07
 inflogic-qwen2-5-32b-rl-preview-weights_released-1,https://web.archive.org/web/20260118/https://huggingface.co/infly/INFLogic-Qwen2.5-32B-RL-Preview,wayback,2026-01-18,day,first public capture,true,false,,2026-12-07
 inkling-2-mini-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-11-20,day,epoch.ai,false,false,,2026-11-25
+inkling-2-mini-base-weights_released-1,https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base,hf_hub,2026-12-09,day,hub repo created,true,false,,2026-12-11
 inkling-2-mini-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-21,day,openrouter,false,true,,2026-11-21
 inkling-2-mini-weights_released-1,https://huggingface.co/thinkingmachines/Inkling-2-Mini,hf_hub,2026-11-17,day,hub repo created,true,false,,2026-11-21
 inkling-2-mini-weights_released-1,https://models.dev/api.json,api_metadata,2026-11-20,day,models.dev (first_party),false,false,,2026-11-24
@@ -2896,6 +2902,7 @@ ling-plus-weights_released-1,https://huggingface.co/inclusionAI/Ling-plus,hf_hub
 ling-plus-weights_released-1,https://modelscope.cn/models/inclusionAI/Ling-plus,modelscope,2025-02-28,day,modelscope repo created,true,false,,2026-09-10
 ling-plus-weights_released-1,https://web.archive.org/web/20250906/https://huggingface.co/inclusionAI/Ling-plus,wayback,2025-09-06,day,first public capture,true,false,,2026-09-03
 lingsante-3-1-air-vl-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-26,day,openrouter,false,true,,2026-11-28
+lingsante-3-1-air-vl-retired-1,https://openrouter.ai/api/v1/models,api_metadata,2027-01-10,day,openrouter expiration,false,true,,2026-12-11
 lingsante-3-1-air-vl-weights_released-1,https://huggingface.co/inclusionAI/LingSante-3.1-air-VL,hf_hub,2026-11-19,day,hub repo created,true,false,,2026-11-25
 lingsante-3-1-air-vl-weights_released-1,https://models.dev/api.json,api_metadata,2026-11-19,day,models.dev (majority),false,false,,2026-11-28
 lingsante-3-1-air-vl-weights_released-1,https://modelscope.cn/models/inclusionAI/LingSante-3.1-air-VL,modelscope,2026-11-22,day,modelscope repo created,true,false,,2026-11-25
@@ -3593,6 +3600,7 @@ molmo2-er-weights_released-1,https://web.archive.org/web/20260505/https://huggin
 molmo2-o-7b-weights_released-1,https://huggingface.co/allenai/Molmo2-O-7B,hf_hub,2025-12-14,day,hub repo created,true,false,,2026-09-01
 molmo2-o-7b-weights_released-1,https://web.archive.org/web/20251218/https://huggingface.co/allenai/Molmo2-O-7B,wayback,2025-12-18,day,first public capture,true,false,,2026-09-05
 molmo3-4b-weights_released-1,https://huggingface.co/allenai/Molmo3-4B,hf_hub,2026-11-24,day,hub repo created,true,false,,2026-12-09
+molmo3-8b-weights_released-1,https://huggingface.co/allenai/Molmo3-8B,hf_hub,2026-12-02,day,hub repo created,true,false,,2026-12-11
 molmopoint-8b-weights_released-1,https://huggingface.co/allenai/MolmoPoint-8B,hf_hub,2026-03-16,day,hub repo created,true,false,,2026-10-03
 molmopoint-8b-weights_released-1,https://web.archive.org/web/20260318/https://huggingface.co/allenai/MolmoPoint-8B,wayback,2026-03-18,day,first public capture,true,false,,2026-10-03
 moonlight-16b-a3b-instruct-weights_released-1,https://huggingface.co/moonshotai/Moonlight-16B-A3B-Instruct,hf_hub,2025-02-22,day,hub repo created,true,false,,2026-09-10
@@ -3628,6 +3636,7 @@ mt0-xxl-p3-weights_released-1,https://huggingface.co/bigscience/mt0-xxl-p3,hf_hu
 mt0-xxl-p3-weights_released-1,https://web.archive.org/web/20221104/https://huggingface.co/bigscience/mt0-xxl-p3,wayback,2022-11-04,day,first public capture,true,false,,2026-10-05
 mt0-xxl-weights_released-1,https://huggingface.co/bigscience/mt0-xxl,hf_hub,2022-10-19,day,hub repo created,true,false,,2026-10-03
 mt0-xxl-weights_released-1,https://web.archive.org/web/20221104/https://huggingface.co/bigscience/mt0-xxl,wayback,2022-11-04,day,first public capture,true,false,,2026-10-06
+muse-ember-1-1-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-12-08,day,epoch.ai,false,false,,2026-12-11
 muse-ember-1-1-api_ga-1,https://models.dev/api.json,api_metadata,2026-12-08,day,models.dev (first_party),false,false,,2026-12-09
 muse-ember-1-1-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-12-08,day,openrouter,false,true,,2026-12-09
 muse-ember-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-11-09,day,epoch.ai,false,false,,2026-11-18
@@ -3676,6 +3685,7 @@ nekomata-7b-instruction-weights_released-1,https://huggingface.co/rinna/nekomata
 nekomata-7b-instruction-weights_released-1,https://web.archive.org/web/20240403/https://huggingface.co/rinna/nekomata-7b-instruction,wayback,2024-04-03,day,first public capture,true,false,,2026-10-04
 nekomata-7b-pfn-qfin-inst-merge-weights_released-1,https://huggingface.co/pfnet/nekomata-7b-pfn-qfin-inst-merge,hf_hub,2024-07-08,day,hub repo created,true,false,,2026-10-03
 nekomata-7b-pfn-qfin-weights_released-1,https://huggingface.co/pfnet/nekomata-7b-pfn-qfin,hf_hub,2024-07-08,day,hub repo created,true,false,,2026-10-03
+nekomata-7b-pfn-qfin-weights_released-1,https://web.archive.org/web/20260904/https://huggingface.co/pfnet/nekomata-7b-pfn-qfin,wayback,2026-09-04,day,first public capture,true,false,,2026-12-11
 nekomata-7b-weights_released-1,https://huggingface.co/rinna/nekomata-7b,hf_hub,2023-12-19,day,hub repo created,true,false,,2026-10-03
 nekomata-7b-weights_released-1,https://web.archive.org/web/20240214/https://huggingface.co/rinna/nekomata-7b,wayback,2024-02-14,day,first public capture,true,false,,2026-10-04
 nemotron-3-5-bolt-e4b-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-09-23,day,epoch.ai,false,false,,2026-12-02
@@ -4952,6 +4962,7 @@ shieldgemma-9b-weights_released-1,https://huggingface.co/google/shieldgemma-9b,h
 shieldgemma-9b-weights_released-1,https://web.archive.org/web/20240806/https://huggingface.co/google/shieldgemma-9b,wayback,2024-08-06,day,first public capture,true,false,,2026-10-28
 shieldstral-1-0-3b-weights_released-1,https://huggingface.co/mistralai/Shieldstral-1.0-3B,hf_hub,2026-07-16,day,hub repo created,true,false,,2026-10-03
 shieldstral-1-0-3b-weights_released-1,https://web.archive.org/web/20260804/https://huggingface.co/mistralai/Shieldstral-1.0-3B,wayback,2026-08-04,day,first public capture,true,false,,2026-10-07
+sico-gui-9b-weights_released-1,https://huggingface.co/microsoft/Sico-GUI-9B,hf_hub,2026-12-04,day,hub repo created,true,false,,2026-12-11
 simplesd-30b-instruct-weights_released-1,https://huggingface.co/apple/SimpleSD-30B-instruct,hf_hub,2026-03-17,day,hub repo created,true,false,,2026-10-03
 simplesd-30b-instruct-weights_released-1,https://web.archive.org/web/20261120/https://huggingface.co/apple/SimpleSD-30B-instruct,wayback,2026-11-20,day,first public capture,true,false,,2026-12-02
 simplesd-4b-instruct-weights_released-1,https://huggingface.co/apple/SimpleSD-4B-instruct,hf_hub,2026-03-17,day,hub repo created,true,false,,2026-10-03

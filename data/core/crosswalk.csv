@@ -924,6 +924,7 @@ doubao-seed-2-1-turbo,models_dev,nano-gpt/bytedance/doubao-seed-2.1-turbo
 doubao-seed-2-1-turbo,models_dev,ofox/volcengine/doubao-seed-2.1-turbo
 doubao-seed-evolving,epoch,Doubao Seed Evolving
 doubao-seed-evolving,models_dev,ofox/volcengine/doubao-seed-evolving
+dr-tulu2-4b,huggingface,allenai/DR-Tulu2-4B
 e1-acereason-14b,huggingface,Salesforce/E1-AceReason-14B
 e1-code-14b,huggingface,Salesforce/E1-Code-14B
 eagle2-2b,huggingface,nvidia/Eagle2-2B
@@ -1834,6 +1835,10 @@ gpt-6-2-sol,openai_api,gpt-6.2-sol
 gpt-6-2-sol,openrouter,openai/gpt-6.2-sol
 gpt-6-2-sol-pro,models_dev,kilo/openai/gpt-6.2-sol-pro
 gpt-6-2-sol-pro,openrouter,openai/gpt-6.2-sol-pro
+gpt-6-3-astra,epoch,GPT-6.3 Astra
+gpt-6-3-astra,models_dev,openai/gpt-6.3-astra
+gpt-6-3-astra,openai_api,gpt-6.3-astra
+gpt-6-3-astra,openrouter,openai/gpt-6.3-astra
 gpt-6-astra,epoch,GPT-6 Astra
 gpt-6-astra,models_dev,infer/infer/gpt-6-astra:low-cost
 gpt-6-astra,models_dev,infer/infer/gpt-6-astra:official
@@ -2146,6 +2151,7 @@ inkling-2-mini,huggingface,thinkingmachines/Inkling-2-Mini
 inkling-2-mini,models_dev,kilo/thinkingmachines/inkling-2-mini
 inkling-2-mini,models_dev,thinkingmachines/thinkingmachines/Inkling-2-Mini
 inkling-2-mini,openrouter,thinkingmachines/inkling-2-mini
+inkling-2-mini-base,huggingface,thinkingmachines/Inkling-2-Mini-Base
 inkling-2-small,epoch,Inkling 2 Small
 inkling-2-small,huggingface,thinkingmachines/Inkling-2-Small
 inkling-2-small,huggingface,thinkingmachines/Inkling-2-Small-MXFP8
@@ -3449,6 +3455,7 @@ molmo2-er,openalex,W7160304585
 molmo2-er,semantic_scholar,2f855da9ef51476e994b1e368dab303c4ab6fd0c
 molmo2-o-7b,huggingface,allenai/Molmo2-O-7B
 molmo3-4b,huggingface,allenai/Molmo3-4B
+molmo3-8b,huggingface,allenai/Molmo3-8B
 molmopoint-8b,huggingface,allenai/MolmoPoint-8B
 moonlight-16b-a3b,huggingface,moonshotai/Moonlight-16B-A3B
 moonlight-16b-a3b,openalex,W4414846785
@@ -3492,6 +3499,7 @@ muse-ember,epoch,Muse Ember
 muse-ember,models_dev,concentrate/muse-ember
 muse-ember,models_dev,kilo/meta/muse-ember
 muse-ember,openrouter,meta/muse-ember
+muse-ember-1-1,epoch,Muse Ember 1.1
 muse-ember-1-1,models_dev,cloudflare-ai-gateway/meta/muse-ember-1.1
 muse-ember-1-1,openrouter,meta/muse-ember-1.1:free
 muse-glimmer-30b,huggingface,meta-models/Muse-Glimmer-30B
@@ -4761,6 +4769,7 @@ shieldgemma-9b,huggingface,google/shieldgemma-9b
 shieldstral-1-0-3b,huggingface,mistralai/Shieldstral-1.0-3B
 shieldstral-1-0-3b,openalex,W7171739582
 shieldstral-1-0-3b,semantic_scholar,cf432094da03571fcef62b489d3fcdeea293ea26
+sico-gui-9b,huggingface,microsoft/Sico-GUI-9B
 simplesd-30b-instruct,huggingface,apple/SimpleSD-30B-instruct
 simplesd-30b-instruct,openalex,W7148292620
 simplesd-30b-instruct,semantic_scholar,2ffc6fedb4216df4d217e0007d5ddf2a6b20838f

@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2199; events: 3377
-- Models: curated 73, corroborated 746, single-source 1380
-- Event confidence: verified 1298, inferred 2073, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 506 of 1928
+- Models: 2205; events: 3388
+- Models: curated 73, corroborated 747, single-source 1385
+- Event confidence: verified 1300, inferred 2082, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 506 of 1932
 
 ## By organization
 
@@ -20,16 +20,16 @@ as settled.
 |---|---|---|---|---|---|---|
 | Alibaba | 93 | 211 | 2 | 72 | 19 | 51% |
 | Google | 83 | 198 | 7 | 34 | 42 | 37% |
-| OpenAI | 81 | 326 | 19 | 53 | 9 | 73% |
+| OpenAI | 83 | 331 | 19 | 54 | 10 | 72% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 73 | 73 | 0 | 0 | 73 | 0% |
-| Ant Group | 68 | 83 | 0 | 34 | 34 | 45% |
+| Ant Group | 68 | 84 | 0 | 34 | 34 | 45% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Mistral | 66 | 132 | 4 | 32 | 30 | 40% |
 | RWKV | 64 | 64 | 0 | 4 | 60 | 6% |
-| Meta | 63 | 132 | 4 | 30 | 29 | 35% |
+| AI2 | 63 | 63 | 0 | 14 | 49 | 22% |
+| Meta | 63 | 133 | 4 | 30 | 29 | 35% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
-| AI2 | 61 | 61 | 0 | 14 | 47 | 23% |
 | Shanghai AI Lab | 54 | 54 | 0 | 13 | 41 | 24% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | NVIDIA | 49 | 71 | 0 | 15 | 34 | 23% |
@@ -40,8 +40,8 @@ as settled.
 | Liquid AI | 43 | 47 | 0 | 27 | 16 | 62% |
 | Zhipu | 42 | 92 | 3 | 19 | 20 | 48% |
 | Cohere | 40 | 54 | 1 | 10 | 29 | 22% |
+| Microsoft | 40 | 57 | 0 | 15 | 25 | 33% |
 | Salesforce | 40 | 40 | 0 | 6 | 34 | 15% |
-| Microsoft | 39 | 56 | 0 | 15 | 24 | 34% |
 | Arcee | 37 | 41 | 0 | 18 | 19 | 49% |
 | Stability | 37 | 37 | 0 | 11 | 26 | 30% |
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
@@ -89,8 +89,8 @@ as settled.
 | Perplexity | 6 | 12 | 0 | 5 | 1 | 42% |
 | Poolside | 6 | 10 | 0 | 3 | 3 | 50% |
 | Sarvam | 6 | 6 | 0 | 0 | 6 | 0% |
+| Thinking Machines | 6 | 16 | 0 | 4 | 2 | 38% |
 | Inception | 5 | 15 | 0 | 3 | 2 | 40% |
-| Thinking Machines | 5 | 15 | 0 | 4 | 1 | 40% |
 | Snowflake | 3 | 3 | 0 | 1 | 2 | 33% |
 | ChuXin | 2 | 2 | 0 | 2 | 0 | 100% |
 | Reflection | 2 | 5 | 0 | 1 | 1 | 40% |
@@ -102,13 +102,13 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1910 | 459 | 1450 | 1 |
-| platform_availability | 381 | 374 | 5 | 2 |
-| retired | 375 | 221 | 154 | 0 |
-| announced | 282 | 56 | 225 | 1 |
-| api_ga | 281 | 65 | 215 | 1 |
+| weights_released | 1914 | 459 | 1454 | 1 |
+| platform_availability | 382 | 375 | 5 | 2 |
+| retired | 376 | 222 | 154 | 0 |
+| announced | 284 | 56 | 227 | 1 |
+| api_ga | 283 | 65 | 217 | 1 |
+| consumer_rollout | 35 | 23 | 12 | 0 |
 | system_card | 35 | 31 | 4 | 0 |
-| consumer_rollout | 34 | 23 | 11 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
 | paper_published | 14 | 14 | 0 | 0 |
 | price_changed | 11 | 7 | 4 | 0 |
@@ -120,20 +120,19 @@ as settled.
 
 ## Page-reading agent
 
-- Events it wrote: 63 (verified 12, single-source inferred 51)
-- Models no catalog has listed yet (withdrawn after 60 days unless one does): 19
+- Events it wrote: 66 (verified 12, single-source inferred 54)
+- Models no catalog has listed yet (withdrawn after 60 days unless one does): 20
 
-Declined in the 7 days to 2026-12-10, by reason:
+Declined in the 7 days to 2026-12-11, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 42 |
-| community_lead | 16 |
+| no_dated_event | 40 |
+| community_lead | 14 |
 | launch_event_required | 4 |
 | already_recorded | 3 |
-| not_a_model | 3 |
 | would_touch_verified | 3 |
 | implausible_date | 2 |
+| not_a_model | 2 |
 | third_party_claim | 2 |
 | validation_failed | 2 |
-| never_cataloged | 1 |
