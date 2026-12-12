@@ -185,7 +185,9 @@ bfs-prover-v2-7b,semantic_scholar,4f261fff2b730e268250591c2eb19dfbc5d20a92
 bienenelfe-1,huggingface,Aleph-Alpha/Bienenelfe-1
 bienenelfe-1,huggingface,Aleph-Alpha/Bienenelfe-1-BF16
 bienenelfe-1-1,huggingface,Aleph-Alpha/Bienenelfe-1.1
+bienenelfe-mini,huggingface,Aleph-Alpha/Bienenelfe-Mini
 bienenelfe-mini-base,huggingface,Aleph-Alpha/Bienenelfe-Mini-Base
+bienenelfe-mini-sft,huggingface,Aleph-Alpha/Bienenelfe-Mini-SFT
 bigscience-small-testing,huggingface,bigscience/bigscience-small-testing
 bilingual-gpt-neox-4b,huggingface,rinna/bilingual-gpt-neox-4b
 bilingual-gpt-neox-4b,semantic_scholar,29f8472d8d762cb04a754c5a4c6761d325a0b328
@@ -797,6 +799,7 @@ delphi-2e20-1-9bparams-14-8btokens,huggingface,marin-community/delphi-2e20-1.9Bp
 delphi-2e20-273mparams-134btokens,huggingface,marin-community/delphi-2e20-273Mparams-134Btokens
 delphi-2e20-3-4bparams-8-3btokens,huggingface,marin-community/delphi-2e20-3.4Bparams-8.3Btokens
 delphi-2e20-4-3bparams-6-6btokens,huggingface,marin-community/delphi-2e20-4.3Bparams-6.6Btokens
+delphi-2e20-447mparams-73-4btokens,huggingface,marin-community/delphi-2e20-447Mparams-73.4Btokens
 delphi-2e20-6-7bparams-4-2btokens,huggingface,marin-community/delphi-2e20-6.7Bparams-4.2Btokens
 delphi-2e20-669mparams-46-7btokens,huggingface,marin-community/delphi-2e20-669Mparams-46.7Btokens
 delphi-2e20-8-1bparams-3-5btokens,huggingface,marin-community/delphi-2e20-8.1Bparams-3.5Btokens
@@ -1836,6 +1839,7 @@ gpt-6-2-sol,openrouter,openai/gpt-6.2-sol
 gpt-6-2-sol-pro,models_dev,kilo/openai/gpt-6.2-sol-pro
 gpt-6-2-sol-pro,openrouter,openai/gpt-6.2-sol-pro
 gpt-6-3-astra,epoch,GPT-6.3 Astra
+gpt-6-3-astra,models_dev,amazon-bedrock/openai.gpt-6.3-astra
 gpt-6-3-astra,models_dev,openai/gpt-6.3-astra
 gpt-6-3-astra,openai_api,gpt-6.3-astra
 gpt-6-3-astra,openrouter,openai/gpt-6.3-astra
@@ -1948,6 +1952,7 @@ granite-4-2-3b,huggingface,ibm-granite/granite-4.2-3b
 granite-4-2-8b,huggingface,ibm-granite/granite-4.2-8b
 granite-4-2-8b,huggingface,ibm-granite/granite-4.2-8b-fp8
 granite-4-2-8b,models_dev,deepinfra/ibm-granite/granite-4.2-8b
+granite-4-2-8b,models_dev,edenai/granite-4.2-8b
 granite-4-2-8b,models_dev,huggingface/ibm-granite/granite-4.2-8b
 granite-4-2-8b,models_dev,kilo/ibm-granite/granite-4.2-8b
 granite-4-2-8b,models_dev,wandb/ibm-granite/granite-4.2-8b
@@ -2118,6 +2123,7 @@ hy3-preview-base,huggingface,tencent/Hy3-preview-Base
 hy4-base,huggingface,tencent/Hy4-base
 hy4-flash,huggingface,tencent/Hy4-flash
 hy4-flash,huggingface,tencent/Hy4-flash-FP8
+hy4-flash,models_dev,amd/Hy4-flash
 hy4-flash,models_dev,crossmodel/tencent/hy4-flash
 hy4-flash,openrouter,tencent/hy4-flash
 hy4-flash-base,huggingface,tencent/Hy4-flash-base
@@ -4513,10 +4519,12 @@ qwen3-vl-8b-instruct,openrouter,qwen/qwen3-vl-8b-instruct
 qwen3-vl-8b-thinking,models_dev,kilo/qwen/qwen3-vl-8b-thinking
 qwen3-vl-8b-thinking,openrouter,qwen/qwen3-vl-8b-thinking
 qwen4-35b-a3b,epoch,Qwen4-35B-A3B
+qwen4-35b-a3b,models_dev,aixy/alibaba/qwen4-35b-a3b
 qwen4-35b-a3b,models_dev,alibaba/qwen4-35b-a3b
 qwen4-35b-a3b,models_dev,kilo/qwen/qwen4-35b-a3b
 qwen4-35b-a3b,openrouter,qwen/qwen4-35b-a3b
 qwen4-max,epoch,Qwen4-Max
+qwen4-max,models_dev,aixy/alibaba/qwen4-max
 qwen4-max,models_dev,alibaba/qwen4-max
 qwen4-max,models_dev,chutes/Qwen/Qwen4-Max
 qwen4-max,models_dev,crossmodel/qwen/qwen4-max
@@ -5007,6 +5015,7 @@ tencent-hy3,openrouter,tencent/hy3
 tencent-hy4,huggingface,tencent/Hy4
 tencent-hy4,huggingface,tencent/Hy4-FP8
 tencent-hy4,models_dev,chutes/tencent/Hy4
+tencent-hy4,models_dev,commandcode/tencent/hy4
 tencent-hy4,models_dev,concentrate/hy4
 tencent-hy4,models_dev,vercel/tencent/hy4
 tencent-hy4,openrouter,tencent/hy4
@@ -5198,6 +5207,7 @@ xgen-7b-8k-inst,semantic_scholar,d9d84f8b9e6bf4839f43ab865158d79a3b9bb1e9
 xgen-mm-phi3-mini-instruct-interleave-r-v1-5,huggingface,Salesforce/xgen-mm-phi3-mini-instruct-interleave-r-v1.5
 xgen-mm-phi3-mini-instruct-interleave-r-v1-5,openalex,W4402703549
 xgen-mm-phi3-mini-instruct-interleave-r-v1-5,semantic_scholar,63de44b8f4bcfe994d259bc581aa7e121aeaca2e
+xgen-mm-phi3-mini-instruct-r-v1,huggingface,Salesforce/xgen-mm-phi3-mini-instruct-r-v1
 xgen-small-4b-base-r,huggingface,Salesforce/xgen-small-4B-base-r
 xgen-small-4b-instruct-r,huggingface,Salesforce/xgen-small-4B-instruct-r
 xlam-1b-fc-r,huggingface,Salesforce/xLAM-1b-fc-r

@@ -229,7 +229,6 @@ hf_unmapped_namespace,huggingface,HuggingFaceM4,,,,1 in-scope repos naming no ba
 hf_unmapped_namespace,huggingface,IlyaGusev,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,InfiX-ai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,InternScience,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,KRAFTON,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Kling-Keye-Official,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Negix,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Open-Orca,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -240,6 +239,7 @@ hf_unmapped_namespace,huggingface,QuixiAI,,,,1 in-scope repos naming no base mod
 hf_unmapped_namespace,huggingface,Recension,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,RecursiveSI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Rhine-AI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,SupraLabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Teriminal-RSI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,WizardLMTeam,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,XLabs-AI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -273,7 +273,8 @@ hf_unmapped_namespace,huggingface,soketlabs,,,,1 in-scope repos naming no base m
 hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,starvector,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,togethercomputer,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,trl-internal-testing,,,,3 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,trl-internal-testing,,,,4 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,vllm,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,zenteiq-ai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 lifecycle_ambiguous,litellm,azure_ai/DeepSeek-V4-Flash-0731,ledger,crosswalk:deepseek-v4-flash-0731|name:deepseek-v4-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
 lifecycle_ambiguous,litellm,azure_ai/deepseek-v4.1-flash-1017,ledger,crosswalk:deepseek-v4-1-flash-1017|name:deepseek-v4-1-flash,,exact-id crosswalk and name matching name different models; add the id to crosswalk.csv for the right one
@@ -670,6 +671,8 @@ paper_lead,ledger,mbzuai/OpenEarthAgent,arxiv,https://arxiv.org/abs/2602.17665,,
 paper_lead,ledger,mbzuai/PALO,arxiv,https://arxiv.org/abs/2503.04462,,"v1 2025-03-06 'PALo: Learning Posture-Aware Locomotion for Quadruped Robots'; family first available 2024-03-25; members: palo-7b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,mbzuai/PALO,arxiv,https://arxiv.org/abs/2402.14818,,"v1 2024-02-22 'PALO: A Polyglot Large Multimodal Model for 5B People'; family first available 2024-03-25; members: palo-7b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,mbzuai/geochat,arxiv,https://arxiv.org/abs/2311.15826,,"v1 2023-11-24 'GeoChat: Grounded Large Vision-Language Model for Remote Sensing'; family first available 2024-02-26; members: geochat-7b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,openbmb/AgentCPM-Explore,arxiv,https://arxiv.org/abs/2602.06485,,"v1 2026-02-06 'AgentCPM-Explore: Realizing Long-Horizon Deep Exploration for Edge-Scale Agents'; family first available 2026-01-11; members: agentcpm-explore; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,openbmb/AgentCPM-Report,arxiv,https://arxiv.org/abs/2602.06540,,"v1 2026-02-06 'AgentCPM-Report: Interleaving Drafting and Deepening for Open-Ended Deep Research'; family first available 2026-01-19; members: agentcpm-report; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,openbmb/MiniCPM,arxiv,https://arxiv.org/abs/2404.06395,,"v1 2024-04-09 'MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies'; family first available 2024-01-29; members: minicpm-1b-sft, minicpm-2b-sft; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,openbmb/MiniCPM-SALA,arxiv,https://arxiv.org/abs/2602.11761,,"v1 2026-02-12 'MiniCPM-SALA: Hybridizing Sparse and Linear Attention for Efficient Long-Context Modeling'; family first available 2026-02-11; members: minicpm-sala; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,openbmb/MiniCPM4,arxiv,https://arxiv.org/abs/2506.07900,,"v1 2025-06-09 'MiniCPM4: Ultra-Efficient LLMs on End Devices'; family first available 2025-06-05; members: minicpm4-0-5b, minicpm4-8b; add paper_published to the model the paper describes, or reject"

@@ -219,6 +219,8 @@ bfs-prover-v2-7b-weights_released-1,https://web.archive.org/web/20251006/https:/
 bienenelfe-1-1-weights_released-1,https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1,hf_hub,2026-11-20,day,hub repo created,true,false,,2026-12-04
 bienenelfe-1-weights_released-1,https://huggingface.co/Aleph-Alpha/Bienenelfe-1,hf_hub,2026-10-02,day,hub repo created,true,false,,2026-12-04
 bienenelfe-mini-base-weights_released-1,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base,hf_hub,2026-11-27,day,hub repo created,true,false,,2026-12-08
+bienenelfe-mini-sft-weights_released-1,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT,hf_hub,2026-11-27,day,hub repo created,true,false,,2026-12-12
+bienenelfe-mini-weights_released-1,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,hf_hub,2026-11-24,day,hub repo created,true,false,,2026-12-12
 bigscience-small-testing-weights_released-1,https://huggingface.co/bigscience/bigscience-small-testing,hf_hub,2022-04-22,day,hub repo created,true,false,,2026-10-03
 bigscience-small-testing-weights_released-1,https://web.archive.org/web/20220630/https://huggingface.co/bigscience/bigscience-small-testing,wayback,2022-06-30,day,first public capture,true,false,,2026-10-04
 bilingual-gpt-neox-4b-8k-weights_released-1,https://huggingface.co/rinna/bilingual-gpt-neox-4b-8k,hf_hub,2023-07-31,day,hub repo created,true,false,,2026-10-03
@@ -910,6 +912,7 @@ delphi-2e20-1-9bparams-14-8btokens-weights_released-1,https://huggingface.co/mar
 delphi-2e20-273mparams-134btokens-weights_released-1,https://huggingface.co/marin-community/delphi-2e20-273Mparams-134Btokens,hf_hub,2026-05-05,day,hub repo created,true,false,,2026-10-27
 delphi-2e20-3-4bparams-8-3btokens-weights_released-1,https://huggingface.co/marin-community/delphi-2e20-3.4Bparams-8.3Btokens,hf_hub,2026-05-05,day,hub repo created,true,false,,2026-10-27
 delphi-2e20-4-3bparams-6-6btokens-weights_released-1,https://huggingface.co/marin-community/delphi-2e20-4.3Bparams-6.6Btokens,hf_hub,2026-05-05,day,hub repo created,true,false,,2026-10-27
+delphi-2e20-447mparams-73-4btokens-weights_released-1,https://huggingface.co/marin-community/delphi-2e20-447Mparams-73.4Btokens,hf_hub,2026-05-05,day,hub repo created,true,false,,2026-12-12
 delphi-2e20-6-7bparams-4-2btokens-weights_released-1,https://huggingface.co/marin-community/delphi-2e20-6.7Bparams-4.2Btokens,hf_hub,2026-05-05,day,hub repo created,true,false,,2026-10-27
 delphi-2e20-669mparams-46-7btokens-weights_released-1,https://huggingface.co/marin-community/delphi-2e20-669Mparams-46.7Btokens,hf_hub,2026-05-05,day,hub repo created,true,false,,2026-10-31
 delphi-2e20-8-1bparams-3-5btokens-weights_released-1,https://huggingface.co/marin-community/delphi-2e20-8.1Bparams-3.5Btokens,hf_hub,2026-05-05,day,hub repo created,true,false,,2026-12-06
@@ -1838,7 +1841,7 @@ gpt-5-codex-retired-2,https://learn.microsoft.com/en-us/azure/foundry/openai/con
 gpt-5-codex-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-03-17,day,"litellm (azure/eu/gpt-5-codex, azure/gpt-5-codex, azure/us/gpt-5-codex)",false,false,,2026-09-01
 gpt-5-mini-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2025-08-07,day,epoch.ai,false,false,,2026-09-10
 gpt-5-mini-api_ga-1,https://api.openai.com/v1/models,api_metadata,2025-08-05,day,openai_api created,true,false,,2026-09-01
-gpt-5-mini-api_ga-1,https://models.dev/api.json,api_metadata,2025-08-07,day,models.dev (first_party),false,false,,2026-09-01
+gpt-5-mini-api_ga-1,https://models.dev/api.json,api_metadata,2025-08-07,day,models.dev (majority),false,false,,2026-09-01
 gpt-5-mini-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-08-07,day,openrouter,false,true,,2026-09-01
 gpt-5-mini-retired-1,https://api.openai.com/v1/models,api_metadata,2026-12-11,day,openai_api shutdown,false,true,,2026-10-27
 gpt-5-mini-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-11,day,"litellm (gpt-5-mini, gpt-5-mini-2025-08-07)",false,false,,2026-09-01
@@ -1849,7 +1852,7 @@ gpt-5-mini-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/mode
 gpt-5-mini-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter expiration,false,true,,2026-11-11
 gpt-5-nano-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2025-08-07,day,epoch.ai,false,false,,2026-09-10
 gpt-5-nano-api_ga-1,https://api.openai.com/v1/models,api_metadata,2025-08-05,day,openai_api created,true,false,,2026-09-01
-gpt-5-nano-api_ga-1,https://models.dev/api.json,api_metadata,2025-08-07,day,models.dev (first_party),false,false,,2026-09-01
+gpt-5-nano-api_ga-1,https://models.dev/api.json,api_metadata,2025-08-07,day,models.dev (majority),false,false,,2026-09-01
 gpt-5-nano-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-08-07,day,openrouter,false,true,,2026-09-01
 gpt-5-nano-retired-1,https://api.openai.com/v1/models,api_metadata,2026-12-11,day,openai_api shutdown,false,true,,2026-10-27
 gpt-5-nano-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-11,day,"litellm (gpt-5-nano, gpt-5-nano-2025-08-07)",false,false,,2026-09-01
@@ -1858,7 +1861,7 @@ gpt-5-nano-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/mode
 gpt-5-nano-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter expiration,false,true,,2026-11-11
 gpt-5-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-08-07,day,openrouter,false,true,,2026-09-01
 gpt-5-pro-api_ga-1,https://api.openai.com/v1/models,api_metadata,2025-10-03,day,openai_api created,true,false,,2026-09-01
-gpt-5-pro-api_ga-1,https://models.dev/api.json,api_metadata,2025-10-06,day,models.dev (first_party),false,false,,2026-09-01
+gpt-5-pro-api_ga-1,https://models.dev/api.json,api_metadata,2025-10-06,day,models.dev (majority),false,false,,2026-09-01
 gpt-5-pro-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-10-06,day,openrouter,false,true,,2026-09-01
 gpt-5-pro-retired-1,https://api.openai.com/v1/models,api_metadata,2026-12-11,day,openai_api shutdown,false,true,,2026-10-27
 gpt-5-pro-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-11,day,"litellm (gpt-5-pro, gpt-5-pro-2025-10-06)",false,false,,2026-09-01
@@ -2872,8 +2875,8 @@ ling-3-1-flash-weights_released-1,https://models.dev/api.json,api_metadata,2026-
 ling-3-1-flash-weights_released-1,https://modelscope.cn/models/inclusionAI/Ling-3.1-flash,modelscope,2026-10-14,day,modelscope repo created,true,false,,2026-10-15
 ling-3-2-air-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-25,day,openrouter,false,true,,2026-12-02
 ling-3-2-air-weights_released-1,https://models.dev/api.json,api_metadata,2026-11-24,day,models.dev (majority),false,false,,2026-12-10
-ling-3-2-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-05,day,models.dev (first_party),false,false,,2026-11-16
 ling-3-2-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-13,day,openrouter,false,true,,2026-11-16
+ling-3-2-flash-weights_released-1,https://models.dev/api.json,api_metadata,2026-11-05,day,models.dev (first_party),false,false,,2026-12-12
 ling-coder-lite-weights_released-1,https://huggingface.co/inclusionAI/Ling-Coder-lite,hf_hub,2025-03-08,day,hub repo created,true,false,,2026-11-04
 ling-coder-lite-weights_released-1,https://modelscope.cn/models/inclusionAI/Ling-Coder-lite,modelscope,2025-03-07,day,modelscope repo created,true,false,,2026-11-04
 ling-coder-lite-weights_released-1,https://web.archive.org/web/20250325/https://huggingface.co/inclusionAI/Ling-Coder-lite,wayback,2025-03-25,day,first public capture,true,false,,2026-11-05
@@ -5417,6 +5420,7 @@ xgen-7b-8k-inst-weights_released-1,https://huggingface.co/Salesforce/xgen-7b-8k-
 xgen-7b-8k-inst-weights_released-1,https://web.archive.org/web/20230628/https://huggingface.co/Salesforce/xgen-7b-8k-inst,wayback,2023-06-28,day,first public capture,true,false,,2026-10-22
 xgen-mm-phi3-mini-instruct-interleave-r-v1-5-weights_released-1,https://huggingface.co/Salesforce/xgen-mm-phi3-mini-instruct-interleave-r-v1.5,hf_hub,2024-08-09,day,hub repo created,true,false,,2026-10-03
 xgen-mm-phi3-mini-instruct-interleave-r-v1-5-weights_released-1,https://web.archive.org/web/20240821/https://huggingface.co/Salesforce/xgen-mm-phi3-mini-instruct-interleave-r-v1.5,wayback,2024-08-21,day,first public capture,true,false,,2026-10-05
+xgen-mm-phi3-mini-instruct-r-v1-weights_released-1,https://huggingface.co/Salesforce/xgen-mm-phi3-mini-instruct-r-v1,hf_hub,2024-05-06,day,hub repo created,true,false,,2026-12-12
 xgen-small-4b-base-r-weights_released-1,https://huggingface.co/Salesforce/xgen-small-4B-base-r,hf_hub,2025-05-09,day,hub repo created,true,false,,2026-11-01
 xgen-small-4b-base-r-weights_released-1,https://web.archive.org/web/20250513/https://huggingface.co/Salesforce/xgen-small-4B-base-r,wayback,2025-05-13,day,first public capture,true,false,,2026-11-02
 xgen-small-4b-instruct-r-weights_released-1,https://huggingface.co/Salesforce/xgen-small-4B-instruct-r,hf_hub,2025-05-09,day,hub repo created,true,false,,2026-11-03

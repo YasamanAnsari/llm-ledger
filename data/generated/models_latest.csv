@@ -24,10 +24,12 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-01,api_ga,inferred,step-5,step-5,stepfun,step-5,,vlm,api_only,proprietary
 2026-11-30,weights_released,inferred,dr-tulu2-4b,DR-Tulu2-4B,allenai,DR-Tulu2,,llm,open_weights,osi_approved
 2026-11-27,weights_released,inferred,bienenelfe-mini-base,Bienenelfe-Mini-Base,aleph-alpha,Bienenelfe,base,llm,open_weights,osi_approved
+2026-11-27,weights_released,inferred,bienenelfe-mini-sft,Bienenelfe-Mini-SFT,aleph-alpha,Bienenelfe,instruct,llm,open_weights,osi_approved
 2026-11-27,weights_released,inferred,sage-med-preview,Sage-Med-Preview,shanghai-ai-lab,Sage-Med,,vlm,open_weights,
 2026-11-27,weights_released,inferred,vgr-searcher-9b,VGR-Searcher-9B,meituan,VGR-Searcher,,vlm,open_weights,osi_approved
 2026-11-27,weights_released,inferred,vgr-searcher-9b-sft,VGR-Searcher-9B-SFT,meituan,VGR-Searcher,instruct,vlm,open_weights,osi_approved
 2026-11-25,weights_released,inferred,unlimited-svg,Unlimited-SVG,baidu,Unlimited-SVG,,vlm,open_weights,osi_approved
+2026-11-24,weights_released,inferred,bienenelfe-mini,Bienenelfe-Mini,aleph-alpha,Bienenelfe,mini,llm,open_weights,osi_approved
 2026-11-24,weights_released,inferred,ling-3-2-air,ling-3.2-air,ant-group,ling-3.2-air,,vlm,open_weights,
 2026-11-24,weights_released,inferred,molmo3-4b,Molmo3-4B,allenai,Molmo3,,vlm,open_weights,osi_approved
 2026-11-24,platform_availability_fallback,verified,solar-pro-4-contributor,solar-pro-4-contributor,upstage,solar-4-contributor,pro,llm,api_only,proprietary
@@ -85,7 +87,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-11-05,api_ga,inferred,gemini-omni-1-2-flash,gemini-omni-1.2-flash,google,gemini-omni-1.2,mini,multimodal,api_only,proprietary
 2026-11-05,api_preview_fallback,inferred,gpt‑6-cyber,GPT‑6 Cyber,openai,GPT‑6 Cyber,,llm,api_only,
 2026-11-05,weights_released,verified,inkling-2-small,inkling-2-small:free,thinking-machines,inkling-2-small:free,,vlm,open_weights,osi_approved
-2026-11-05,api_ga,inferred,ling-3-2-flash,Ling-3.2-flash,ant-group,Ling-3.2,mini,vlm,api_only,proprietary
+2026-11-05,weights_released,inferred,ling-3-2-flash,Ling-3.2-flash,ant-group,Ling-3.2,mini,vlm,open_weights,
 2026-11-04,api_ga,inferred,gpt‑image‑2-6-flare,GPT‑Image‑2.6 Flare,openai,GPT‑Image‑2.6 Flare,,llm,api_only,
 2026-11-04,api_ga,inferred,gpt‑image‑2-6-sunburst,GPT‑Image‑2.6 Sunburst,openai,GPT‑Image‑2.6 Sunburst,,llm,api_only,
 2026-11-04,weights_released,inferred,longcat-2-5,LongCat-2.5,meituan,LongCat-2.5,,vlm,open_weights,osi_approved
@@ -471,6 +473,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-05-05,weights_released,inferred,delphi-2e20-273mparams-134btokens,delphi-2e20-273Mparams-134Btokens,marin,delphi-2e20-273Mparams-134Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-3-4bparams-8-3btokens,delphi-2e20-3.4Bparams-8.3Btokens,marin,delphi-2e20-3.4Bparams-8.3Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-4-3bparams-6-6btokens,delphi-2e20-4.3Bparams-6.6Btokens,marin,delphi-2e20-4.3Bparams-6.6Btokens,,llm,open_weights,osi_approved
+2026-05-05,weights_released,inferred,delphi-2e20-447mparams-73-4btokens,delphi-2e20-447Mparams-73.4Btokens,marin,delphi-2e20-447Mparams-73.4Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-6-7bparams-4-2btokens,delphi-2e20-6.7Bparams-4.2Btokens,marin,delphi-2e20-6.7Bparams-4.2Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-669mparams-46-7btokens,delphi-2e20-669Mparams-46.7Btokens,marin,delphi-2e20-669Mparams-46.7Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-8-1bparams-3-5btokens,delphi-2e20-8.1Bparams-3.5Btokens,marin,delphi-2e20-8.1Bparams-3.5Btokens,,llm,open_weights,osi_approved
@@ -1745,6 +1748,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2024-05-07,weights_released,inferred,phi-3-medium-128k-instruct,Phi-3-medium-128k-instruct,microsoft,Phi-3,instruct,llm,open_weights,osi_approved
 2024-05-07,weights_released,inferred,phi-3-medium-4k-instruct,Phi-3-medium-4k-instruct,microsoft,Phi-3,instruct,llm,open_weights,osi_approved
 2024-05-07,weights_released,inferred,phi-3-small-8k-instruct,Phi-3-small-8k-instruct,microsoft,Phi-3,instruct,llm,open_weights,osi_approved
+2024-05-06,weights_released,inferred,xgen-mm-phi3-mini-instruct-r-v1,xgen-mm-phi3-mini-instruct-r-v1,salesforce,xgen-mm-phi3-r-v1,instruct,vlm,open_weights,open_weights_restricted
 2024-05-05,weights_released,inferred,hermes-2-theta-llama-3-8b,Hermes-2-Theta-Llama-3-8B,nous-research,Hermes-2-Theta-Llama-3,,llm,open_weights,osi_approved
 2024-05-05,weights_released,inferred,palmyra-med-70b,Palmyra-Med-70B,writer,Palmyra-Med,,llm,open_weights,
 2024-05-02,weights_released,inferred,japanese-stablelm-2-base-1-6b,japanese-stablelm-2-base-1_6b,stability,japanese-stablelm-2-1,base,llm,open_weights,

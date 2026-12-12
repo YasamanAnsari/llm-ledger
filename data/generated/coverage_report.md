@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2205; events: 3388
-- Models: curated 73, corroborated 747, single-source 1385
-- Event confidence: verified 1300, inferred 2082, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 506 of 1932
+- Models: 2209; events: 3392
+- Models: curated 73, corroborated 747, single-source 1389
+- Event confidence: verified 1300, inferred 2086, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 507 of 1937
 
 ## By organization
 
@@ -22,7 +22,7 @@ as settled.
 | Google | 83 | 198 | 7 | 34 | 42 | 37% |
 | OpenAI | 83 | 331 | 19 | 54 | 10 | 72% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
-| Marin | 73 | 73 | 0 | 0 | 73 | 0% |
+| Marin | 74 | 74 | 0 | 0 | 74 | 0% |
 | Ant Group | 68 | 84 | 0 | 34 | 34 | 45% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Mistral | 66 | 132 | 4 | 32 | 30 | 40% |
@@ -39,9 +39,9 @@ as settled.
 | OpenBMB | 44 | 44 | 0 | 9 | 35 | 20% |
 | Liquid AI | 43 | 47 | 0 | 27 | 16 | 62% |
 | Zhipu | 42 | 92 | 3 | 19 | 20 | 48% |
+| Salesforce | 41 | 41 | 0 | 6 | 35 | 15% |
 | Cohere | 40 | 54 | 1 | 10 | 29 | 22% |
 | Microsoft | 40 | 57 | 0 | 15 | 25 | 33% |
-| Salesforce | 40 | 40 | 0 | 6 | 34 | 15% |
 | Arcee | 37 | 41 | 0 | 18 | 19 | 49% |
 | Stability | 37 | 37 | 0 | 11 | 26 | 30% |
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
@@ -67,11 +67,11 @@ as settled.
 | Skywork | 16 | 16 | 0 | 7 | 9 | 44% |
 | Upstage | 16 | 22 | 0 | 8 | 8 | 45% |
 | xAI | 16 | 49 | 2 | 11 | 3 | 41% |
+| Aleph Alpha | 15 | 15 | 0 | 1 | 14 | 7% |
 | Hugging Face | 15 | 15 | 0 | 4 | 11 | 27% |
 | LG AI Research | 14 | 14 | 0 | 2 | 12 | 14% |
 | Meituan | 14 | 17 | 0 | 9 | 5 | 53% |
 | Zyphra | 14 | 14 | 0 | 0 | 14 | 0% |
-| Aleph Alpha | 13 | 13 | 0 | 1 | 12 | 8% |
 | Kuaishou | 12 | 13 | 0 | 6 | 6 | 46% |
 | Baichuan | 11 | 11 | 0 | 5 | 6 | 45% |
 | INF | 11 | 11 | 0 | 1 | 10 | 9% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1914 | 459 | 1454 | 1 |
+| weights_released | 1919 | 459 | 1459 | 1 |
 | platform_availability | 382 | 375 | 5 | 2 |
 | retired | 376 | 222 | 154 | 0 |
 | announced | 284 | 56 | 227 | 1 |
-| api_ga | 283 | 65 | 217 | 1 |
+| api_ga | 282 | 65 | 216 | 1 |
 | consumer_rollout | 35 | 23 | 12 | 0 |
 | system_card | 35 | 31 | 4 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -123,16 +123,16 @@ as settled.
 - Events it wrote: 66 (verified 12, single-source inferred 54)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 20
 
-Declined in the 7 days to 2026-12-11, by reason:
+Declined in the 7 days to 2026-12-12, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 40 |
-| community_lead | 14 |
+| no_dated_event | 36 |
+| community_lead | 15 |
 | launch_event_required | 4 |
-| already_recorded | 3 |
-| would_touch_verified | 3 |
+| already_recorded | 2 |
 | implausible_date | 2 |
 | not_a_model | 2 |
 | third_party_claim | 2 |
 | validation_failed | 2 |
+| would_touch_verified | 2 |
