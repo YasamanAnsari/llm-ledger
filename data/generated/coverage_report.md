@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2209; events: 3392
-- Models: curated 73, corroborated 747, single-source 1389
-- Event confidence: verified 1300, inferred 2086, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 507 of 1937
+- Models: 2212; events: 3395
+- Models: curated 73, corroborated 747, single-source 1392
+- Event confidence: verified 1300, inferred 2089, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 508 of 1940
 
 ## By organization
 
@@ -23,7 +23,7 @@ as settled.
 | OpenAI | 83 | 331 | 19 | 54 | 10 | 72% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 74 | 74 | 0 | 0 | 74 | 0% |
-| Ant Group | 68 | 84 | 0 | 34 | 34 | 45% |
+| Ant Group | 69 | 85 | 0 | 34 | 35 | 45% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Mistral | 66 | 132 | 4 | 32 | 30 | 40% |
 | RWKV | 64 | 64 | 0 | 4 | 60 | 6% |
@@ -36,7 +36,7 @@ as settled.
 | DeepSeek | 48 | 111 | 3 | 28 | 17 | 51% |
 | IBM | 47 | 52 | 0 | 4 | 43 | 8% |
 | Tencent | 46 | 59 | 1 | 17 | 28 | 39% |
-| OpenBMB | 44 | 44 | 0 | 9 | 35 | 20% |
+| OpenBMB | 45 | 45 | 0 | 9 | 36 | 20% |
 | Liquid AI | 43 | 47 | 0 | 27 | 16 | 62% |
 | Zhipu | 42 | 92 | 3 | 19 | 20 | 48% |
 | Salesforce | 41 | 41 | 0 | 6 | 35 | 15% |
@@ -47,7 +47,7 @@ as settled.
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
 | Nous | 32 | 40 | 0 | 9 | 23 | 28% |
 | Anthropic | 30 | 174 | 25 | 3 | 2 | 72% |
-| M-A-P | 29 | 29 | 0 | 3 | 26 | 10% |
+| M-A-P | 30 | 30 | 0 | 3 | 27 | 10% |
 | PFN | 26 | 26 | 0 | 2 | 24 | 8% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
 | Kakao | 24 | 24 | 0 | 3 | 21 | 12% |
@@ -102,7 +102,7 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1919 | 459 | 1459 | 1 |
+| weights_released | 1922 | 459 | 1462 | 1 |
 | platform_availability | 382 | 375 | 5 | 2 |
 | retired | 376 | 222 | 154 | 0 |
 | announced | 284 | 56 | 227 | 1 |

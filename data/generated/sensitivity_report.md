@@ -151,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 2204
+- models with an anchor event: 2207
 - models with announced + an availability event: 259
