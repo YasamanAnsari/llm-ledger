@@ -228,6 +228,7 @@ gpt-5-4-pro,GPT-5.4 Pro,GPT-5.4,api_only,,2026-03-05,2026-04-17,2604.07055,43
 gpt-5-5,GPT-5.5,GPT-5.5,api_only,,2026-04-23,2026-05-04,2605.02173,11
 gpt-5-5-pro,GPT-5.5 Pro,GPT-5.5,api_only,,2026-04-23,2026-06-09,2606.10806,47
 gpt-5-6-luna,GPT-5.6 Luna,GPT-5.6 Luna,api_only,,2026-07-09,2026-08-11,2608.11292,33
+gpt-5-6-luna-pro,gpt-5.6-luna-pro,gpt-5.6-luna,api_only,,2026-07-09,2026-09-30,2612.19065,83
 gpt-5-6-sol,GPT-5.6 Sol,GPT-5.6 Sol,api_only,,2026-07-09,2026-07-13,2608.07523,4
 gpt-5-6-sol-pro,gpt-5.6-sol-pro,gpt-5.6-sol,api_only,,2026-07-09,2026-07-27,2607.24032,18
 gpt-5-6-terra,GPT-5.6 Terra,GPT-5.6 Terra,api_only,,2026-07-09,2026-08-10,2601.22758,32
@@ -280,6 +281,7 @@ hy-mt2-7b,hy-mt2-7b,hy-mt2,open_weights,2026-05-21,2026-05-21,2026-10-12,2610.16
 hy3-preview,hy3-preview,Hy3,open_weights,2026-04-20,2026-04-20,2026-04-28,2604.25727,8
 hy3-preview-base,Hy3-preview-Base,Hy3,open_weights,2026-04-13,2026-04-13,2026-11-16,2611.21315,217
 hy4-flash,hy4-flash,hy4,open_weights,2026-11-16,2026-11-16,2026-11-25,2611.34776,9
+hy4-flash-base,Hy4-flash-base,hy4,open_weights,2026-11-17,2026-11-17,2026-12-12,2612.19608,25
 hy4-preview,hy4-preview,hy4,open_weights,2026-08-28,2026-08-28,2026-09-03,2609.04128,6
 inkling-2-mini,inkling-2-mini,inkling-2,open_weights,2026-11-20,2026-11-20,2026-12-07,2612.10513,17
 instructblip-vicuna-7b,instructblip-vicuna-7b,instructblip-vicuna,open_weights,2023-05-22,2023-05-22,2025-01-14,2501.09039,603
@@ -319,6 +321,7 @@ lfm2-5-2-6b-base,LFM2.5-2.6B-Base,LFM2.5,open_weights,2026-08-01,2026-08-01,2026
 lfm2-5-350m,LFM2.5-350M,LFM2.5,open_weights,2026-03-31,2026-03-31,2026-08-25,2608.24571,147
 lfm2-5-8b-a1b,LFM2.5-8B-A1B,LFM2.5,open_weights,2026-05-28,2026-05-28,2026-07-16,2607.15232,49
 lfm2-5-vl-1-6b,LFM2.5-VL-1.6B,LFM2.5,open_weights,2026-01-05,2026-01-05,2026-11-25,2611.34601,324
+lfm2-700m,LFM2-700M,LFM2,open_weights,2025-07-10,2025-07-10,2026-12-11,2612.19228,519
 lfm2-8b-a1b,LFM2-8B-A1B,LFM2,open_weights,2025-10-07,2025-10-07,2026-07-16,2607.15232,282
 lfm2-vl-1-6b,LFM2-VL-1.6B,LFM2,open_weights,2025-08-12,2025-08-12,2026-11-07,2611.10720,452
 lfm2-vl-450m,LFM2-VL-450M,LFM2,open_weights,2025-08-12,2025-08-12,2026-11-17,2611.23615,462
@@ -458,6 +461,7 @@ nemotron-3-super-120b-a12b,nemotron-3-super-120b-a12b,nemotron-3-super,open_weig
 nemotron-3-ultra,Nemotron 3 Ultra,Nemotron 3,open_weights,2026-06-04,2026-06-04,2026-06-12,2606.15007,8
 nemotron-labs-diffusion-8b,Nemotron-Labs-Diffusion-8B,Nemotron-Labs-Diffusion,open_weights,2026-03-18,2026-03-18,2026-07-07,2607.05722,111
 nex-n2-mini,Nex-N2-mini,Nex-N2,open_weights,2026-06-04,2026-06-04,2026-08-21,2608.16386,78
+nex-n3-266b-base,Nex-N3-266B-Base,Nex-N3,open_weights,2026-12-06,2026-12-06,2026-12-12,2612.19608,6
 nvidia-nemotron-3-nano-30b-a3b,NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA-Nemotron-3,open_weights,2025-12-04,2025-12-04,2026-09-11,2602.00161,281
 o1-preview,o1-preview,o1,api_only,,,2024-09-14,2409.09415,
 o3-mini,o3-mini,o3,api_only,,2025-01-31,2025-01-29,2501.17749,-2

@@ -1,6 +1,7 @@
 event_id,source_url,source_type,date,precision,label,bound,first_party,superseded_on,observed_on
 academic-ds-9b-weights_released-1,https://huggingface.co/ByteDance-Seed/academic-ds-9B,hf_hub,2025-04-09,day,hub repo created,true,false,,2026-09-01
 academic-ds-9b-weights_released-1,https://web.archive.org/web/20251231/https://huggingface.co/ByteDance-Seed/academic-ds-9B,wayback,2025-12-31,day,first public capture,true,false,,2026-09-03
+advancedmathbench-autoverifier-weights_released-1,https://huggingface.co/internlm/AdvancedMathBench-AutoVerifier,hf_hub,2026-09-29,day,hub repo created,true,false,,2026-12-15
 afm-4-5b-base-pre-anneal-weights_released-1,https://huggingface.co/arcee-ai/AFM-4.5B-Base-Pre-Anneal,hf_hub,2025-05-27,day,hub repo created,true,false,,2026-10-03
 afm-4-5b-base-pre-anneal-weights_released-1,https://web.archive.org/web/20251028/https://huggingface.co/arcee-ai/AFM-4.5B-Base-Pre-Anneal,wayback,2025-10-28,day,first public capture,true,false,,2026-10-05
 afm-4-5b-base-weights_released-1,https://huggingface.co/arcee-ai/AFM-4.5B-Base,hf_hub,2025-07-29,day,hub repo created,true,false,,2026-10-03
@@ -422,6 +423,7 @@ claude-opus-4-1-retired-2,https://learn.microsoft.com/en-us/azure/foundry/openai
 claude-opus-4-1-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-08-05,day,litellm (azure_ai/claude-opus-4-1),false,false,,2026-09-01
 claude-opus-4-1-retired-3,https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html,lifecycle_table,2027-01-08,day,bedrock_lifecycle (anthropic.claude-opus-4-1-20250805-v1:0),false,true,,2026-09-10
 claude-opus-4-1-retired-3,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-01-08,day,litellm (anthropic.claude-opus-4-1-20250805-v1:0),false,false,,2026-09-01
+claude-opus-4-1-retired-4,https://openrouter.ai/api/v1/models,api_metadata,2027-01-08,day,openrouter expiration,false,true,,2026-12-15
 claude-opus-4-5-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2025-11-24,day,epoch.ai,false,false,,2026-09-01
 claude-opus-4-5-api_ga-1,https://api.anthropic.com/v1/models,api_metadata,2025-11-24,day,anthropic_api created,true,false,,2026-09-01
 claude-opus-4-5-api_ga-1,https://models.dev/api.json,api_metadata,2025-11-24,day,models.dev (first_party),false,false,,2026-09-01
@@ -1322,6 +1324,7 @@ gemini-2-5-pro-preview-05-06-api_ga-1,https://models.dev/api.json,api_metadata,2
 gemini-2-5-pro-preview-05-06-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-05-07,day,openrouter,false,true,,2026-09-01
 gemini-2-5-pro-preview-api_ga-1,https://models.dev/api.json,api_metadata,2025-06-05,day,models.dev (majority),false,false,,2026-09-01
 gemini-2-5-pro-preview-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-06-05,day,openrouter,false,true,,2026-09-01
+gemini-2-5-pro-preview-retired-1,https://openrouter.ai/api/v1/models,api_metadata,2026-12-28,day,openrouter expiration,false,true,,2026-12-15
 gemini-2-5-pro-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-10-20,day,litellm (gemini-2.5-pro),false,false,,2026-09-01
 gemini-2-5-pro-retired-2,https://openrouter.ai/api/v1/models,api_metadata,2026-10-20,day,openrouter expiration,false,true,2026-11-25,2026-09-19
 gemini-2-5-pro-retired-2,https://openrouter.ai/api/v1/models,api_metadata,2026-12-01,day,openrouter expiration,false,true,,2026-11-25
@@ -1333,6 +1336,7 @@ gemini-3-1-flash-lite-platform_availability-1,https://openrouter.ai/api/v1/model
 gemini-3-1-flash-lite-preview-api_ga-1,https://models.dev/api.json,api_metadata,2026-03-03,day,models.dev (majority),false,false,,2026-09-01
 gemini-3-1-flash-lite-preview-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-03-03,day,openrouter,false,true,,2026-09-01
 gemini-3-1-flash-lite-preview-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-05-25,day,litellm (gemini/gemini-3.1-flash-lite-preview),false,false,,2026-09-01
+gemini-3-1-flash-lite-preview-retired-2,https://openrouter.ai/api/v1/models,api_metadata,2026-12-28,day,openrouter expiration,false,true,,2026-12-15
 gemini-3-1-flash-lite-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-05-07,day,litellm (gemini/gemini-3.1-flash-lite),false,false,,2026-09-01
 gemini-3-1-flash-lite-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-05-07,day,"litellm (gemini-3.1-flash-lite, vertex_ai/gemini-3.1-flash-lite)",false,false,,2026-09-01
 gemini-3-1-pro-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-02-19,day,epoch.ai,false,false,,2026-09-01
@@ -1354,10 +1358,12 @@ gemini-3-6-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-07-21,da
 gemini-3-6-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-07-21,day,openrouter,false,true,,2026-09-01
 gemini-3-6-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-11-19,day,"litellm (gemini-3.6-flash, vertex_ai/gemini-3.6-flash)",false,false,2026-11-22,2026-10-07
 gemini-3-6-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-01-28,day,"litellm (gemini-3.6-flash, vertex_ai/gemini-3.6-flash)",false,false,,2026-11-22
+gemini-3-6-flash-retired-2,https://openrouter.ai/api/v1/models,api_metadata,2027-01-28,day,openrouter expiration,false,true,,2026-12-15
 gemini-3-7-flash-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-08-13,day,epoch.ai,false,false,,2026-09-01
 gemini-3-7-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-08-13,day,models.dev (first_party),false,false,,2026-09-01
 gemini-3-7-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-08-13,day,openrouter,false,true,,2026-09-01
 gemini-3-7-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-01-28,day,"litellm (gemini-3.7-flash, vertex_ai/gemini-3.7-flash)",false,false,,2026-10-07
+gemini-3-7-flash-retired-2,https://openrouter.ai/api/v1/models,api_metadata,2027-01-28,day,openrouter expiration,false,true,,2026-12-15
 gemini-3-8-flash-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2026-09-02,day,epoch.ai,false,false,,2026-09-03
 gemini-3-8-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-09-02,day,models.dev (first_party),false,false,,2026-09-03
 gemini-3-8-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-09-02,day,openrouter,false,true,,2026-09-03
@@ -1390,6 +1396,7 @@ gemini-omni-1-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litell
 gemini-omni-1-1-flash-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-10,day,litellm (gemini/gemini-omni-1.1-flash),false,false,,2026-12-10
 gemini-omni-1-2-flash-api_ga-1,https://models.dev/api.json,api_metadata,2026-11-05,day,models.dev (majority),false,false,,2026-11-06
 gemini-omni-1-2-flash-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-11-05,day,openrouter,false,true,,2026-11-06
+gemma-1-1-7b-it-weights_released-1,https://huggingface.co/google/gemma-1.1-7b-it,hf_hub,2024-03-26,day,hub repo created,true,false,,2026-12-15
 gemma-2-27b-it-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2024-07-13,day,openrouter,false,true,,2026-09-01
 gemma-2-27b-it-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2025-08-28,day,litellm (together_ai/google/gemma-2-27b-it),false,false,,2026-09-17
 gemma-2-27b-it-weights_released-1,https://models.dev/api.json,api_metadata,2024-07-13,day,models.dev (majority),false,false,,2026-10-13
@@ -1669,6 +1676,7 @@ gpt-4-1-mini-retired-1,https://learn.microsoft.com/en-us/azure/foundry/openai/co
 gpt-4-1-mini-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-04-14,day,"litellm (azure/eu/gpt-4.1-mini, azure/gpt-4.1-mini, azure/gpt-4.1-mini-2025-04-14, azure/us-gov/gpt-4.1-mini, azure/us/gpt-4.1-mini, azure/us/gpt-4.1-mini-2025-04-14)",false,false,,2026-09-01
 gpt-4-1-mini-retired-2,https://api.openai.com/v1/models,api_metadata,2027-01-14,day,openai_api shutdown,false,true,,2026-10-19
 gpt-4-1-mini-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-01-14,day,"litellm (gpt-4.1-mini, gpt-4.1-mini-2025-04-14)",false,false,,2026-10-19
+gpt-4-1-mini-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2027-01-14,day,openrouter expiration,false,true,,2026-12-15
 gpt-4-1-nano-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2025-04-14,day,epoch.ai,false,false,,2026-09-10
 gpt-4-1-nano-api_ga-1,https://api.openai.com/v1/models,api_metadata,2025-04-10,day,openai_api created,true,false,,2026-09-01
 gpt-4-1-nano-api_ga-1,https://models.dev/api.json,api_metadata,2025-04-14,day,models.dev (majority),false,false,,2026-09-01
@@ -1859,7 +1867,8 @@ gpt-5-nano-retired-1,https://api.openai.com/v1/models,api_metadata,2026-12-11,da
 gpt-5-nano-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2026-12-11,day,"litellm (gpt-5-nano, gpt-5-nano-2025-08-07)",false,false,,2026-09-01
 gpt-5-nano-retired-2,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,lifecycle_table,2027-02-09,day,azure_lifecycle (gpt-5-nano-2025-08-07),false,true,,2026-09-01
 gpt-5-nano-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-02-09,day,"litellm (azure/eu/gpt-5-nano, azure/eu/gpt-5-nano-2025-08-07, azure/gpt-5-nano, azure/gpt-5-nano-2025-08-07, azure/us/gpt-5-nano, azure/us/gpt-5-nano-2025-08-07)",false,false,,2026-09-01
-gpt-5-nano-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter expiration,false,true,,2026-11-11
+gpt-5-nano-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter expiration,false,true,2026-12-15,2026-11-11
+gpt-5-nano-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2027-02-09,day,openrouter expiration,false,true,,2026-12-15
 gpt-5-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2025-08-07,day,openrouter,false,true,,2026-09-01
 gpt-5-pro-api_ga-1,https://api.openai.com/v1/models,api_metadata,2025-10-03,day,openai_api created,true,false,,2026-09-01
 gpt-5-pro-api_ga-1,https://models.dev/api.json,api_metadata,2025-10-06,day,models.dev (majority),false,false,,2026-09-01
@@ -1871,7 +1880,8 @@ gpt-5-pro-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model
 gpt-5-pro-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter expiration,false,true,,2026-11-11
 gpt-5-retired-2,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,lifecycle_table,2027-02-09,day,azure_lifecycle (gpt-5-2025-08-07),false,true,,2026-09-01
 gpt-5-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-02-09,day,"litellm (azure/eu/gpt-5, azure/eu/gpt-5-2025-08-07, azure/gpt-5, azure/gpt-5-2025-08-07, azure/us/gpt-5, azure/us/gpt-5-2025-08-07)",false,false,,2026-09-01
-gpt-5-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter expiration,false,true,,2026-11-11
+gpt-5-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2026-12-11,day,openrouter expiration,false,true,2026-12-15,2026-11-11
+gpt-5-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2027-02-09,day,openrouter expiration,false,true,,2026-12-15
 gpt-6-1-sol-api_ga-1,https://api.openai.com/v1/models,api_metadata,2026-09-27,day,openai_api created,true,false,,2026-10-03
 gpt-6-1-sol-api_ga-1,https://models.dev/api.json,api_metadata,2026-09-29,day,models.dev (first_party),false,false,,2026-10-03
 gpt-6-1-sol-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-09-29,day,openrouter,false,true,,2026-10-03
@@ -1935,11 +1945,13 @@ gpt-audio-mini-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/
 gpt-audio-mini-retired-2,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,lifecycle_table,2027-06-15,day,"azure_lifecycle (gpt-audio-mini-2025-10-06, gpt-audio-mini-2025-12-15)",false,true,,2026-09-01
 gpt-audio-mini-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-04-06,day,"litellm (azure/gpt-audio-mini, azure/gpt-audio-mini-2025-10-06)",false,false,2026-10-03,2026-09-01
 gpt-audio-mini-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-06-15,day,"litellm (azure/gpt-audio-mini-2025-10-06, azure/gpt-audio-mini)",false,false,,2026-10-03
+gpt-audio-mini-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2027-01-20,day,openrouter expiration,false,true,,2026-12-15
 gpt-audio-platform_availability-1,https://openrouter.ai/api/v1/models,api_metadata,2026-01-19,day,openrouter,false,true,,2026-09-01
 gpt-audio-retired-1,https://api.openai.com/v1/models,api_metadata,2027-01-20,day,openai_api shutdown,false,true,,2026-10-27
 gpt-audio-retired-1,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-01-20,day,"litellm (gpt-audio, gpt-audio-2025-08-28)",false,false,,2026-09-01
 gpt-audio-retired-2,https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule,lifecycle_table,2027-03-02,day,azure_lifecycle (gpt-audio-2025-08-28),false,true,,2026-09-01
 gpt-audio-retired-2,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json,api_metadata,2027-03-02,day,"litellm (azure/gpt-audio, azure/gpt-audio-2025-08-28)",false,false,,2026-09-01
+gpt-audio-retired-3,https://openrouter.ai/api/v1/models,api_metadata,2027-01-20,day,openrouter expiration,false,true,,2026-12-15
 gpt-neox-20b-weights_released-1,https://huggingface.co/EleutherAI/gpt-neox-20b,hf_hub,2022-04-07,day,hub repo created,true,false,,2026-09-01
 gpt-neox-20b-weights_released-1,https://web.archive.org/web/20220524/https://huggingface.co/EleutherAI/gpt-neox-20b,wayback,2022-05-24,day,first public capture,true,false,,2026-09-01
 gpt-oss-120b-announced-1,https://epoch.ai/data/all_ai_models.csv,api_metadata,2025-08-05,day,epoch.ai,false,false,,2026-09-01
@@ -3357,8 +3369,12 @@ minicpm4-8b-weights_released-1,https://web.archive.org/web/20250606/https://hugg
 minicpm4-mcp-weights_released-1,https://huggingface.co/openbmb/MiniCPM4-MCP,hf_hub,2025-06-05,day,hub repo created,true,false,,2026-09-01
 minicpm4-mcp-weights_released-1,https://modelscope.cn/models/OpenBMB/MiniCPM4-MCP,modelscope,2025-06-05,day,modelscope repo created,true,false,,2026-09-10
 minicpm4-mcp-weights_released-1,https://web.archive.org/web/20250611/https://huggingface.co/openbmb/MiniCPM4-MCP,wayback,2025-06-11,day,first public capture,true,false,,2026-09-04
+minicpm5-15b-a2-5b-base-weights_released-1,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Base,hf_hub,2026-11-18,day,hub repo created,true,false,,2026-12-15
+minicpm5-15b-a2-5b-base-weights_released-1,https://modelscope.cn/models/OpenBMB/MiniCPM5-15B-A2.5B-Base,modelscope,2026-11-30,day,modelscope repo created,true,false,,2026-12-15
 minicpm5-15b-a2-5b-dspark-weights_released-1,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-DSpark,hf_hub,2026-11-23,day,hub repo created,true,false,,2026-12-07
 minicpm5-15b-a2-5b-dspark-weights_released-1,https://modelscope.cn/models/OpenBMB/MiniCPM5-15B-A2.5B-DSpark,modelscope,2026-11-30,day,modelscope repo created,true,false,,2026-12-07
+minicpm5-15b-a2-5b-midtrain-weights_released-1,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Midtrain,hf_hub,2026-11-18,day,hub repo created,true,false,,2026-12-15
+minicpm5-15b-a2-5b-midtrain-weights_released-1,https://modelscope.cn/models/OpenBMB/MiniCPM5-15B-A2.5B-Midtrain,modelscope,2026-11-30,day,modelscope repo created,true,false,,2026-12-15
 minicpm5-15b-a2-5b-sft-weights_released-1,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-SFT,hf_hub,2026-11-18,day,hub repo created,true,false,,2026-12-13
 minicpm5-15b-a2-5b-sft-weights_released-1,https://modelscope.cn/models/OpenBMB/MiniCPM5-15B-A2.5B-SFT,modelscope,2026-11-30,day,modelscope repo created,true,false,,2026-12-13
 minicpm5-15b-a2-5b-weights_released-1,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B,hf_hub,2026-11-18,day,hub repo created,true,false,,2026-12-06
@@ -5361,6 +5377,7 @@ ui-venus-ground-7b-weights_released-1,https://modelscope.cn/models/inclusionAI/U
 ui-venus-ground-7b-weights_released-1,https://web.archive.org/web/20250915/https://huggingface.co/inclusionAI/UI-Venus-Ground-7B,wayback,2025-09-15,day,first public capture,true,false,,2026-09-04
 ui-venus-navi-72b-weights_released-1,https://huggingface.co/inclusionAI/UI-Venus-Navi-72B,hf_hub,2025-08-16,day,hub repo created,true,false,,2026-12-13
 ui-venus-navi-72b-weights_released-1,https://modelscope.cn/models/inclusionAI/UI-Venus-Navi-72B,modelscope,2025-12-30,day,modelscope repo created,true,false,,2026-12-13
+ui-venus-navi-72b-weights_released-1,https://web.archive.org/web/20250919/https://huggingface.co/inclusionAI/UI-Venus-Navi-72B,wayback,2025-09-19,day,first public capture,true,false,,2026-12-15
 umup-research-1b-weights_released-1,https://huggingface.co/Aleph-Alpha/umup-research-1b-bf16,hf_hub,2024-10-29,day,hub repo created,true,false,,2026-10-03
 umup-research-1b-weights_released-1,https://web.archive.org/web/20261005/https://huggingface.co/Aleph-Alpha/umup-research-1b-bf16,wayback,2026-10-05,day,first public capture,true,false,,2026-10-09
 umup-research-3b-weights_released-1,https://huggingface.co/Aleph-Alpha/umup-research-3b-bf16,hf_hub,2024-10-29,day,hub repo created,true,false,,2026-10-03
@@ -5574,6 +5591,8 @@ zr1-1-5b-weights_released-1,https://web.archive.org/web/20250410/https://hugging
 zwz-4b-weights_released-1,https://huggingface.co/inclusionAI/ZwZ-4B,hf_hub,2026-02-12,day,hub repo created,true,false,,2026-09-01
 zwz-4b-weights_released-1,https://modelscope.cn/models/inclusionAI/ZwZ-4B,modelscope,2026-02-12,day,modelscope repo created,true,false,,2026-09-10
 zwz-4b-weights_released-1,https://web.archive.org/web/20260213/https://huggingface.co/inclusionAI/ZwZ-4B,wayback,2026-02-13,day,first public capture,true,false,,2026-09-05
+zwz-7b-weights_released-1,https://huggingface.co/inclusionAI/ZwZ-7B,hf_hub,2026-02-12,day,hub repo created,true,false,,2026-12-15
+zwz-7b-weights_released-1,https://modelscope.cn/models/inclusionAI/ZwZ-7B,modelscope,2026-02-12,day,modelscope repo created,true,false,,2026-12-15
 zwz-8b-weights_released-1,https://huggingface.co/inclusionAI/ZwZ-8B,hf_hub,2026-02-12,day,hub repo created,true,false,,2026-09-01
 zwz-8b-weights_released-1,https://modelscope.cn/models/inclusionAI/ZwZ-8B,modelscope,2026-02-12,day,modelscope repo created,true,false,,2026-09-10
 zwz-8b-weights_released-1,https://web.archive.org/web/20260213/https://huggingface.co/inclusionAI/ZwZ-8B,wayback,2026-02-13,day,first public capture,true,false,,2026-09-05

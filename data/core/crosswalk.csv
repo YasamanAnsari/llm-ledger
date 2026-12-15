@@ -1,5 +1,6 @@
 model_id,namespace,identifier
 academic-ds-9b,huggingface,ByteDance-Seed/academic-ds-9B
+advancedmathbench-autoverifier,huggingface,internlm/AdvancedMathBench-AutoVerifier
 afm-4-5b,huggingface,arcee-ai/AFM-4.5B
 afm-4-5b,openalex,W4403345223
 afm-4-5b,semantic_scholar,97803ac38c2dedd85fde1e96f2ba799fedd0b7f9
@@ -1275,6 +1276,7 @@ gemini-omni-1-1-flash,openrouter,google/gemini-omni-1.1-flash
 gemini-omni-1-2-flash,google_api,gemini-omni-1.2-flash
 gemini-omni-1-2-flash,models_dev,kilo/google/gemini-omni-1.2-flash
 gemini-omni-1-2-flash,openrouter,google/gemini-omni-1.2-flash
+gemma-1-1-7b-it,huggingface,google/gemma-1.1-7b-it
 gemma-2-27b-it,epoch,Gemma 2 27B
 gemma-2-27b-it,huggingface,google/gemma-2-27b-it
 gemma-2-27b-it,models_dev,aimlapi/google/gemma-2-27b-it
@@ -3182,7 +3184,9 @@ minicpm4-8b,openalex,W4417136227
 minicpm4-8b,semantic_scholar,77572987c6a9b72d0b61e7b01f4c28727a78113e
 minicpm4-mcp,huggingface,openbmb/MiniCPM4-MCP
 minicpm5-15b-a2-5b,huggingface,openbmb/MiniCPM5-15B-A2.5B
+minicpm5-15b-a2-5b-base,huggingface,openbmb/MiniCPM5-15B-A2.5B-Base
 minicpm5-15b-a2-5b-dspark,huggingface,openbmb/MiniCPM5-15B-A2.5B-DSpark
+minicpm5-15b-a2-5b-midtrain,huggingface,openbmb/MiniCPM5-15B-A2.5B-Midtrain
 minicpm5-15b-a2-5b-sft,huggingface,openbmb/MiniCPM5-15B-A2.5B-SFT
 minicpm5-1b,huggingface,openbmb/MiniCPM5-1B
 minicpm5-1b-base,huggingface,openbmb/MiniCPM5-1B-Base
@@ -4860,6 +4864,7 @@ solar-10-7b-instruct-v1-0,huggingface,upstage/SOLAR-10.7B-Instruct-v1.0
 solar-10-7b-v1-0,huggingface,upstage/SOLAR-10.7B-v1.0
 solar-10-7b-v1-0,openalex,W4390306040
 solar-10-7b-v1-0,semantic_scholar,ab7d320cbae173aef86c31faa087780cba44551f
+solar-mini-4-5,models_dev,kenari/solar-mini-4-5:free
 solar-mini-4-5,models_dev,kilo/upstage/solar-mini-4-5
 solar-mini-4-5,openrouter,upstage/solar-mini-4-5
 solar-mini4,models_dev,kenari/solar-mini4:free
@@ -5342,6 +5347,7 @@ zr1-1-5b,huggingface,Zyphra/ZR1-1.5B
 zwz-4b,huggingface,inclusionAI/ZwZ-4B
 zwz-4b,openalex,W7128783650
 zwz-4b,semantic_scholar,aae314ed369470c64e3f101526049f1814b18c16
+zwz-7b,huggingface,inclusionAI/ZwZ-7B
 zwz-8b,huggingface,inclusionAI/ZwZ-8B
 zwz-8b,openalex,W7128783650
 zwz-8b,semantic_scholar,aae314ed369470c64e3f101526049f1814b18c16
