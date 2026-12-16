@@ -243,7 +243,7 @@ gpt-6-astra,GPT-6 Astra,GPT-6 Astra,api_only,,2026-09-04,2026-09-06,2609.25050,2
 gpt-6-astra-pro,gpt-6-astra-pro,gpt-6-astra,api_only,,2026-09-04,2026-10-01,2610.02204,27
 gpt-6-luna,gpt-6-luna,gpt-6-luna,api_only,,2026-09-22,2026-09-29,2609.33628,7
 gpt-6-luna-pro,gpt-6-luna-pro,gpt-6-luna,api_only,,2026-09-22,2026-09-28,2609.34913,6
-gpt-6-sol,gpt-6-sol,gpt-6-sol,api_only,,2026-09-22,2026-10-07,2610.09667,15
+gpt-6-sol,gpt-6-sol,gpt-6-sol,api_only,,2026-09-22,2026-10-02,2612.22981,10
 gpt-neox-20b,gpt-neox-20b,gpt-neox,open_weights,2022-04-07,2022-04-07,2023-10-04,2305.17359,
 gpt-oss-120b,gpt-oss-120b,gpt-oss,open_weights,2025-08-05,2025-08-05,2025-08-08,2508.10925,3
 gpt-oss-20b,gpt-oss-20b,gpt-oss,open_weights,2025-08-05,2025-08-05,2025-08-08,2508.10925,3
@@ -253,6 +253,7 @@ granite-3-3-8b-instruct,granite-3.3-8b-instruct,granite-3.3,open_weights,2025-04
 granite-4-0-1b,granite-4.0-1b,granite-4.0,open_weights,2025-10-07,2025-10-07,2026-11-27,2611.37727,416
 granite-4-0-1b-base,granite-4.0-1b-base,granite-4.0,open_weights,2025-10-07,2025-10-07,2026-12-10,2612.16905,429
 granite-4-0-350m,granite-4.0-350m,granite-4.0,open_weights,2025-10-07,2025-10-07,2026-11-27,2611.37727,416
+granite-4-0-h-micro,Granite-4.0-H-Micro,Granite-4.0-H-Micro,open_weights,2025-10-02,2025-10-02,2026-12-13,2612.20573,437
 granite-4-0-h-small,granite-4.0-h-small,granite-4.0-h,open_weights,2025-09-16,2025-09-16,2026-02-06,2602.17691,143
 granite-4-0-micro,granite-4.0-micro,granite-4.0-micro,open_weights,2025-09-16,2025-09-16,2026-08-11,2608.10532,329
 granite-4-1-3b,granite-4.1-3b,granite-4.1,open_weights,2026-04-06,2026-04-06,2026-09-23,2609.28653,170
@@ -309,6 +310,7 @@ kimi-k2-thinking,Kimi K2 Thinking,Kimi K2,open_weights,2025-11-06,2025-11-06,202
 kimi-k3,Kimi K3,Kimi K3,open_weights,2026-07-16,2026-07-16,2026-07-30,2607.28568,14
 kimi-k3-1-pro,Kimi K3.1 Pro,Kimi K3.1,open_weights,2026-10-23,2026-10-23,2026-11-05,2612.07194,13
 kimi-linear-48b-a3b-instruct,Kimi-Linear-48B-A3B-Instruct,Kimi-Linear,open_weights,2025-10-30,2025-10-30,2026-09-29,2609.38169,334
+kimi-vl-a3b-instruct,Kimi-VL-A3B-Instruct,Kimi,open_weights,2025-04-09,2025-04-09,2026-12-14,2612.21671,614
 kimi-vl-a3b-thinking-2506,Kimi-VL-A3B-Thinking-2506,Kimi,open_weights,2025-06-21,2025-06-21,2025-09-02,2508.21113,73
 laguna-s-2-1,laguna-s-2.1,laguna-s-2.1,open_weights,2026-07-21,2026-07-21,2026-11-27,2611.20419,129
 laguna-xs-2,Laguna-XS.2,Laguna-XS.2,open_weights,2026-04-23,2026-04-23,2026-05-26,2605.27605,33
@@ -574,7 +576,7 @@ qwen3-7-max,Qwen3.7-Max,Qwen3.7,api_only,,2026-05-21,2026-07-07,2607.06820,47
 qwen3-7-plus,qwen3.7-plus,Qwen3.7,api_only,,2026-06-02,2026-06-22,2606.22872,20
 qwen3-8-27b,qwen3.8-27b,qwen3.8,open_weights,2026-08-14,2026-08-14,2026-08-20,2608.21460,6
 qwen3-8-flash,qwen3.8-flash,qwen3.8,api_only,,2026-08-26,2026-10-09,2610.13075,44
-qwen3-8-flash-next,Qwen3.8-Flash-Next,Qwen3.8-Next,open_weights,2026-08-24,2026-08-24,2026-08-31,2608.30320,7
+qwen3-8-flash-next,Qwen3.8-Flash-Next,Qwen3.8-Next,open_weights,2026-08-27,2026-08-27,2026-08-31,2608.30320,4
 qwen3-8-max,qwen3.8-max,qwen3.8,api_only,,2026-08-03,2026-08-19,2608.15265,16
 qwen3-8-omni-flash,qwen3.8-omni-flash,qwen3.8-omni,api_only,,2026-09-17,2026-09-22,2609.25611,5
 qwen3-8b,Qwen3-8B,Qwen3,open_weights,2025-04-29,2025-04-29,2025-05-29,2505.22375,30
@@ -644,6 +646,7 @@ tiny-aya-l2-thinker,tiny-aya-l2-thinker,aya-l2-thinker,open_weights,2026-09-02,2
 tinyllama-1-1b-chat-v1-0,TinyLlama-1.1B-Chat-v1.0,TinyLlama-v1.0,open_weights,2023-12-30,2023-12-30,2026-11-22,2611.29286,1058
 tinyswallow-1-5b,TinySwallow-1.5B,TinySwallow,open_weights,2024-12-26,2024-12-26,2026-08-14,2608.14896,596
 tinyswallow-1-5b-instruct,TinySwallow-1.5B-Instruct,TinySwallow,open_weights,2025-01-07,2025-01-07,2025-04-22,2505.00013,105
+tml-d24-varloop-research,TML-d24-varloop-research,TML-d24-varloop-research,open_weights,2026-11-18,2026-11-18,2026-12-12,2612.19950,24
 tulu-2-7b,tulu-2-7b,tulu-2,open_weights,2023-11-13,2023-11-13,2024-08-16,2406.13892,277
 ui-mate-27b,UI-Mate-27B,UI-Mate,open_weights,2026-08-14,2026-08-14,2026-08-16,2608.15930,2
 ui-tars-1-5-7b,ui-tars-1.5-7b,ui-tars-1.5,open_weights,2025-04-16,2025-04-16,2025-12-09,2512.08529,237

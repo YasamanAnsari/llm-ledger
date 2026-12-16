@@ -1,177 +1,179 @@
 model_id,canonical_name,developer_org_id,access_type,license_family,first_public_availability_date,eci_model,matched_by,eci,eci_ci_low,eci_ci_high,eci_release_date,eci_accessibility_group,eci_snapshot_date
-beam-1-0,Beam 1.0,reflection,open_weights,,2026-10-05,Beam 1.0,crosswalk,151.17,149.08,153.3,2026-10-05,Open weights,2026-12-11
-claude-2,Claude 2,anthropic,api_only,proprietary,2023-07-11,Claude 2,name,117.32,112.78,121.2,2023-07-11,Closed weights,2026-12-11
-claude-3-5-haiku,Claude 3.5 Haiku,anthropic,api_only,proprietary,2024-10-22,Claude 3.5 Haiku,crosswalk,124.8,121.75,127.59,2024-10-22,Closed weights,2026-12-11
-claude-3-5-sonnet,Claude 3.5 Sonnet,anthropic,api_only,proprietary,2024-06-20,Claude 3.5 Sonnet,crosswalk,130.0,,,2024-06-20,Closed weights,2026-12-11
-claude-3-7-sonnet,Claude 3.7 Sonnet,anthropic,api_only,proprietary,2025-02-19,Claude 3.7 Sonnet,crosswalk,141.02,139.43,142.53,2025-02-24,Closed weights,2026-12-11
-claude-3-haiku,Claude 3 Haiku,anthropic,api_only,proprietary,2024-03-13,Claude 3 Haiku,crosswalk,117.91,113.84,121.48,2024-03-07,Closed weights,2026-12-11
-claude-3-opus,Claude 3 Opus,anthropic,api_only,proprietary,2024-03-04,Claude 3 Opus,crosswalk,125.69,122.76,128.31,2024-02-29,Closed weights,2026-12-11
-claude-3-sonnet,Claude 3 Sonnet,anthropic,api_only,proprietary,2024-03-04,Claude 3 Sonnet,crosswalk,119.82,115.99,123.28,2024-02-29,Closed weights,2026-12-11
-claude-fable-5,Claude Fable 5,anthropic,api_only,proprietary,2026-06-07,Claude Fable 5,crosswalk,163.76,161.51,166.37,2026-06-09,Closed weights,2026-12-11
-claude-fable-5-1,claude-fable-5-1,anthropic,api_only,proprietary,2026-09-01,Claude Fable 5.1,crosswalk,166.37,163.97,169.13,2026-09-01,Closed weights,2026-12-11
-claude-fable-5-2,Claude Fable 5.2,anthropic,api_only,,2026-11-09,Claude Fable 5.2,crosswalk,172.35,169.23,175.91,2026-11-09,Closed weights,2026-12-11
-claude-haiku-4-5,Claude Haiku 4.5,anthropic,api_only,proprietary,2025-10-15,Claude Haiku 4.5,crosswalk,142.02,140.29,143.59,2025-10-15,Closed weights,2026-12-11
-claude-haiku-5-5,anthropic.claude-haiku-5-5,anthropic,api_only,proprietary,2026-10-07,Claude Haiku 5.5,crosswalk,160.1,158.11,162.3,2026-10-07,Closed weights,2026-12-11
-claude-opus-4,Claude Opus 4,anthropic,api_only,proprietary,2025-05-22,Claude Opus 4,crosswalk,142.76,141.2,144.26,2025-05-22,Closed weights,2026-12-11
-claude-opus-4-1,Claude Opus 4.1,anthropic,api_only,proprietary,2025-08-05,Claude Opus 4.1,crosswalk,144.66,142.87,146.38,2025-08-05,Closed weights,2026-12-11
-claude-opus-4-5,Claude Opus 4.5,anthropic,api_only,proprietary,2025-11-24,Claude Opus 4.5,crosswalk,151.74,150.26,153.33,2025-11-24,Closed weights,2026-12-11
-claude-opus-4-6,Claude Opus 4.6,anthropic,api_only,proprietary,2026-02-04,Claude Opus 4.6,crosswalk,156.16,154.5,158.02,2026-02-05,Closed weights,2026-12-11
-claude-opus-4-7,Claude Opus 4.7,anthropic,api_only,proprietary,2026-04-14,Claude Opus 4.7,crosswalk,157.31,155.58,159.32,2026-04-16,Closed weights,2026-12-11
-claude-opus-4-8,Claude Opus 4.8,anthropic,api_only,proprietary,2026-05-28,Claude Opus 4.8,crosswalk,159.67,157.79,161.81,2026-05-28,Closed weights,2026-12-11
-claude-opus-5,Claude Opus 5,anthropic,api_only,proprietary,2026-07-24,Claude Opus 5,crosswalk,164.16,161.92,166.81,2026-07-24,Closed weights,2026-12-11
-claude-opus-5-5,claude-opus-5-5,anthropic,api_only,proprietary,2026-09-22,Claude Opus 5.5,crosswalk,167.89,165.29,170.88,2026-09-22,Closed weights,2026-12-11
-claude-sonnet-4,Claude Sonnet 4,anthropic,api_only,proprietary,2025-05-22,Claude Sonnet 4,crosswalk,141.82,140.32,143.34,2025-05-22,Closed weights,2026-12-11
-claude-sonnet-4-5,Claude Sonnet 4.5,anthropic,api_only,proprietary,2025-09-29,Claude Sonnet 4.5,crosswalk,147.52,146.06,148.93,2025-09-29,Closed weights,2026-12-11
-claude-sonnet-4-6,Claude Sonnet 4.6,anthropic,api_only,proprietary,2026-02-17,Claude Sonnet 4.6,crosswalk,152.77,151.13,154.46,2026-02-17,Closed weights,2026-12-11
-claude-sonnet-5,Claude Sonnet 5,anthropic,api_only,proprietary,2026-06-30,Claude Sonnet 5,crosswalk,156.74,154.84,158.91,2026-06-30,Closed weights,2026-12-11
-claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api_only,proprietary,2026-09-28,Claude Sonnet 5.5,crosswalk,165.86,163.44,168.71,2026-09-28,Closed weights,2026-12-11
-deepseek-coder-v2-lite-base,DeepSeek-Coder-V2-Lite-Base,deepseek,open_weights,,2024-06-14,DeepSeek-Coder-V2-Lite-Base,name,99.93,89.66,108.76,2024-06-13,Other,2026-12-11
-deepseek-r1,DeepSeek-R1,deepseek,open_weights,osi_approved,2025-01-20,DeepSeek-R1,crosswalk,138.61,136.7,140.42,2025-01-20,Open weights,2026-12-11
-deepseek-v3,DeepSeek-V3,deepseek,open_weights,open_weights_restricted,2024-12-26,DeepSeek-V3,crosswalk,131.66,129.13,134.02,2024-12-26,Open weights,2026-12-11
-deepseek-v3-1,DeepSeek-V3.1,deepseek,open_weights,osi_approved,2025-08-21,DeepSeek-V3.1,crosswalk,140.87,137.6,143.9,2025-08-21,Open weights,2026-12-11
-deepseek-v3-2,DeepSeek-V3.2,deepseek,open_weights,osi_approved,2025-12-01,DeepSeek-V3.2,crosswalk,146.24,144.77,147.73,2025-12-01,Open weights,2026-12-11
-deepseek-v3-2-exp,DeepSeek-V3.2-Exp,deepseek,open_weights,osi_approved,2025-09-29,DeepSeek-V3.2-Exp,crosswalk,144.4,142.14,146.66,2025-09-29,Open weights,2026-12-11
-deepseek-v4-1-flash,deepseek-v4.1-flash,deepseek,open_weights,osi_approved,2026-10-17,DeepSeek V4.1 Flash,crosswalk,156.84,155.07,158.83,2026-09-09,Open weights,2026-12-11
-deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017,deepseek,open_weights,osi_approved,2026-10-17,DeepSeek V4.1 Flash 1017,crosswalk,158.85,156.75,161.13,2026-10-17,Open weights,2026-12-11
-deepseek-v4-flash,DeepSeek V4 Flash 0731,deepseek,open_weights,osi_approved,2026-07-31,DeepSeek-V4-Flash,name,146.88,143.68,150.08,2026-04-24,Open weights,2026-12-11
-deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,open_weights,osi_approved,2026-07-31,DeepSeek V4 Flash 0731,crosswalk,154.33,152.54,156.33,2026-07-31,Open weights,2026-12-11
-deepseek-v4-pro,DeepSeek-V4-Pro,deepseek,open_weights,osi_approved,2026-08-13,DeepSeek V4 Pro 0813,crosswalk,155.86,154.15,157.81,2026-08-13,Open weights,2026-12-11
-deepseek-v4-pro,DeepSeek-V4-Pro,deepseek,open_weights,osi_approved,2026-08-13,DeepSeek-V4-Pro,crosswalk,150.21,148.49,151.96,2026-04-24,Open weights,2026-12-11
-doubao-seed-1-8,Doubao Seed 1.8,bytedance,api_only,proprietary,2025-12-28,Doubao Seed 1.8,crosswalk,145.62,142.68,148.78,2025-12-18,Closed weights,2026-12-11
-falcon-40b,falcon-40b,tii,open_weights,osi_approved,2023-05-24,Falcon-40B,name,91.44,80.88,100.36,2023-05-25,Open weights,2026-12-11
-falcon-7b,falcon-7b,tii,open_weights,osi_approved,2023-04-24,Falcon-7B,name,74.34,60.25,86.49,2023-04-24,Open weights,2026-12-11
-gemini-3-1-flash-lite,Gemini 3.1 Flash-Lite,google,api_only,proprietary,2026-05-07,Gemini 3.1 Flash-Lite,crosswalk,144.59,142.62,146.51,2026-03-03,Closed weights,2026-12-11
-gemini-3-1-pro,Gemini 3.1 Pro,google,api_only,proprietary,2026-02-19,Gemini 3.1 Pro,crosswalk,156.07,154.38,157.89,2026-02-19,Closed weights,2026-12-11
-gemini-3-5-flash,Gemini 3.5 Flash,google,api_only,proprietary,2026-05-19,Gemini 3.5 Flash,crosswalk,155.28,153.57,157.16,2026-05-19,Closed weights,2026-12-11
-gemini-3-5-flash-lite,Gemini 3.5 Flash-Lite,google,api_only,proprietary,2026-07-21,Gemini 3.5 Flash-Lite,crosswalk,145.5,143.93,147.11,2026-07-21,Closed weights,2026-12-11
-gemini-3-6-flash,Gemini 3.6 Flash,google,api_only,proprietary,2026-07-21,Gemini 3.6 Flash,crosswalk,155.12,153.4,157.0,2026-07-21,Closed weights,2026-12-11
-gemini-3-7-flash,Gemini 3.7 Flash,google,api_only,proprietary,2026-08-13,Gemini 3.7 Flash,crosswalk,158.15,156.3,160.23,2026-08-13,Closed weights,2026-12-11
-gemini-3-8-flash,Gemini 3.8 Flash,google,api_only,proprietary,2026-09-02,Gemini 3.8 Flash,crosswalk,158.6,156.72,160.71,2026-09-02,Closed weights,2026-12-11
-gemini-3-flash,Gemini 3 Flash,google,api_only,proprietary,2025-12-17,Gemini 3 Flash,crosswalk,152.3,150.74,153.99,2025-12-17,Closed weights,2026-12-11
-gemini-3-pro,Gemini 3 Pro,google,api_only,proprietary,2025-11-18,Gemini 3 Pro,crosswalk,152.99,151.4,154.8,2025-11-18,Closed weights,2026-12-11
-gemini-4-argon,Gemini 4 Argon,google,api_only,proprietary,2026-10-13,Gemini 4 Argon,crosswalk,165.89,163.45,168.7,2026-10-13,Closed weights,2026-12-11
-gemini-4-carbon,Gemini 4 Carbon,google,api_only,proprietary,2026-11-10,Gemini 4 Carbon,crosswalk,168.45,165.69,171.67,2026-11-10,Closed weights,2026-12-11
-gemini-4-hydrogen,Gemini 4 Hydrogen,google,api_only,proprietary,2026-11-12,Gemini 4 Hydrogen,crosswalk,166.06,163.46,169.14,2026-11-12,Closed weights,2026-12-11
-gemini-4-neon,gemini-4-neon,google,api_only,proprietary,2026-11-18,Gemini 4 Neon,crosswalk,170.75,167.7,174.28,2026-11-18,Closed weights,2026-12-11
-gemma-2-27b-it,Gemma 2 27B,google,open_weights,open_weights_restricted,2024-07-13,Gemma 2 27B,crosswalk,118.81,114.67,122.37,2024-06-24,Open weights,2026-12-11
-gemma-2-9b-it,gemma-2-9b-it,google,open_weights,open_weights_restricted,2024-06-24,Gemma 2 9B,crosswalk,112.56,107.09,117.58,2024-06-24,Open weights,2026-12-11
-gemma-3-27b-it,Gemma 3 27B,google,open_weights,open_weights_restricted,2025-03-12,Gemma 3 27B,crosswalk,127.7,124.66,130.46,2025-03-12,Open weights,2026-12-11
-gemma-4-26b-a4b-it,Gemma 4 26B A4B,google,open_weights,osi_approved,2026-04-02,Gemma 4 26B A4B,crosswalk,141.77,139.59,143.98,2026-04-02,Open weights,2026-12-11
-gemma-4-31b-it,Gemma 4 31B,google,open_weights,osi_approved,2026-04-02,Gemma 4 31B IT,crosswalk,145.5,143.52,147.45,2026-04-02,Open weights,2026-12-11
-glm-4-7,GLM-4.7,zhipu,open_weights,osi_approved,2025-12-22,GLM-4.7,crosswalk,143.38,141.54,145.26,2025-12-22,Open weights,2026-12-11
-glm-5,GLM-5,zhipu,open_weights,osi_approved,2026-02-12,GLM-5,crosswalk,146.49,144.9,148.06,2026-02-11,Open weights,2026-12-11
-glm-5-1,GLM-5.1,zhipu,open_weights,osi_approved,2026-04-07,GLM-5.1,crosswalk,150.68,148.67,152.73,2026-04-07,Open weights,2026-12-11
-glm-5-2,GLM-5.2,zhipu,open_weights,osi_approved,2026-06-16,GLM-5.2,crosswalk,153.1,151.56,154.8,2026-06-16,Open weights,2026-12-11
-glm-5-3,GLM-5.3,zhipu,open_weights,open_weights_restricted,2026-08-14,GLM-5.3,crosswalk,157.0,155.1,159.11,2026-08-14,Open weights,2026-12-11
-glm-5-3-flash,z-ai-glm-5-3-flash,zhipu,open_weights,osi_approved,2026-08-26,GLM-5.3-Flash,crosswalk,153.71,152.07,155.52,2026-08-20,Open weights,2026-12-11
-glm-5-4,GLM-5.4,zhipu,api_only,proprietary,2026-11-23,GLM-5.4,crosswalk,156.77,154.68,159.02,2026-11-23,Closed weights,2026-12-11
-gpt-4-1,GPT-4.1,openai,api_only,proprietary,2025-04-14,GPT-4.1,crosswalk,136.18,134.31,137.92,2025-04-14,Closed weights,2026-12-11
-gpt-4-1-mini,GPT-4.1 mini,openai,api_only,proprietary,2025-04-14,GPT-4.1 mini,crosswalk,134.39,132.21,136.38,2025-04-14,Closed weights,2026-12-11
-gpt-4-1-nano,GPT-4.1 nano,openai,api_only,proprietary,2025-04-14,GPT-4.1 nano,crosswalk,127.03,124.05,129.6,2025-04-14,Closed weights,2026-12-11
-gpt-4-5,GPT-4.5,openai,api_only,proprietary,2025-02-27,GPT-4.5,name,136.45,134.3,138.38,2025-02-27,Closed weights,2026-12-11
-gpt-4o-mini,GPT-4o mini,openai,api_only,proprietary,2024-07-18,GPT-4o mini,crosswalk,123.95,120.79,126.73,2024-07-18,Closed weights,2026-12-11
-gpt-5,GPT-5,openai,api_only,proprietary,2025-08-07,GPT-5,crosswalk,150.0,,,2025-08-07,Closed weights,2026-12-11
-gpt-5-1,GPT-5.1,openai,api_only,proprietary,2025-11-12,GPT-5.1,crosswalk,150.92,149.37,152.59,2025-11-13,Closed weights,2026-12-11
-gpt-5-2,GPT-5.2,openai,api_only,proprietary,2025-12-11,GPT-5.2,crosswalk,154.49,152.93,156.21,2025-12-11,Closed weights,2026-12-11
-gpt-5-2-pro,GPT-5.2 Pro,openai,api_only,proprietary,2025-12-11,GPT-5.2 Pro,crosswalk,157.34,155.13,159.72,2025-12-11,Closed weights,2026-12-11
-gpt-5-4,GPT-5.4,openai,api_only,proprietary,2026-03-05,GPT-5.4,crosswalk,157.75,156.04,159.68,2026-03-05,Closed weights,2026-12-11
-gpt-5-4-mini,GPT-5.4 Mini,openai,api_only,proprietary,2026-03-17,GPT-5.4 Mini,crosswalk,149.47,147.82,151.12,2026-03-17,Closed weights,2026-12-11
-gpt-5-4-nano,GPT-5.4 Nano,openai,api_only,proprietary,2026-03-17,GPT-5.4 Nano,crosswalk,146.5,144.88,148.15,2026-03-17,Closed weights,2026-12-11
-gpt-5-4-pro,GPT-5.4 Pro,openai,api_only,proprietary,2026-03-05,GPT-5.4 Pro,crosswalk,160.17,157.84,162.75,2026-03-05,Closed weights,2026-12-11
-gpt-5-5,GPT-5.5,openai,api_only,proprietary,2026-04-23,GPT-5.5,crosswalk,159.97,158.06,162.16,2026-04-23,Closed weights,2026-12-11
-gpt-5-5-pro,GPT-5.5 Pro,openai,api_only,proprietary,2026-04-23,GPT-5.5 Pro,crosswalk,162.65,160.05,165.63,2026-04-23,Closed weights,2026-12-11
-gpt-5-6-luna,GPT-5.6 Luna,openai,api_only,proprietary,2026-07-09,GPT-5.6 Luna,crosswalk,156.8,155.04,158.77,2026-07-09,Closed weights,2026-12-11
-gpt-5-6-sol,GPT-5.6 Sol,openai,api_only,proprietary,2026-07-09,GPT-5.6 Sol,crosswalk,162.72,160.58,165.21,2026-07-09,Closed weights,2026-12-11
-gpt-5-6-terra,GPT-5.6 Terra,openai,api_only,proprietary,2026-07-09,GPT-5.6 Terra,crosswalk,160.66,158.48,162.97,2026-07-09,Closed weights,2026-12-11
-gpt-5-mini,GPT-5 mini,openai,api_only,proprietary,2025-08-07,GPT-5 mini,crosswalk,146.12,144.54,147.69,2025-08-07,Closed weights,2026-12-11
-gpt-5-nano,GPT-5 nano,openai,api_only,proprietary,2025-08-07,GPT-5 nano,crosswalk,139.26,137.42,141.03,2025-08-07,Closed weights,2026-12-11
-gpt-5-pro,GPT-5 Pro,openai,api_only,proprietary,2025-10-06,GPT-5 Pro,crosswalk,151.4,149.51,153.42,2025-10-07,Closed weights,2026-12-11
-gpt-6-1-sol,GPT-6.1 Sol,openai,api_only,proprietary,2026-09-29,GPT-6.1 Sol,crosswalk,167.96,165.22,171.05,2026-09-29,Closed weights,2026-12-11
-gpt-6-1-terra,GPT-6.1 Terra,openai,api_only,proprietary,2026-10-26,GPT-6.1 Terra,crosswalk,166.79,164.14,169.84,2026-10-26,Closed weights,2026-12-11
-gpt-6-2-astra,GPT-6.2 Astra,openai,api_only,proprietary,2026-11-17,GPT-6.2 Astra,crosswalk,170.77,167.75,174.29,2026-11-17,Closed weights,2026-12-11
-gpt-6-2-sol,GPT-6.2 Sol,openai,api_only,proprietary,2026-11-17,GPT-6.2 Sol,crosswalk,167.58,164.86,170.73,2026-11-17,Closed weights,2026-12-11
-gpt-6-astra,GPT-6 Astra,openai,api_only,proprietary,2026-09-04,GPT-6 Astra,crosswalk,168.5,165.84,171.53,2026-09-03,Closed weights,2026-12-11
-gpt-6-luna,gpt-6-luna,openai,api_only,proprietary,2026-09-22,GPT-6 Luna,crosswalk,156.74,154.95,158.74,2026-09-22,Closed weights,2026-12-11
-gpt-6-sol,gpt-6-sol,openai,api_only,proprietary,2026-09-22,GPT-6 Sol,crosswalk,163.54,161.26,166.15,2026-09-22,Closed weights,2026-12-11
-gpt-oss-120b,gpt-oss-120b,openai,open_weights,osi_approved,2025-08-05,gpt-oss-120b,crosswalk,140.24,138.36,142.03,2025-08-05,Open weights,2026-12-11
-gpt-oss-20b,gpt-oss-20b,openai,open_weights,osi_approved,2025-08-05,gpt-oss-20b,crosswalk,135.06,132.5,137.43,2025-08-05,Open weights,2026-12-11
-grok-3,Grok 3,xai,api_only,proprietary,2025-02-19,Grok 3,crosswalk,137.62,135.68,139.44,2025-04-09,Closed weights,2026-12-11
-grok-3-mini,Grok-3 mini,xai,api_only,proprietary,,Grok-3 mini,crosswalk,139.97,138.13,141.71,2025-06-24,Closed weights,2026-12-11
-grok-4,Grok 4,xai,api_only,proprietary,,Grok 4,crosswalk,146.89,145.44,148.39,2025-07-09,Closed weights,2026-12-11
-grok-4-20,Grok 4.20,xai,api_only,proprietary,2026-03-31,Grok 4.20,crosswalk,152.21,150.53,153.96,2026-02-17,Closed weights,2026-12-11
-grok-4-5,Grok 4.5,xai,api_only,proprietary,2026-07-08,Grok 4.5,crosswalk,154.91,153.21,156.77,2026-07-08,Closed weights,2026-12-11
-grok-4-6,Grok 4.6,xai,api_only,proprietary,2026-08-12,Grok 4.6,crosswalk,157.75,155.91,159.85,2026-08-12,Closed weights,2026-12-11
-grok-4-7,Grok 4.7,xai,api_only,proprietary,2026-09-21,Grok 4.7,crosswalk,156.46,154.65,158.43,2026-09-21,Closed weights,2026-12-11
-grok-4-fast,Grok 4 Fast,xai,api_only,proprietary,2025-09-20,Grok 4 Fast,crosswalk,144.27,142.12,146.36,2025-09-19,Closed weights,2026-12-11
-inkling,Inkling,thinking-machines,open_weights,osi_approved,2026-07-15,Inkling,crosswalk,148.47,147.0,150.0,2026-07-15,Open weights,2026-12-11
-inkling-2-mini,inkling-2-mini,thinking-machines,open_weights,osi_approved,2026-11-20,Inkling 2 Mini,crosswalk,151.58,149.79,153.46,2026-11-20,Open weights,2026-12-11
-inkling-2-small,inkling-2-small:free,thinking-machines,open_weights,osi_approved,2026-11-05,Inkling 2 Small,crosswalk,158.85,156.38,161.55,2026-11-05,Open weights,2026-12-11
-inkling-small,Inkling-Small,thinking-machines,open_weights,osi_approved,2026-07-30,Inkling-Small,crosswalk,150.78,149.13,152.52,2026-07-15,Open weights,2026-12-11
-intellect-1,INTELLECT-1,prime-intellect,open_weights,osi_approved,2024-11-28,INTELLECT-1,name,84.21,71.7,94.61,2024-11-29,Other,2026-12-11
-internlm-20b,internlm-20b,shanghai-ai-lab,open_weights,osi_approved,2023-09-18,internlm-20b,name,99.45,90.04,107.8,2023-09-18,Other,2026-12-11
-internlm-7b,internlm-7b,shanghai-ai-lab,open_weights,,2023-07-06,internlm-7b,name,85.47,73.69,95.49,2023-07-05,Other,2026-12-11
-kimi-k2-5,Kimi K2.5,moonshot,open_weights,,2026-01-27,Kimi K2.5,crosswalk,148.79,147.31,150.32,2026-01-27,Open weights,2026-12-11
-kimi-k2-6,Kimi K2.6,moonshot,open_weights,,2026-04-20,Kimi K2.6,crosswalk,151.83,150.08,153.63,2026-04-20,Open weights,2026-12-11
-kimi-k2-7-code,Kimi K2.7 Code,moonshot,open_weights,,2026-06-12,Kimi K2.7 Code,crosswalk,151.22,149.24,153.24,2026-06-12,Open weights,2026-12-11
-kimi-k2-thinking,Kimi K2 Thinking,moonshot,open_weights,,2025-11-06,Kimi K2 Thinking,crosswalk,145.52,143.63,147.35,2025-11-06,Open weights,2026-12-11
-kimi-k3,Kimi K3,moonshot,open_weights,open_weights_restricted,2026-07-16,Kimi K3,crosswalk,158.41,156.57,160.49,2026-07-16,Open weights,2026-12-11
-kimi-k3-1-pro,Kimi K3.1 Pro,moonshot,open_weights,,2026-10-23,Kimi K3.1 Pro,crosswalk,160.93,158.79,163.31,2026-10-23,Open weights,2026-12-11
-llama-2-13b,Llama-2-13b-hf,meta,open_weights,open_weights_restricted,2023-07-13,Llama 2-13B,name,96.98,88.15,104.76,2023-07-18,Open weights,2026-12-11
-llama-2-70b,Llama 2 70B,meta,open_weights,open_weights_restricted,2023-11-29,Llama 2-70B,name,106.03,100.24,111.26,2023-07-18,Open weights,2026-12-11
-llama-2-7b,Llama-2-7b-hf,meta,open_weights,open_weights_restricted,2023-07-13,Llama 2-7B,name,84.07,72.06,94.5,2023-07-18,Open weights,2026-12-11
-llama-3-1-405b-instruct,Llama 3.1 405B Instruct,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3.1-405B,crosswalk,127.95,125.11,130.56,2024-07-23,Open weights,2026-12-11
-llama-3-1-70b-instruct,Llama 3.1-70B,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3.1-70B,crosswalk,124.78,121.68,127.57,2024-07-23,Open weights,2026-12-11
-llama-3-1-8b-instruct,Llama 3.1-8B,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3.1-8B,crosswalk,111.04,105.41,115.98,2024-07-23,Open weights,2026-12-11
-llama-3-3-70b-instruct,Llama 3.3 70B,meta,open_weights,open_weights_restricted,2024-12-06,Llama 3.3 70B,crosswalk,126.21,123.27,128.96,2024-12-06,Open weights,2026-12-11
-llama-3-70b-instruct,Llama 3 70B Instruct,meta,open_weights,open_weights_restricted,2024-04-18,Llama 3-70B,crosswalk,121.49,117.91,124.8,2024-04-18,Open weights,2026-12-11
-llama-3-8b-instruct,Llama 3-8B,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3-8B,crosswalk,109.29,103.69,114.13,2024-04-18,Open weights,2026-12-11
-llama-4-maverick,Llama 4 Maverick,meta,open_weights,open_weights_restricted,2025-04-05,Llama 4 Maverick,crosswalk,132.28,130.02,134.41,2025-04-06,Open weights,2026-12-11
-llama-4-scout,Llama 4 Scout,meta,open_weights,,2025-04-05,Llama 4 Scout,crosswalk,127.76,124.89,130.26,2025-04-05,Open weights,2026-12-11
-minimax-m3,MiniMax-M3,minimax,open_weights,open_weights_restricted,2026-06-01,MiniMax-M3,crosswalk,148.87,146.87,150.93,2026-06-01,Open weights,2026-12-11
-mistral-large,Mistral Large,mistral,api_only,proprietary,2024-02-26,Mistral Large,crosswalk,120.13,116.18,123.68,2024-02-26,Closed weights,2026-12-11
-mistral-large-4,Mistral Large 4,mistral,api_only,,,Mistral Large 4,crosswalk,154.93,152.52,157.54,2026-10-29,Open weights,2026-12-11
-mistral-medium-3,Mistral Medium 3,mistral,api_only,proprietary,2025-05-07,Mistral Medium 3,crosswalk,132.88,130.33,135.29,2025-05-07,Closed weights,2026-12-11
-mistral-medium-3-5,Mistral Medium 3.5,mistral,open_weights,,2026-04-28,Mistral Medium 3.5,crosswalk,140.22,137.29,143.02,2026-04-28,Open weights,2026-12-11
-mistral-nemo,Mistral NeMo,mistral,open_weights,osi_approved,2024-07-18,Mistral NeMo,crosswalk,114.01,109.03,118.42,2024-07-18,Open weights,2026-12-11
-mixtral-8x22b-instruct,Mixtral 8x22B,mistral,open_weights,osi_approved,2024-04-17,Mixtral 8x22B,crosswalk,118.83,114.7,122.64,2024-04-17,Open weights,2026-12-11
-mixtral-8x7b-instruct,Mixtral 8x7B Instruct,mistral,open_weights,osi_approved,,Mixtral 8x7B,crosswalk,113.31,108.37,117.67,2023-12-11,Open weights,2026-12-11
-muse-ember,muse-ember,meta,api_only,proprietary,2026-11-09,Muse Ember,crosswalk,158.27,156.15,160.64,2026-11-09,Closed weights,2026-12-11
-muse-ember-1-1,muse-ember-1.1,meta,api_only,proprietary,2026-12-08,Muse Ember 1.1,crosswalk,160.3,157.86,162.95,2026-12-08,Closed weights,2026-12-11
-muse-spark-1-1,Muse Spark 1.1,meta,api_only,proprietary,2026-04-08,Muse Spark 1.1,crosswalk,154.78,152.21,157.51,2026-07-09,Closed weights,2026-12-11
-muse-spark-1-2,Muse Spark 1.2,meta,api_only,proprietary,2026-08-05,Muse Spark 1.2,crosswalk,154.87,152.58,157.3,2026-08-05,Closed weights,2026-12-11
-muse-spark-1-3,muse-spark-1.3,meta,api_only,proprietary,2026-09-02,Muse Spark 1.3,crosswalk,158.33,156.36,160.54,2026-09-02,Closed weights,2026-12-11
-muse-spark-open,Muse Spark Open,meta,open_weights,open_weights_restricted,2026-10-15,Muse Spark Open,crosswalk,155.52,153.54,157.65,2026-10-15,Open weights,2026-12-11
-muse-wonder,muse-wonder,meta,api_only,proprietary,2026-10-12,Muse Wonder,crosswalk,161.59,159.49,164.11,2026-10-12,Closed weights,2026-12-11
-nemotron-3-ultra,Nemotron 3 Ultra,nvidia,open_weights,,2026-06-04,Nemotron 3 Ultra,crosswalk,147.33,145.34,149.32,2026-06-04,Open weights,2026-12-11
-o1-preview,o1-preview,openai,api_only,proprietary,,o1-preview,crosswalk,133.51,131.09,135.81,2024-09-12,Closed weights,2026-12-11
-o3-mini,o3-mini,openai,api_only,proprietary,2025-01-31,o3-mini,crosswalk,140.77,139.13,142.34,2025-01-31,Closed weights,2026-12-11
-o3-pro,o3-pro,openai,api_only,proprietary,2025-06-10,o3-pro,crosswalk,147.41,145.55,149.26,2025-06-10,Closed weights,2026-12-11
-o4-mini,o4-mini,openai,api_only,proprietary,2025-04-16,o4-mini,crosswalk,145.3,143.77,146.82,2025-04-16,Closed weights,2026-12-11
-openai-o1,o1,openai,api_only,proprietary,2024-12-05,o1,crosswalk,141.23,139.57,142.81,2024-12-17,Closed weights,2026-12-11
-openai-o3,o3,openai,api_only,proprietary,2025-04-16,o3,crosswalk,147.03,145.59,148.49,2025-04-16,Closed weights,2026-12-11
-phi-1-5,phi-1_5,microsoft,open_weights,osi_approved,2023-09-10,Phi-1.5,name,69.47,52.27,83.8,2023-09-11,Open weights,2026-12-11
-phi-2,phi-2,microsoft,open_weights,osi_approved,2023-12-13,Phi-2,name,96.82,87.62,104.78,2023-12-12,Open weights,2026-12-11
-phi-4,Phi-4,microsoft,open_weights,osi_approved,2024-12-12,Phi-4,crosswalk,129.3,126.33,132.04,2024-12-12,Open weights,2026-12-11
-qwen2-5-72b-instruct,Qwen2.5 72B Instruct,alibaba,open_weights,open_weights_restricted,2024-09-19,Qwen2.5-72B,crosswalk,127.3,124.52,129.8,2024-09-19,Open weights,2026-12-11
-qwen2-5-coder-7b-instruct,Qwen2.5-Coder (7B),alibaba,open_weights,osi_approved,2024-09-17,Qwen2.5-Coder (7B),crosswalk,107.84,98.36,116.11,2024-09-18,Open weights,2026-12-11
-qwen3-14b,Qwen3-14B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-14B,crosswalk,136.22,133.53,138.74,2025-04-29,Open weights,2026-12-11
-qwen3-235b-a22b,Qwen3 235B-A22B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-235B-A22B,crosswalk,138.42,136.06,140.7,2025-04-28,Open weights,2026-12-11
-qwen3-30b-a3b,Qwen3-30B-A3B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-30B-A3B,crosswalk,134.36,131.71,136.94,2025-04-29,Open weights,2026-12-11
-qwen3-32b,Qwen3-32B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-32B,crosswalk,136.96,134.55,139.27,2025-04-29,Open weights,2026-12-11
-qwen3-5-35b-a3b,Qwen3.5-35B-A3B,alibaba,open_weights,osi_approved,2026-02-23,Qwen3.5-35B-A3B,crosswalk,144.02,141.5,146.55,2026-02-24,Open weights,2026-12-11
-qwen3-5-397b-a17b,Qwen3.5 397B-A17B,alibaba,open_weights,,2026-02-15,Qwen3.5 397B-A17B,crosswalk,147.93,145.89,150.02,2026-02-13,Open weights,2026-12-11
-qwen3-5-9b,Qwen3.5-9B,alibaba,open_weights,osi_approved,2026-02-23,Qwen3.5-9B,crosswalk,139.58,137.4,141.68,2026-02-24,Open weights,2026-12-11
-qwen3-6-27b,Qwen3.6 27B,alibaba,open_weights,osi_approved,2026-04-22,Qwen3.6 27B,crosswalk,146.83,144.73,148.88,2026-04-22,Open weights,2026-12-11
-qwen3-6-35b-a3b,Qwen3.6-35B-A3B,alibaba,open_weights,osi_approved,2026-04-17,Qwen 3.6 35B-A3B,crosswalk,144.21,142.3,146.07,2026-04-14,Open weights,2026-12-11
-qwen3-6-plus,qwen3.6-plus,alibaba,api_only,proprietary,2026-04-02,Qwen 3.6 Plus,crosswalk,148.93,146.95,150.98,2026-03-31,Closed weights,2026-12-11
-qwen3-7-max,Qwen3.7-Max,alibaba,api_only,proprietary,2026-05-21,Qwen3.7-Max,crosswalk,154.44,152.53,156.41,2026-05-19,Closed weights,2026-12-11
-qwen3-7-plus,qwen3.7-plus,alibaba,api_only,proprietary,2026-06-02,Qwen3.7-Plus,crosswalk,147.99,146.02,150.08,2026-06-02,Closed weights,2026-12-11
-qwen3-8-27b,qwen3.8-27b,alibaba,open_weights,osi_approved,2026-08-14,Qwen 3.8 27B,crosswalk,151.34,149.62,153.15,2026-08-14,Open weights,2026-12-11
-qwen3-8-max,qwen3.8-max,alibaba,api_only,proprietary,2026-08-03,Qwen 3.8 Max,crosswalk,157.43,155.48,159.64,2026-08-02,Closed weights,2026-12-11
-qwen3-8b,Qwen3-8B,alibaba,open_weights,osi_approved,2025-04-29,Qwen3-8B,crosswalk,132.32,129.35,135.06,2025-04-28,Open weights,2026-12-11
-qwen3-max,Qwen3-Max,alibaba,api_only,proprietary,2025-09-23,Qwen3-Max,crosswalk,142.46,140.44,144.43,2025-09-24,Closed weights,2026-12-11
-qwen4-35b-a3b,qwen4-35b-a3b,alibaba,open_weights,,2026-12-04,Qwen4-35B-A3B,crosswalk,151.26,149.34,153.3,2026-12-04,Other,2026-12-11
-qwen4-max,qwen4-max,alibaba,api_only,proprietary,2026-11-16,Qwen4-Max,crosswalk,159.81,157.73,162.27,2026-11-16,Closed weights,2026-12-11
-qwq-32b,QwQ-32B,alibaba,open_weights,,2025-03-05,QwQ-32B,crosswalk,136.58,133.87,139.17,2025-03-05,Open weights,2026-12-11
-yi-6b,Yi-6B,01ai,open_weights,osi_approved,2023-11-01,Yi 6B,name,94.83,84.58,103.26,2023-11-22,Open weights,2026-12-11
-yi-9b,Yi-9B,01ai,open_weights,osi_approved,2024-03-01,Yi-9B,name,102.62,91.6,112.3,2024-03-01,Other,2026-12-11
+beam-1-0,Beam 1.0,reflection,open_weights,,2026-10-05,Beam 1.0,crosswalk,151.13,149.11,153.23,2026-10-05,Open weights,2026-12-16
+claude-2,Claude 2,anthropic,api_only,proprietary,2023-07-11,Claude 2,name,117.43,113.26,121.26,2023-07-11,Closed weights,2026-12-16
+claude-3-5-haiku,Claude 3.5 Haiku,anthropic,api_only,proprietary,2024-10-22,Claude 3.5 Haiku,crosswalk,124.81,121.74,127.63,2024-10-22,Closed weights,2026-12-16
+claude-3-5-sonnet,Claude 3.5 Sonnet,anthropic,api_only,proprietary,2024-06-20,Claude 3.5 Sonnet,crosswalk,130.0,,,2024-06-20,Closed weights,2026-12-16
+claude-3-7-sonnet,Claude 3.7 Sonnet,anthropic,api_only,proprietary,2025-02-19,Claude 3.7 Sonnet,crosswalk,141.04,139.47,142.51,2025-02-24,Closed weights,2026-12-16
+claude-3-haiku,Claude 3 Haiku,anthropic,api_only,proprietary,2024-03-13,Claude 3 Haiku,crosswalk,117.99,114.1,121.49,2024-03-07,Closed weights,2026-12-16
+claude-3-opus,Claude 3 Opus,anthropic,api_only,proprietary,2024-03-04,Claude 3 Opus,crosswalk,125.69,122.73,128.39,2024-02-29,Closed weights,2026-12-16
+claude-3-sonnet,Claude 3 Sonnet,anthropic,api_only,proprietary,2024-03-04,Claude 3 Sonnet,crosswalk,119.89,116.07,123.35,2024-02-29,Closed weights,2026-12-16
+claude-fable-5,Claude Fable 5,anthropic,api_only,proprietary,2026-06-07,Claude Fable 5,crosswalk,163.7,161.42,166.17,2026-06-09,Closed weights,2026-12-16
+claude-fable-5-1,claude-fable-5-1,anthropic,api_only,proprietary,2026-09-01,Claude Fable 5.1,crosswalk,166.3,163.83,169.09,2026-09-01,Closed weights,2026-12-16
+claude-fable-5-2,Claude Fable 5.2,anthropic,api_only,,2026-11-09,Claude Fable 5.2,crosswalk,172.26,169.14,175.77,2026-11-09,Closed weights,2026-12-16
+claude-haiku-4-5,Claude Haiku 4.5,anthropic,api_only,proprietary,2025-10-15,Claude Haiku 4.5,crosswalk,142.04,140.38,143.62,2025-10-15,Closed weights,2026-12-16
+claude-haiku-5-5,anthropic.claude-haiku-5-5,anthropic,api_only,proprietary,2026-10-07,Claude Haiku 5.5,crosswalk,160.01,157.98,162.21,2026-10-07,Closed weights,2026-12-16
+claude-opus-4,Claude Opus 4,anthropic,api_only,proprietary,2025-05-22,Claude Opus 4,crosswalk,142.78,141.26,144.25,2025-05-22,Closed weights,2026-12-16
+claude-opus-4-1,Claude Opus 4.1,anthropic,api_only,proprietary,2025-08-05,Claude Opus 4.1,crosswalk,144.66,142.88,146.37,2025-08-05,Closed weights,2026-12-16
+claude-opus-4-5,Claude Opus 4.5,anthropic,api_only,proprietary,2025-11-24,Claude Opus 4.5,crosswalk,151.69,150.17,153.31,2025-11-24,Closed weights,2026-12-16
+claude-opus-4-6,Claude Opus 4.6,anthropic,api_only,proprietary,2026-02-04,Claude Opus 4.6,crosswalk,156.13,154.44,157.92,2026-02-05,Closed weights,2026-12-16
+claude-opus-4-7,Claude Opus 4.7,anthropic,api_only,proprietary,2026-04-14,Claude Opus 4.7,crosswalk,157.28,155.49,159.19,2026-04-16,Closed weights,2026-12-16
+claude-opus-4-8,Claude Opus 4.8,anthropic,api_only,proprietary,2026-05-28,Claude Opus 4.8,crosswalk,159.63,157.64,161.78,2026-05-28,Closed weights,2026-12-16
+claude-opus-5,Claude Opus 5,anthropic,api_only,proprietary,2026-07-24,Claude Opus 5,crosswalk,164.1,161.8,166.69,2026-07-24,Closed weights,2026-12-16
+claude-opus-5-5,claude-opus-5-5,anthropic,api_only,proprietary,2026-09-22,Claude Opus 5.5,crosswalk,167.79,165.12,170.78,2026-09-22,Closed weights,2026-12-16
+claude-sonnet-4,Claude Sonnet 4,anthropic,api_only,proprietary,2025-05-22,Claude Sonnet 4,crosswalk,141.85,140.34,143.29,2025-05-22,Closed weights,2026-12-16
+claude-sonnet-4-5,Claude Sonnet 4.5,anthropic,api_only,proprietary,2025-09-29,Claude Sonnet 4.5,crosswalk,147.54,146.11,148.95,2025-09-29,Closed weights,2026-12-16
+claude-sonnet-4-6,Claude Sonnet 4.6,anthropic,api_only,proprietary,2026-02-17,Claude Sonnet 4.6,crosswalk,152.75,151.11,154.46,2026-02-17,Closed weights,2026-12-16
+claude-sonnet-5,Claude Sonnet 5,anthropic,api_only,proprietary,2026-06-30,Claude Sonnet 5,crosswalk,156.74,154.83,158.78,2026-06-30,Closed weights,2026-12-16
+claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api_only,proprietary,2026-09-28,Claude Sonnet 5.5,crosswalk,165.82,163.34,168.66,2026-09-28,Closed weights,2026-12-16
+deepseek-coder-v2-lite-base,DeepSeek-Coder-V2-Lite-Base,deepseek,open_weights,,2024-06-14,DeepSeek-Coder-V2-Lite-Base,name,100.3,90.04,109.0,2024-06-13,Other,2026-12-16
+deepseek-r1,DeepSeek-R1,deepseek,open_weights,osi_approved,2025-01-20,DeepSeek-R1,crosswalk,138.61,136.77,140.34,2025-01-20,Open weights,2026-12-16
+deepseek-v3,DeepSeek-V3,deepseek,open_weights,open_weights_restricted,2024-12-26,DeepSeek-V3,crosswalk,131.68,129.15,134.01,2024-12-26,Open weights,2026-12-16
+deepseek-v3-1,DeepSeek-V3.1,deepseek,open_weights,osi_approved,2025-08-21,DeepSeek-V3.1,crosswalk,140.88,137.66,143.97,2025-08-21,Open weights,2026-12-16
+deepseek-v3-2,DeepSeek-V3.2,deepseek,open_weights,osi_approved,2025-12-01,DeepSeek-V3.2,crosswalk,146.24,144.76,147.71,2025-12-01,Open weights,2026-12-16
+deepseek-v3-2-exp,DeepSeek-V3.2-Exp,deepseek,open_weights,osi_approved,2025-09-29,DeepSeek-V3.2-Exp,crosswalk,144.43,142.14,146.68,2025-09-29,Open weights,2026-12-16
+deepseek-v4-1-flash,deepseek-v4.1-flash,deepseek,open_weights,osi_approved,2026-10-17,DeepSeek V4.1 Flash,crosswalk,156.84,155.01,158.79,2026-09-09,Open weights,2026-12-16
+deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017,deepseek,open_weights,osi_approved,2026-10-17,DeepSeek V4.1 Flash 1017,crosswalk,158.81,156.71,161.05,2026-10-17,Open weights,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash 0731,deepseek,open_weights,osi_approved,2026-07-31,DeepSeek-V4-Flash,name,146.84,143.54,150.2,2026-04-24,Open weights,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,open_weights,osi_approved,2026-07-31,DeepSeek V4 Flash 0731,crosswalk,154.31,152.54,156.25,2026-07-31,Open weights,2026-12-16
+deepseek-v4-pro,DeepSeek-V4-Pro,deepseek,open_weights,osi_approved,2026-08-13,DeepSeek V4 Pro 0813,crosswalk,155.83,154.06,157.76,2026-08-13,Open weights,2026-12-16
+deepseek-v4-pro,DeepSeek-V4-Pro,deepseek,open_weights,osi_approved,2026-08-13,DeepSeek-V4-Pro,crosswalk,150.2,148.59,151.94,2026-04-24,Open weights,2026-12-16
+doubao-seed-1-8,Doubao Seed 1.8,bytedance,api_only,proprietary,2025-12-28,Doubao Seed 1.8,crosswalk,145.69,142.87,148.88,2025-12-18,Closed weights,2026-12-16
+falcon-40b,falcon-40b,tii,open_weights,osi_approved,2023-05-24,Falcon-40B,name,91.76,81.64,100.25,2023-05-25,Open weights,2026-12-16
+falcon-7b,falcon-7b,tii,open_weights,osi_approved,2023-04-24,Falcon-7B,name,74.87,60.9,86.61,2023-04-24,Open weights,2026-12-16
+gemini-3-1-flash-lite,Gemini 3.1 Flash-Lite,google,api_only,proprietary,2026-05-07,Gemini 3.1 Flash-Lite,crosswalk,144.63,142.7,146.56,2026-03-03,Closed weights,2026-12-16
+gemini-3-1-pro,Gemini 3.1 Pro,google,api_only,proprietary,2026-02-19,Gemini 3.1 Pro,crosswalk,156.0,154.36,157.8,2026-02-19,Closed weights,2026-12-16
+gemini-3-5-flash,Gemini 3.5 Flash,google,api_only,proprietary,2026-05-19,Gemini 3.5 Flash,crosswalk,155.29,153.51,157.19,2026-05-19,Closed weights,2026-12-16
+gemini-3-5-flash-lite,Gemini 3.5 Flash-Lite,google,api_only,proprietary,2026-07-21,Gemini 3.5 Flash-Lite,crosswalk,145.5,143.93,147.08,2026-07-21,Closed weights,2026-12-16
+gemini-3-6-flash,Gemini 3.6 Flash,google,api_only,proprietary,2026-07-21,Gemini 3.6 Flash,crosswalk,155.09,153.31,156.98,2026-07-21,Closed weights,2026-12-16
+gemini-3-7-flash,Gemini 3.7 Flash,google,api_only,proprietary,2026-08-13,Gemini 3.7 Flash,crosswalk,158.1,156.21,160.17,2026-08-13,Closed weights,2026-12-16
+gemini-3-8-flash,Gemini 3.8 Flash,google,api_only,proprietary,2026-09-02,Gemini 3.8 Flash,crosswalk,158.56,156.7,160.63,2026-09-02,Closed weights,2026-12-16
+gemini-3-flash,Gemini 3 Flash,google,api_only,proprietary,2025-12-17,Gemini 3 Flash,crosswalk,152.27,150.77,153.85,2025-12-17,Closed weights,2026-12-16
+gemini-3-pro,Gemini 3 Pro,google,api_only,proprietary,2025-11-18,Gemini 3 Pro,crosswalk,152.93,151.39,154.55,2025-11-18,Closed weights,2026-12-16
+gemini-4-argon,Gemini 4 Argon,google,api_only,proprietary,2026-10-13,Gemini 4 Argon,crosswalk,165.78,163.34,168.55,2026-10-13,Closed weights,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,google,api_only,proprietary,2026-11-10,Gemini 4 Carbon,crosswalk,168.29,165.53,171.41,2026-11-10,Closed weights,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,google,api_only,proprietary,2026-11-12,Gemini 4 Hydrogen,crosswalk,165.92,163.3,168.8,2026-11-12,Closed weights,2026-12-16
+gemini-4-neon,gemini-4-neon,google,api_only,proprietary,2026-11-18,Gemini 4 Neon,crosswalk,170.44,167.4,173.75,2026-11-18,Closed weights,2026-12-16
+gemma-2-27b-it,Gemma 2 27B,google,open_weights,open_weights_restricted,2024-07-13,Gemma 2 27B,crosswalk,118.85,114.9,122.46,2024-06-24,Open weights,2026-12-16
+gemma-2-9b-it,gemma-2-9b-it,google,open_weights,open_weights_restricted,2024-06-24,Gemma 2 9B,crosswalk,112.57,107.16,117.34,2024-06-24,Open weights,2026-12-16
+gemma-3-27b-it,Gemma 3 27B,google,open_weights,open_weights_restricted,2025-03-12,Gemma 3 27B,crosswalk,127.76,124.87,130.39,2025-03-12,Open weights,2026-12-16
+gemma-4-26b-a4b-it,Gemma 4 26B A4B,google,open_weights,osi_approved,2026-04-02,Gemma 4 26B A4B,crosswalk,141.78,139.6,144.06,2026-04-02,Open weights,2026-12-16
+gemma-4-31b-it,Gemma 4 31B,google,open_weights,osi_approved,2026-04-02,Gemma 4 31B IT,crosswalk,145.48,143.54,147.41,2026-04-02,Open weights,2026-12-16
+glm-4-7,GLM-4.7,zhipu,open_weights,osi_approved,2025-12-22,GLM-4.7,crosswalk,143.39,141.54,145.26,2025-12-22,Open weights,2026-12-16
+glm-5,GLM-5,zhipu,open_weights,osi_approved,2026-02-12,GLM-5,crosswalk,146.47,144.97,147.99,2026-02-11,Open weights,2026-12-16
+glm-5-1,GLM-5.1,zhipu,open_weights,osi_approved,2026-04-07,GLM-5.1,crosswalk,150.66,148.7,152.73,2026-04-07,Open weights,2026-12-16
+glm-5-2,GLM-5.2,zhipu,open_weights,osi_approved,2026-06-16,GLM-5.2,crosswalk,153.09,151.52,154.85,2026-06-16,Open weights,2026-12-16
+glm-5-3,GLM-5.3,zhipu,open_weights,open_weights_restricted,2026-08-14,GLM-5.3,crosswalk,156.94,155.05,159.0,2026-08-14,Open weights,2026-12-16
+glm-5-3-flash,z-ai-glm-5-3-flash,zhipu,open_weights,osi_approved,2026-08-26,GLM-5.3-Flash,crosswalk,153.66,152.03,155.41,2026-08-20,Open weights,2026-12-16
+glm-5-4,GLM-5.4,zhipu,api_only,proprietary,2026-11-23,GLM-5.4,crosswalk,156.68,154.59,158.96,2026-11-23,Closed weights,2026-12-16
+gpt-4-1,GPT-4.1,openai,api_only,proprietary,2025-04-14,GPT-4.1,crosswalk,136.21,134.34,138.02,2025-04-14,Closed weights,2026-12-16
+gpt-4-1-mini,GPT-4.1 mini,openai,api_only,proprietary,2025-04-14,GPT-4.1 mini,crosswalk,134.43,132.33,136.31,2025-04-14,Closed weights,2026-12-16
+gpt-4-1-nano,GPT-4.1 nano,openai,api_only,proprietary,2025-04-14,GPT-4.1 nano,crosswalk,127.08,124.22,129.7,2025-04-14,Closed weights,2026-12-16
+gpt-4-5,GPT-4.5,openai,api_only,proprietary,2025-02-27,GPT-4.5,name,136.5,134.47,138.44,2025-02-27,Closed weights,2026-12-16
+gpt-4o-mini,GPT-4o mini,openai,api_only,proprietary,2024-07-18,GPT-4o mini,crosswalk,124.0,120.91,126.75,2024-07-18,Closed weights,2026-12-16
+gpt-5,GPT-5,openai,api_only,proprietary,2025-08-07,GPT-5,crosswalk,150.0,,,2025-08-07,Closed weights,2026-12-16
+gpt-5-1,GPT-5.1,openai,api_only,proprietary,2025-11-12,GPT-5.1,crosswalk,150.92,149.39,152.49,2025-11-13,Closed weights,2026-12-16
+gpt-5-2,GPT-5.2,openai,api_only,proprietary,2025-12-11,GPT-5.2,crosswalk,154.48,152.94,156.17,2025-12-11,Closed weights,2026-12-16
+gpt-5-2-pro,GPT-5.2 Pro,openai,api_only,proprietary,2025-12-11,GPT-5.2 Pro,crosswalk,157.28,155.07,159.7,2025-12-11,Closed weights,2026-12-16
+gpt-5-4,GPT-5.4,openai,api_only,proprietary,2026-03-05,GPT-5.4,crosswalk,157.67,155.94,159.6,2026-03-05,Closed weights,2026-12-16
+gpt-5-4-mini,GPT-5.4 Mini,openai,api_only,proprietary,2026-03-17,GPT-5.4 Mini,crosswalk,149.44,147.83,151.12,2026-03-17,Closed weights,2026-12-16
+gpt-5-4-nano,GPT-5.4 Nano,openai,api_only,proprietary,2026-03-17,GPT-5.4 Nano,crosswalk,146.55,144.98,148.16,2026-03-17,Closed weights,2026-12-16
+gpt-5-4-pro,GPT-5.4 Pro,openai,api_only,proprietary,2026-03-05,GPT-5.4 Pro,crosswalk,160.15,157.79,162.81,2026-03-05,Closed weights,2026-12-16
+gpt-5-5,GPT-5.5,openai,api_only,proprietary,2026-04-23,GPT-5.5,crosswalk,159.89,158.04,162.01,2026-04-23,Closed weights,2026-12-16
+gpt-5-5-pro,GPT-5.5 Pro,openai,api_only,proprietary,2026-04-23,GPT-5.5 Pro,crosswalk,162.56,159.95,165.43,2026-04-23,Closed weights,2026-12-16
+gpt-5-6-luna,GPT-5.6 Luna,openai,api_only,proprietary,2026-07-09,GPT-5.6 Luna,crosswalk,156.75,155.0,158.64,2026-07-09,Closed weights,2026-12-16
+gpt-5-6-sol,GPT-5.6 Sol,openai,api_only,proprietary,2026-07-09,GPT-5.6 Sol,crosswalk,162.76,160.6,165.19,2026-07-09,Closed weights,2026-12-16
+gpt-5-6-terra,GPT-5.6 Terra,openai,api_only,proprietary,2026-07-09,GPT-5.6 Terra,crosswalk,160.59,158.51,162.9,2026-07-09,Closed weights,2026-12-16
+gpt-5-mini,GPT-5 mini,openai,api_only,proprietary,2025-08-07,GPT-5 mini,crosswalk,146.14,144.59,147.64,2025-08-07,Closed weights,2026-12-16
+gpt-5-nano,GPT-5 nano,openai,api_only,proprietary,2025-08-07,GPT-5 nano,crosswalk,139.33,137.48,141.05,2025-08-07,Closed weights,2026-12-16
+gpt-5-pro,GPT-5 Pro,openai,api_only,proprietary,2025-10-06,GPT-5 Pro,crosswalk,151.38,149.47,153.4,2025-10-07,Closed weights,2026-12-16
+gpt-6-1-sol,GPT-6.1 Sol,openai,api_only,proprietary,2026-09-29,GPT-6.1 Sol,crosswalk,167.89,165.24,170.91,2026-09-29,Closed weights,2026-12-16
+gpt-6-1-terra,GPT-6.1 Terra,openai,api_only,proprietary,2026-10-26,GPT-6.1 Terra,crosswalk,166.65,164.06,169.57,2026-10-26,Closed weights,2026-12-16
+gpt-6-2-astra,GPT-6.2 Astra,openai,api_only,proprietary,2026-11-17,GPT-6.2 Astra,crosswalk,170.58,167.57,173.95,2026-11-17,Closed weights,2026-12-16
+gpt-6-2-sol,GPT-6.2 Sol,openai,api_only,proprietary,2026-11-17,GPT-6.2 Sol,crosswalk,167.49,164.71,170.53,2026-11-17,Closed weights,2026-12-16
+gpt-6-3-astra,GPT-6.3 Astra,openai,api_only,proprietary,2026-12-11,GPT-6.3 Astra,crosswalk,174.91,170.94,179.3,2026-12-11,Closed weights,2026-12-16
+gpt-6-astra,GPT-6 Astra,openai,api_only,proprietary,2026-09-04,GPT-6 Astra,crosswalk,168.35,165.68,171.36,2026-09-03,Closed weights,2026-12-16
+gpt-6-luna,gpt-6-luna,openai,api_only,proprietary,2026-09-22,GPT-6 Luna,crosswalk,156.63,154.85,158.5,2026-09-22,Closed weights,2026-12-16
+gpt-6-sol,gpt-6-sol,openai,api_only,proprietary,2026-09-22,GPT-6 Sol,crosswalk,163.44,161.14,165.98,2026-09-22,Closed weights,2026-12-16
+gpt-oss-120b,gpt-oss-120b,openai,open_weights,osi_approved,2025-08-05,gpt-oss-120b,crosswalk,140.27,138.44,142.04,2025-08-05,Open weights,2026-12-16
+gpt-oss-20b,gpt-oss-20b,openai,open_weights,osi_approved,2025-08-05,gpt-oss-20b,crosswalk,135.11,132.6,137.43,2025-08-05,Open weights,2026-12-16
+grok-3,Grok 3,xai,api_only,proprietary,2025-02-19,Grok 3,crosswalk,137.64,135.74,139.36,2025-04-09,Closed weights,2026-12-16
+grok-3-mini,Grok-3 mini,xai,api_only,proprietary,,Grok-3 mini,crosswalk,139.98,138.17,141.7,2025-06-24,Closed weights,2026-12-16
+grok-4,Grok 4,xai,api_only,proprietary,,Grok 4,crosswalk,146.9,145.39,148.4,2025-07-09,Closed weights,2026-12-16
+grok-4-20,Grok 4.20,xai,api_only,proprietary,2026-03-31,Grok 4.20,crosswalk,152.18,150.54,153.92,2026-02-17,Closed weights,2026-12-16
+grok-4-5,Grok 4.5,xai,api_only,proprietary,2026-07-08,Grok 4.5,crosswalk,154.85,153.18,156.64,2026-07-08,Closed weights,2026-12-16
+grok-4-6,Grok 4.6,xai,api_only,proprietary,2026-08-12,Grok 4.6,crosswalk,157.68,155.84,159.72,2026-08-12,Closed weights,2026-12-16
+grok-4-7,Grok 4.7,xai,api_only,proprietary,2026-09-21,Grok 4.7,crosswalk,156.4,154.57,158.31,2026-09-21,Closed weights,2026-12-16
+grok-4-fast,Grok 4 Fast,xai,api_only,proprietary,2025-09-20,Grok 4 Fast,crosswalk,144.29,142.14,146.33,2025-09-19,Closed weights,2026-12-16
+inkling,Inkling,thinking-machines,open_weights,osi_approved,2026-07-15,Inkling,crosswalk,148.46,146.96,149.98,2026-07-15,Open weights,2026-12-16
+inkling-2-mini,inkling-2-mini,thinking-machines,open_weights,osi_approved,2026-11-20,Inkling 2 Mini,crosswalk,151.55,149.77,153.38,2026-11-20,Open weights,2026-12-16
+inkling-2-small,inkling-2-small:free,thinking-machines,open_weights,osi_approved,2026-11-05,Inkling 2 Small,crosswalk,158.84,156.42,161.44,2026-11-05,Open weights,2026-12-16
+inkling-small,Inkling-Small,thinking-machines,open_weights,osi_approved,2026-07-30,Inkling-Small,crosswalk,150.75,149.12,152.41,2026-07-15,Open weights,2026-12-16
+intellect-1,INTELLECT-1,prime-intellect,open_weights,osi_approved,2024-11-28,INTELLECT-1,name,84.63,72.58,94.89,2024-11-29,Other,2026-12-16
+internlm-20b,internlm-20b,shanghai-ai-lab,open_weights,osi_approved,2023-09-18,internlm-20b,name,99.63,90.39,108.1,2023-09-18,Other,2026-12-16
+internlm-7b,internlm-7b,shanghai-ai-lab,open_weights,,2023-07-06,internlm-7b,name,85.9,74.53,95.79,2023-07-05,Other,2026-12-16
+kimi-k2-5,Kimi K2.5,moonshot,open_weights,,2026-01-27,Kimi K2.5,crosswalk,148.79,147.25,150.33,2026-01-27,Open weights,2026-12-16
+kimi-k2-6,Kimi K2.6,moonshot,open_weights,,2026-04-20,Kimi K2.6,crosswalk,151.84,150.16,153.56,2026-04-20,Open weights,2026-12-16
+kimi-k2-7-code,Kimi K2.7 Code,moonshot,open_weights,,2026-06-12,Kimi K2.7 Code,crosswalk,151.18,149.26,153.19,2026-06-12,Open weights,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,moonshot,open_weights,,2025-11-06,Kimi K2 Thinking,crosswalk,145.53,143.67,147.38,2025-11-06,Open weights,2026-12-16
+kimi-k3,Kimi K3,moonshot,open_weights,open_weights_restricted,2026-07-16,Kimi K3,crosswalk,158.35,156.52,160.42,2026-07-16,Open weights,2026-12-16
+kimi-k3-1-pro,Kimi K3.1 Pro,moonshot,open_weights,,2026-10-23,Kimi K3.1 Pro,crosswalk,160.82,158.67,163.13,2026-10-23,Open weights,2026-12-16
+llama-2-13b,Llama-2-13b-hf,meta,open_weights,open_weights_restricted,2023-07-13,Llama 2-13B,name,97.32,88.91,104.65,2023-07-18,Open weights,2026-12-16
+llama-2-70b,Llama 2 70B,meta,open_weights,open_weights_restricted,2023-11-29,Llama 2-70B,name,106.19,100.57,111.25,2023-07-18,Open weights,2026-12-16
+llama-2-7b,Llama-2-7b-hf,meta,open_weights,open_weights_restricted,2023-07-13,Llama 2-7B,name,84.61,73.26,94.35,2023-07-18,Open weights,2026-12-16
+llama-3-1-405b-instruct,Llama 3.1 405B Instruct,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3.1-405B,crosswalk,127.97,125.28,130.53,2024-07-23,Open weights,2026-12-16
+llama-3-1-70b-instruct,Llama 3.1-70B,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3.1-70B,crosswalk,124.8,121.79,127.56,2024-07-23,Open weights,2026-12-16
+llama-3-1-8b-instruct,Llama 3.1-8B,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3.1-8B,crosswalk,111.06,105.7,115.77,2024-07-23,Open weights,2026-12-16
+llama-3-3-70b-instruct,Llama 3.3 70B,meta,open_weights,open_weights_restricted,2024-12-06,Llama 3.3 70B,crosswalk,126.27,123.33,128.9,2024-12-06,Open weights,2026-12-16
+llama-3-70b-instruct,Llama 3 70B Instruct,meta,open_weights,open_weights_restricted,2024-04-18,Llama 3-70B,crosswalk,121.55,117.95,124.85,2024-04-18,Open weights,2026-12-16
+llama-3-8b-instruct,Llama 3-8B,meta,open_weights,open_weights_restricted,2024-07-23,Llama 3-8B,crosswalk,109.42,104.24,114.1,2024-04-18,Open weights,2026-12-16
+llama-4-maverick,Llama 4 Maverick,meta,open_weights,open_weights_restricted,2025-04-05,Llama 4 Maverick,crosswalk,132.32,130.02,134.43,2025-04-06,Open weights,2026-12-16
+llama-4-scout,Llama 4 Scout,meta,open_weights,,2025-04-05,Llama 4 Scout,crosswalk,127.85,125.06,130.45,2025-04-05,Open weights,2026-12-16
+minimax-m3,MiniMax-M3,minimax,open_weights,open_weights_restricted,2026-06-01,MiniMax-M3,crosswalk,148.83,146.86,150.79,2026-06-01,Open weights,2026-12-16
+mistral-large,Mistral Large,mistral,api_only,proprietary,2024-02-26,Mistral Large,crosswalk,120.09,116.04,123.58,2024-02-26,Closed weights,2026-12-16
+mistral-large-4,Mistral Large 4,mistral,api_only,,,Mistral Large 4,crosswalk,154.9,152.6,157.29,2026-10-29,Open weights,2026-12-16
+mistral-medium-3,Mistral Medium 3,mistral,api_only,proprietary,2025-05-07,Mistral Medium 3,crosswalk,132.92,130.53,135.17,2025-05-07,Closed weights,2026-12-16
+mistral-medium-3-5,Mistral Medium 3.5,mistral,open_weights,,2026-04-28,Mistral Medium 3.5,crosswalk,140.23,137.38,142.91,2026-04-28,Open weights,2026-12-16
+mistral-nemo,Mistral NeMo,mistral,open_weights,osi_approved,2024-07-18,Mistral NeMo,crosswalk,114.05,109.29,118.3,2024-07-18,Open weights,2026-12-16
+mixtral-8x22b-instruct,Mixtral 8x22B,mistral,open_weights,osi_approved,2024-04-17,Mixtral 8x22B,crosswalk,118.87,114.72,122.55,2024-04-17,Open weights,2026-12-16
+mixtral-8x7b-instruct,Mixtral 8x7B Instruct,mistral,open_weights,osi_approved,,Mixtral 8x7B,crosswalk,113.44,108.8,117.62,2023-12-11,Open weights,2026-12-16
+muse-ember,muse-ember,meta,api_only,proprietary,2026-11-09,Muse Ember,crosswalk,158.21,156.15,160.44,2026-11-09,Closed weights,2026-12-16
+muse-ember-1-1,muse-ember-1.1,meta,api_only,proprietary,2026-12-08,Muse Ember 1.1,crosswalk,160.16,157.7,162.85,2026-12-08,Closed weights,2026-12-16
+muse-spark-1-1,Muse Spark 1.1,meta,api_only,proprietary,2026-04-08,Muse Spark 1.1,crosswalk,154.74,152.22,157.36,2026-07-09,Closed weights,2026-12-16
+muse-spark-1-2,Muse Spark 1.2,meta,api_only,proprietary,2026-08-05,Muse Spark 1.2,crosswalk,154.79,152.48,157.19,2026-08-05,Closed weights,2026-12-16
+muse-spark-1-3,muse-spark-1.3,meta,api_only,proprietary,2026-09-02,Muse Spark 1.3,crosswalk,158.26,156.34,160.37,2026-09-02,Closed weights,2026-12-16
+muse-spark-open,Muse Spark Open,meta,open_weights,open_weights_restricted,2026-10-15,Muse Spark Open,crosswalk,155.49,153.46,157.69,2026-10-15,Open weights,2026-12-16
+muse-wonder,muse-wonder,meta,api_only,proprietary,2026-10-12,Muse Wonder,crosswalk,161.51,159.42,163.83,2026-10-12,Closed weights,2026-12-16
+nemotron-3-ultra,Nemotron 3 Ultra,nvidia,open_weights,,2026-06-04,Nemotron 3 Ultra,crosswalk,147.29,145.34,149.26,2026-06-04,Open weights,2026-12-16
+o1-preview,o1-preview,openai,api_only,proprietary,,o1-preview,crosswalk,133.55,131.13,135.78,2024-09-12,Closed weights,2026-12-16
+o3-mini,o3-mini,openai,api_only,proprietary,2025-01-31,o3-mini,crosswalk,140.78,139.16,142.37,2025-01-31,Closed weights,2026-12-16
+o3-pro,o3-pro,openai,api_only,proprietary,2025-06-10,o3-pro,crosswalk,147.42,145.57,149.33,2025-06-10,Closed weights,2026-12-16
+o4-mini,o4-mini,openai,api_only,proprietary,2025-04-16,o4-mini,crosswalk,145.32,143.86,146.81,2025-04-16,Closed weights,2026-12-16
+openai-o1,o1,openai,api_only,proprietary,2024-12-05,o1,crosswalk,141.24,139.58,142.81,2024-12-17,Closed weights,2026-12-16
+openai-o3,o3,openai,api_only,proprietary,2025-04-16,o3,crosswalk,147.05,145.62,148.49,2025-04-16,Closed weights,2026-12-16
+phi-1-5,phi-1_5,microsoft,open_weights,osi_approved,2023-09-10,Phi-1.5,name,70.2,53.73,84.39,2023-09-11,Open weights,2026-12-16
+phi-2,phi-2,microsoft,open_weights,osi_approved,2023-12-13,Phi-2,name,97.15,87.95,104.99,2023-12-12,Open weights,2026-12-16
+phi-4,Phi-4,microsoft,open_weights,osi_approved,2024-12-12,Phi-4,crosswalk,129.35,126.48,132.06,2024-12-12,Open weights,2026-12-16
+qwen2-5-72b-instruct,Qwen2.5 72B Instruct,alibaba,open_weights,open_weights_restricted,2024-09-19,Qwen2.5-72B,crosswalk,127.34,124.61,129.85,2024-09-19,Open weights,2026-12-16
+qwen2-5-coder-7b-instruct,Qwen2.5-Coder (7B),alibaba,open_weights,osi_approved,2024-09-17,Qwen2.5-Coder (7B),crosswalk,108.05,99.09,116.56,2024-09-18,Open weights,2026-12-16
+qwen3-14b,Qwen3-14B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-14B,crosswalk,136.29,133.63,138.76,2025-04-29,Open weights,2026-12-16
+qwen3-235b-a22b,Qwen3 235B-A22B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-235B-A22B,crosswalk,138.44,136.17,140.7,2025-04-28,Open weights,2026-12-16
+qwen3-30b-a3b,Qwen3-30B-A3B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-30B-A3B,crosswalk,134.39,131.8,136.89,2025-04-29,Open weights,2026-12-16
+qwen3-32b,Qwen3-32B,alibaba,open_weights,osi_approved,2025-04-28,Qwen3-32B,crosswalk,137.0,134.59,139.28,2025-04-29,Open weights,2026-12-16
+qwen3-5-35b-a3b,Qwen3.5-35B-A3B,alibaba,open_weights,osi_approved,2026-02-23,Qwen3.5-35B-A3B,crosswalk,144.07,141.61,146.58,2026-02-24,Open weights,2026-12-16
+qwen3-5-397b-a17b,Qwen3.5 397B-A17B,alibaba,open_weights,,2026-02-15,Qwen3.5 397B-A17B,crosswalk,147.89,145.85,149.97,2026-02-13,Open weights,2026-12-16
+qwen3-5-9b,Qwen3.5-9B,alibaba,open_weights,osi_approved,2026-02-23,Qwen3.5-9B,crosswalk,139.64,137.49,141.78,2026-02-24,Open weights,2026-12-16
+qwen3-6-27b,Qwen3.6 27B,alibaba,open_weights,osi_approved,2026-04-22,Qwen3.6 27B,crosswalk,146.86,144.88,148.87,2026-04-22,Open weights,2026-12-16
+qwen3-6-35b-a3b,Qwen3.6-35B-A3B,alibaba,open_weights,osi_approved,2026-04-17,Qwen 3.6 35B-A3B,crosswalk,144.22,142.38,146.02,2026-04-14,Open weights,2026-12-16
+qwen3-6-plus,qwen3.6-plus,alibaba,api_only,proprietary,2026-04-02,Qwen 3.6 Plus,crosswalk,148.91,146.98,150.84,2026-03-31,Closed weights,2026-12-16
+qwen3-7-max,Qwen3.7-Max,alibaba,api_only,proprietary,2026-05-21,Qwen3.7-Max,crosswalk,154.4,152.55,156.34,2026-05-19,Closed weights,2026-12-16
+qwen3-7-plus,qwen3.7-plus,alibaba,api_only,proprietary,2026-06-02,Qwen3.7-Plus,crosswalk,148.02,146.07,150.1,2026-06-02,Closed weights,2026-12-16
+qwen3-8-27b,qwen3.8-27b,alibaba,open_weights,osi_approved,2026-08-14,Qwen 3.8 27B,crosswalk,151.31,149.62,153.12,2026-08-14,Open weights,2026-12-16
+qwen3-8-max,qwen3.8-max,alibaba,api_only,proprietary,2026-08-03,Qwen 3.8 Max,crosswalk,157.42,155.47,159.57,2026-08-02,Closed weights,2026-12-16
+qwen3-8b,Qwen3-8B,alibaba,open_weights,osi_approved,2025-04-29,Qwen3-8B,crosswalk,132.37,129.44,135.11,2025-04-28,Open weights,2026-12-16
+qwen3-max,Qwen3-Max,alibaba,api_only,proprietary,2025-09-23,Qwen3-Max,crosswalk,142.48,140.44,144.38,2025-09-24,Closed weights,2026-12-16
+qwen4-35b-a3b,qwen4-35b-a3b,alibaba,open_weights,,2026-12-04,Qwen4-35B-A3B,crosswalk,151.21,149.21,153.33,2026-12-04,Other,2026-12-16
+qwen4-max,qwen4-max,alibaba,api_only,proprietary,2026-11-16,Qwen4-Max,crosswalk,159.73,157.61,162.08,2026-11-16,Closed weights,2026-12-16
+qwq-32b,QwQ-32B,alibaba,open_weights,,2025-03-05,QwQ-32B,crosswalk,136.63,134.02,139.24,2025-03-05,Open weights,2026-12-16
+tencent-hy4,hy4,tencent,open_weights,,2026-11-04,Tencent Hy4,name,160.33,157.83,162.88,2026-11-04,Open weights,2026-12-16
+yi-6b,Yi-6B,01ai,open_weights,osi_approved,2023-11-01,Yi 6B,name,95.29,85.57,103.66,2023-11-22,Open weights,2026-12-16
+yi-9b,Yi-9B,01ai,open_weights,osi_approved,2024-03-01,Yi-9B,name,102.94,92.01,112.53,2024-03-01,Other,2026-12-16

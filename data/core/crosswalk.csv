@@ -115,6 +115,7 @@ apriel-1-5-15b-thinker,semantic_scholar,7781f08e9539fa62fe2fd1ad70cd1471eaac96d7
 apriel-1-6-15b-thinker,huggingface,ServiceNow-AI/Apriel-1.6-15b-Thinker
 apriel-5b-base,huggingface,ServiceNow-AI/Apriel-5B-Base
 apriel-5b-instruct,huggingface,ServiceNow-AI/Apriel-5B-Instruct
+apriel-agent-26b-a4b-preview,huggingface,ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
 apriel-h1-15b-thinker-sft,huggingface,ServiceNow-AI/Apriel-H1-15b-Thinker-SFT
 apriel-nemotron-15b-thinker,huggingface,ServiceNow-AI/Apriel-Nemotron-15b-Thinker
 apriel-nemotron-15b-thinker,semantic_scholar,730cb00fcd153103c8a73cd9f2b73753cb461c0f
@@ -743,6 +744,7 @@ deepseek-v3-2-exp,models_dev,nano-gpt/deepseek-ai/deepseek-v3.2-exp
 deepseek-v3-2-exp,openrouter,deepseek/deepseek-v3.2-exp
 deepseek-v4-1-flash,epoch,DeepSeek V4.1 Flash
 deepseek-v4-1-flash,huggingface,deepseek-ai/DeepSeek-V4.1-Flash
+deepseek-v4-1-flash,huggingface,deepseek-ai/DeepSeek-V4.1-Flash-1214
 deepseek-v4-1-flash,models_dev,cline-pass/cline-pass/deepseek-v4.1-flash
 deepseek-v4-1-flash,models_dev,crossmodel/deepseek/deepseek-v4.1-flash
 deepseek-v4-1-flash,openrouter,deepseek/deepseek-v4.1-flash
@@ -790,6 +792,7 @@ delphi-1e22-9-7bparams-160btokens-seed42,huggingface,marin-community/delphi-1e22
 delphi-1e22-9-7bparams-160btokens-seed62746,huggingface,marin-community/delphi-1e22-9.7Bparams-160Btokens-seed62746
 delphi-1e23-25bparams-628btokens,huggingface,marin-community/delphi-1e23-25Bparams-628Btokens
 delphi-2e19-1-2bparams-2-5btokens,huggingface,marin-community/delphi-2e19-1.2Bparams-2.5Btokens
+delphi-2e19-1-4bparams-2-1btokens,huggingface,marin-community/delphi-2e19-1.4Bparams-2.1Btokens
 delphi-2e19-157mparams-25-8btokens,huggingface,marin-community/delphi-2e19-157Mparams-25.8Btokens
 delphi-2e19-447mparams-7-3btokens,huggingface,marin-community/delphi-2e19-447Mparams-7.3Btokens
 delphi-2e19-550mparams-5-8btokens,huggingface,marin-community/delphi-2e19-550Mparams-5.8Btokens
@@ -850,6 +853,7 @@ delphi-9e19-3-4bparams-4-2btokens,huggingface,marin-community/delphi-9e19-3.4Bpa
 delphi-9e19-4-3bparams-3-3btokens,huggingface,marin-community/delphi-9e19-4.3Bparams-3.3Btokens
 delphi-9e19-447mparams-36-7btokens,huggingface,marin-community/delphi-9e19-447Mparams-36.7Btokens
 delphi-9e19-5-3bparams-2-6btokens,huggingface,marin-community/delphi-9e19-5.3Bparams-2.6Btokens
+delphi-9e19-6-7bparams-2-1btokens,huggingface,marin-community/delphi-9e19-6.7Bparams-2.1Btokens
 delphi-9e19-669mparams-23-4btokens,huggingface,marin-community/delphi-9e19-669Mparams-23.4Btokens
 delphi-9e19-8-1bparams-1-7btokens,huggingface,marin-community/delphi-9e19-8.1Bparams-1.7Btokens
 delphi-9e19-998mparams-14-9btokens,huggingface,marin-community/delphi-9e19-998Mparams-14.9Btokens
@@ -2153,6 +2157,7 @@ infinity-parser2-pro,huggingface,infly/Infinity-Parser2-Pro
 inflogic-qwen2-5-32b-rl-preview,huggingface,infly/INFLogic-Qwen2.5-32B-RL-Preview
 inkling,epoch,Inkling
 inkling,huggingface,thinkingmachines/Inkling
+inkling,models_dev,abacus/thinkingmachines/Inkling
 inkling,models_dev,thinkingmachines/thinkingmachines/Inkling
 inkling,openrouter,thinkingmachines/inkling
 inkling-2-mini,epoch,Inkling 2 Mini
@@ -3349,6 +3354,7 @@ mistral-large-2512,models_dev,mistral/mistral-large-2512
 mistral-large-2512,openrouter,mistralai/mistral-large-2512
 mistral-large-2512,openrouter,mistralai/mistral-large-2512:batch
 mistral-large-3,epoch,Mistral Large 3
+mistral-large-3,models_dev,azure/mistral-large-3
 mistral-large-3,models_dev,ollama-cloud/mistral-large-3:675b
 mistral-large-3,models_dev,pioneer/mistral-large-3
 mistral-large-4,epoch,Mistral Large 4
@@ -3572,6 +3578,7 @@ nemotron-3-5-content-safety,models_dev,nvidia/nvidia/nemotron-3.5-content-safety
 nemotron-3-5-content-safety,openrouter,nvidia/nemotron-3.5-content-safety
 nemotron-3-5-content-safety,openrouter,nvidia/nemotron-3.5-content-safety:free
 nemotron-3-5-lightning,epoch,Nemotron 3.5 Lightning
+nemotron-3-5-lightning,models_dev,kenari/nemotron-3-5-lightning:free
 nemotron-3-5-lightning,models_dev,kilo/nvidia/nemotron-3.5-lightning
 nemotron-3-5-lightning,openrouter,nvidia/nemotron-3.5-lightning
 nemotron-3-5-parse,huggingface,nvidia/Nemotron-3.5-Parse
@@ -4174,6 +4181,7 @@ qwen-plus,openrouter,qwen/qwen-plus
 qwen-turbo,epoch,Qwen-Turbo
 qwen-turbo,models_dev,alibaba/qwen-turbo
 qwen-turbo,models_dev,nano-gpt/qwen/qwen-turbo
+qwen-turbo,models_dev,qiniu-ai/qwen-turbo
 qwen-vl-max,epoch,Qwen-VL-Max
 qwen-vl-max,models_dev,alibaba/qwen-vl-max
 qwen-vl-max,models_dev,ofox/bailian/qwen-vl-max
@@ -4422,6 +4430,8 @@ qwen3-8-flash,models_dev,alibaba/qwen3.8-flash
 qwen3-8-flash,models_dev,zenifra/zenifra/qwen3.8-flash
 qwen3-8-flash,openrouter,qwen/qwen3.8-flash
 qwen3-8-flash-next,huggingface,Qwen/Qwen3.8-Flash-Next
+qwen3-8-flash-next,models_dev,amd/Qwen3.8-Flash-Next
+qwen3-8-flash-next,openrouter,qwen/qwen3.8-flash-next
 qwen3-8-max,epoch,Qwen 3.8 Max
 qwen3-8-max,models_dev,cline-pass/cline-pass/qwen3.8-max
 qwen3-8-max,models_dev,venice/qwen-3-8-max

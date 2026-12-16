@@ -823,3 +823,11 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 - `gpt‑6-3-astra-announced-1` 2026-12-11 inferred (vendor_blog; evidence: "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.")
 - `gpt‑6-3-astra-api_ga-1` 2026-12-11 inferred (vendor_blog; evidence: "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt)
 - `gpt‑6-3-astra-consumer_rollout-1` 2026-12-11 inferred (vendor_blog; evidence: "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users")
+
+## 2026-12-16
+
+- new model `hydrogen-4`
+- `hydrogen-4-announced-1` 2026-11-17 inferred (vendor_changelog; evidence: "Tasks in Gemini is rolling out free of charge for hundreds of millions of users in the US, India, Canada, Australia, Japan, and Korea, running on our)
+- `gemini-4-argon-announced-1` 2026-10-13 verified (vendor_changelog; evidence: "Introducing Gemini 4 Argon: our frontier model for complex tasks"; agrees: epoch.ai 2026-10-13)
+- `gemini-3-6-flash-announced-1` 2026-07-21 verified (vendor_changelog; evidence: "We’re introducing Gemini 3.6 Flash, an upgraded version of our Flash model, to help you tackle everyday tasks."; agrees: epoch.ai 2026-07-21)
+- `gemini-3-5-flash-announced-1` 2026-05-19 verified (vendor_changelog; evidence: "Gemini 3.5 Flash is our best model yet for getting challenging tasks done quickly and efficiently, giving you frontier-level intelligence at speed.";)
