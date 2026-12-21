@@ -831,3 +831,33 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 - `gemini-4-argon-announced-1` 2026-10-13 verified (vendor_changelog; evidence: "Introducing Gemini 4 Argon: our frontier model for complex tasks"; agrees: epoch.ai 2026-10-13)
 - `gemini-3-6-flash-announced-1` 2026-07-21 verified (vendor_changelog; evidence: "We’re introducing Gemini 3.6 Flash, an upgraded version of our Flash model, to help you tackle everyday tasks."; agrees: epoch.ai 2026-07-21)
 - `gemini-3-5-flash-announced-1` 2026-05-19 verified (vendor_changelog; evidence: "Gemini 3.5 Flash is our best model yet for getting challenging tasks done quickly and efficiently, giving you frontier-level intelligence at speed.";)
+
+## 2026-12-21
+
+- new model `gpt‑ada`
+- new model `gpt‑live‑1-2`
+- new model `gpt‑live‑1-2-quip`
+- new model `fable-5-2`
+- `gpt‑ada-announced-1` 2026-12-21 inferred (vendor_blog; evidence: "The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds.")
+- `gpt‑live‑1-2-announced-1` 2026-12-18 inferred (vendor_blog; evidence: "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.")
+- `gpt‑live‑1-2-api_ga-1` 2026-12-18 inferred (vendor_blog; evidence: "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities.")
+- `gpt‑live‑1-2-quip-announced-1` 2026-12-18 inferred (vendor_blog; evidence: "GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT.")
+- `claude-opus-5-6-announced-1` 2026-12-21 inferred (vendor_blog; evidence: "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.")
+- `claude-sonnet-5-6-announced-1` 2026-12-21 inferred (vendor_blog; evidence: "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token.")
+- `fable-5-2-announced-1` 2026-11-01 inferred (vendor_blog; evidence: "we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November")
+- `gpt‑live‑1-2-consumer_rollout-1` 2026-12-18 inferred (vendor_blog; evidence: "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT")
+- `gpt‑live‑1-2-system_card-1` 2026-12-18 inferred (vendor_blog; evidence: "GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. You can read more about safety testing in the GPT‑Live 1.2 sys)
+- `gpt‑live‑1-2-quip-free_tier-1` 2026-12-18 inferred (vendor_blog; evidence: "GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT.")
+- `gpt‑live‑1-2-quip-consumer_rollout-1` 2026-12-18 inferred (vendor_blog; evidence: "GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT.")
+- `claude-opus-5-6-platform_availability-2` 2026-12-21 inferred (vendor_blog; evidence: "Claude Opus 5.6 and Claude Sonnet 5.6 are available today on Amazon Bedrock through cross-Region inference (CRIS) profiles on bedrock-runtime .")
+- `claude-sonnet-5-6-platform_availability-2` 2026-12-21 inferred (vendor_blog; evidence: "Claude Opus 5.6 and Claude Sonnet 5.6 are available today on Amazon Bedrock through cross-Region inference (CRIS) profiles on bedrock-runtime .")
+- `glm-5-4-platform_availability-2` 2026-12-18 inferred (vendor_blog; evidence: "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock .")
+- `claude-opus-5-6-system_card-1` 2026-12-21 inferred (vendor_blog; evidence: "Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 system card .")
+- `claude-sonnet-5-6-system_card-1` 2026-12-21 inferred (vendor_blog; evidence: "Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 system card .")
+- withdrew `claude-mythos`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days
+- withdrew `cohere-transcribe`: only the agent's single-page reading since 2026-10-22; no catalog listed it in 60 days
+- withdrew `cohere-transcribe-arabic`: only the agent's single-page reading since 2026-10-22; no catalog listed it in 60 days
+- withdrew `voxtral-mini-transcribe-3`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days
+- withdrew `voxtral-mini-transcribe-realtime-3`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days
+- withdrew `voxtral-mini-tts-3`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days
+- withdrew `voxtral-small-transcribe-3`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days

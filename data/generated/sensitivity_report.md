@@ -12,10 +12,10 @@ positive means the second event happened after the first.
 
 | gap | models |
 |---|---|
-| same day | 105 |
+| same day | 104 |
 | 1-7d | 15 |
 | 8-30d | 6 |
-| 31-90d | 10 |
+| 31-90d | 11 |
 | 91-365d | 14 |
 | >365d | 2 |
 
@@ -24,24 +24,24 @@ Per-organization medians (n>=3):
 - alibaba: 15d (n=9)
 - amazon: 0d (n=3)
 - anthropic: 0d (n=21)
-- mistral: 0d (n=7)
 - deepseek: 0d (n=3)
 - bytedance: 0d (n=11)
 - google: 0d (n=22)
 - zhipu: 0d (n=5)
-- openai: 0d (n=37)
+- openai: 0d (n=38)
 - xai: 0d (n=10)
 - meta: 0d (n=7)
 - inception-labs: 0d (n=4)
+- mistral: 0d (n=6)
 
 ## announced -> weights_released
 
-- median 0d (IQR 0-1d, n=117)
+- median 0d (IQR 0-1d, n=119)
 - range: 0d to 869d
 
 | gap | models |
 |---|---|
-| same day | 81 |
+| same day | 83 |
 | 1-7d | 20 |
 | 8-30d | 3 |
 | 31-90d | 6 |
@@ -59,19 +59,19 @@ Per-organization medians (n>=3):
 - zhipu: 0d (n=9)
 - thinking-machines: 0d (n=4)
 - moonshot: 0d (n=6)
-- meta: 0d (n=10)
+- meta: 0d (n=11)
 - minimax: 0d (n=5)
 - microsoft: 0d (n=3)
 - alibaba: 0d (n=18)
 
 ## announced -> consumer_rollout
 
-- median 0d (IQR 0-0d, n=34)
+- median 0d (IQR 0-0d, n=36)
 - range: 0d to 117d
 
 | gap | models |
 |---|---|
-| same day | 26 |
+| same day | 28 |
 | 1-7d | 0 |
 | 8-30d | 2 |
 | 31-90d | 5 |
@@ -82,16 +82,16 @@ Per-organization medians (n>=3):
 
 - anthropic: 0d (n=6)
 - google: 0d (n=11)
-- openai: 0d (n=15)
+- openai: 0d (n=17)
 
 ## announced -> free_tier
 
-- median 0d (IQR 0-0d, n=10)
+- median 0d (IQR 0-0d, n=11)
 - range: 0d to 72d
 
 | gap | models |
 |---|---|
-| same day | 7 |
+| same day | 8 |
 | 1-7d | 0 |
 | 8-30d | 0 |
 | 31-90d | 3 |
@@ -101,7 +101,7 @@ Per-organization medians (n>=3):
 Per-organization medians (n>=3):
 
 - anthropic: 0d (n=3)
-- openai: 0d (n=5)
+- openai: 0d (n=6)
 
 ## api_ga -> free_tier
 
@@ -124,12 +124,12 @@ Per-organization medians (n>=3):
 
 ## consumer_rollout -> free_tier
 
-- median 0d (IQR 0-0d, n=6)
+- median 0d (IQR 0-0d, n=7)
 - range: -63d to 0d
 
 | gap | models |
 |---|---|
-| same day | 5 |
+| same day | 6 |
 | 1-7d | 0 |
 | 8-30d | 0 |
 | 31-90d | 1 |
@@ -138,7 +138,7 @@ Per-organization medians (n>=3):
 
 Per-organization medians (n>=3):
 
-- openai: 0d (n=5)
+- openai: 0d (n=6)
 
 ## Case study: which 'ChatGPT date' would you regress on?
 
@@ -151,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 2216
-- models with announced + an availability event: 259
+- models with an anchor event: 2243
+- models with announced + an availability event: 262

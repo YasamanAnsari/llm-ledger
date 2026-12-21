@@ -16,6 +16,7 @@ baichuan-m2-32b,Baichuan-M2-32B,Baichuan-M2,open_weights,2025-08-10,2025-08-10,2
 baichuan2-7b-chat,Baichuan2-7B-Chat,Baichuan2,open_weights,2023-08-29,2023-08-29,2025-12-17,2512.15446,841
 bfs-prover-v1-7b,BFS-Prover-V1-7B,BFS-Prover-V1,open_weights,2025-02-23,2025-02-23,2025-10-09,2502.03438,228
 bfs-prover-v2-7b,BFS-Prover-V2-7B,BFS-Prover-V2,open_weights,2025-10-06,2025-10-06,2026-05-12,2605.11905,218
+bienenelfe-1-1,Bienenelfe-1.1,Bienenelfe-1.1,open_weights,2026-11-20,2026-11-20,2026-12-15,2612.24263,25
 bitcpm-cann-0-5b,BitCPM-CANN-0.5B,BitCPM-CANN,open_weights,2026-05-15,2026-05-15,2026-10-27,2610.07853,165
 blip2-opt-2-7b,blip2-opt-2.7b,blip2-opt,open_weights,2023-02-06,2023-02-06,2024-04-02,2404.01911,421
 bloom-1b7,bloom-1b7,bloom-1b7,open_weights,2022-05-19,2022-05-19,2026-03-10,2603.09616,
@@ -38,7 +39,7 @@ claude-fable-5-1,claude-fable-5-1,claude-fable-5-1,api_only,,2026-09-01,2026-09-
 claude-fable-5-2,Claude Fable 5.2,Claude Fable 5.2,api_only,,2026-11-09,2026-11-13,2611.18562,4
 claude-haiku-4-5,Claude Haiku 4.5,Claude 4.5,api_only,,2025-10-15,2025-12-22,2409.01382,68
 claude-haiku-5-5,anthropic.claude-haiku-5-5,anthropic.claude-5-5,api_only,,2026-10-07,2026-10-17,2610.24649,10
-claude-mythos-5,Claude Mythos 5,Claude Mythos 5,api_only,,2026-06-09,2026-09-16,2609.14796,99
+claude-mythos-5,Claude Mythos 5,Claude Mythos 5,api_only,,2026-10-29,2026-09-16,2609.14796,-43
 claude-mythos-5-2,Claude Mythos 5.2,Claude Mythos 5.2,api_only,,2026-11-09,2026-11-17,2610.14350,8
 claude-opus-4,Claude Opus 4,Claude 4,api_only,,2025-05-22,2025-06-03,2506.02987,12
 claude-opus-4-1,Claude Opus 4.1,Claude 4.1,api_only,,2025-08-05,2025-09-29,2509.25559,55
@@ -299,6 +300,7 @@ internlm2-7b,internlm2-7b,internlm2,open_weights,2024-01-12,2024-01-12,2024-01-2
 internlm2-chat-20b,internlm2-chat-20b,internlm2,open_weights,2024-01-10,2024-01-10,2024-08-15,2408.07990,218
 internlm2-math-plus-7b,internlm2-math-plus-7b,internlm2-math,open_weights,2024-05-24,2024-05-24,2025-02-27,2410.10878,279
 internlm3-8b-instruct,internlm3-8b-instruct,internlm3,open_weights,2025-01-13,2025-01-13,2026-05-06,2606.18257,478
+k2-horizon-3-7b,K2-Horizon-3.7B,K2-Horizon,open_weights,2026-09-01,2026-09-01,2026-12-17,2612.29327,107
 k2-horizon-7b,K2-Horizon-7B,K2-Horizon,open_weights,2026-09-01,2026-09-01,2026-09-21,2609.11319,20
 k2-think,K2 Think,K2,open_weights,2025-07-26,2025-07-26,2025-09-15,2509.07604,51
 keye-vl-2-0-30b-a3b,Keye-VL-2.0-30B-A3B,Keye-2.0,open_weights,2026-05-25,2026-05-25,2026-06-09,2606.10651,15
@@ -434,6 +436,7 @@ mistral-nemo,Mistral NeMo,Mistral NeMo,open_weights,2024-07-18,2024-07-18,2025-0
 mistral-nemo-base-2407,Mistral-Nemo-Base-2407,Mistral-Nemo,open_weights,2024-07-18,2024-07-18,2025-12-06,2512.06256,506
 mistral-small-24b-base-2501,Mistral-Small-24B-Base-2501,Mistral,open_weights,2025-01-23,2025-01-23,2026-03-22,2603.08104,423
 mistral-small-24b-instruct-2501,mistral-small-24b-instruct-2501,Mistral,open_weights,2025-01-30,2025-01-30,2025-09-22,2502.00085,235
+mistral-small-3-1,Mistral Small 3.1,Mistral 3.1,open_weights,2025-03-17,2025-03-17,2026-12-15,2612.24496,638
 mistral-small-3-2,Mistral Small 3.2,Mistral 3.2,open_weights,2025-06-20,2025-06-20,2026-08-09,2611.18585,415
 mistral-small-3-2-24b-instruct,mistral-small-3.2-24b-instruct,mistral-3.2,open_weights,2025-06-20,2025-06-20,2026-10-01,2610.01861,468
 mistral-small-4,Mistral Small 4,Mistral 4,open_weights,2026-03-16,2026-03-16,2026-04-24,2407.09577,39
@@ -612,6 +615,7 @@ ring-2-6-1t,Ring-2.6-1T,Ring-2.6,open_weights,2026-05-07,2026-05-07,2026-06-13,2
 ring-mini-linear-2-0,Ring-mini-linear-2.0,Ring-linear-2.0,open_weights,2025-09-24,2025-09-24,2025-10-23,2510.19338,29
 rwkv-4-raven,rwkv-4-raven,rwkv-4-raven,open_weights,2023-04-01,2023-04-01,2026-09-29,2609.38261,1277
 sa2va-26b,Sa2VA-26B,Sa2VA,open_weights,2025-01-14,2025-01-14,2025-11-18,2509.19082,308
+sage-evolve-35b,Sage-Evolve-35B,Sage-Evolve,open_weights,2026-12-03,2026-12-03,2026-12-15,2612.24800,12
 sail-7b,SAIL-7B,SAIL,open_weights,2025-05-07,2025-05-07,2023-06-25,2305.15225,-682
 sarvam-1,sarvam-1,sarvam-1,open_weights,2024-10-23,2024-10-23,2026-05-28,2605.29379,582
 sarvam-105b,sarvam-105b,sarvam,open_weights,2026-03-03,2026-03-03,2026-08-15,2608.15392,165
@@ -658,6 +662,7 @@ ui-venus-ground-7b,UI-Venus-Ground-7B,UI-Venus-Ground,open_weights,2025-08-15,20
 unlimited-ocr-2,Unlimited-OCR-2,Unlimited-2,open_weights,2026-10-26,2026-10-26,2026-10-29,2610.39308,3
 wemm-ecom-2b,WeMM-Ecom-2B,WeMM-Ecom,open_weights,2026-11-18,2026-11-18,2026-11-23,2611.30662,5
 wemm-ecom-35b-a3b,WeMM-Ecom-35B-A3B,WeMM-Ecom,open_weights,2026-11-18,2026-11-18,2026-11-23,2611.30662,5
+wevisone-vl-2b,WeVisOne-VL-2B,WeVisOne,open_weights,2026-10-22,2026-10-22,2026-12-17,2612.28369,56
 wizardlm-2-8x22b,WizardLM-2 8x22B,WizardLM-2,open_weights,2024-04-15,2024-04-15,2025-05-14,2505.09056,394
 yi-1-5-9b,Yi-1.5-9B,Yi-1.5,open_weights,2024-05-11,2024-05-11,2025-05-16,2503.16525,370
 yi-34b,Yi-34B,Yi,open_weights,2023-11-02,2023-11-02,2024-04-12,2404.08727,162

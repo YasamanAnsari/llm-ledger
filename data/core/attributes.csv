@@ -1,4 +1,5 @@
 model_id,reasoning_supported,reasoning_type,reasoning_effort_levels,reasoning_tokens_billed,reasoning_tokens_visible,reasoning_is_separate_checkpoint,context_length,max_output_tokens,modality_in,modality_out,knowledge_cutoff,supports_tool_use,supports_structured_output,supports_caching,price_input,price_output,price_cached_input,price_date,source_url
+amazon-ergo,true,,,,,,1048576,131072,text,text,2026-05,true,,,1.008902,3.00524,0.032199,2026-12-21,https://models.dev/api.json
 amazon-nova-lite,true,,,,,,1000000,64000,text|image|video,text,,true,,,0.3,2.37,,2026-09-01,https://models.dev/api.json
 amazon-nova-micro,false,none,,,,,128000,8192,text,text,,true,,,0.03,0.1,,2026-09-01,https://models.dev/api.json
 amazon-nova-pro,false,none,,,,,300000,8192,text|image|video,text,,true,,,0.56,2.13,,2026-09-01,https://models.dev/api.json
@@ -29,11 +30,13 @@ claude-opus-4-7,true,,,,,,1000000,128000,text|image|pdf,text,,true,,,4,20,0.4,20
 claude-opus-4-8,true,,,,,,1000000,128000,text|image|pdf,text,,true,,,4,20,0.4,2026-09-01,https://models.dev/api.json
 claude-opus-5,,toggleable,,true,hidden,false,1000000,128000,text|image,text,2026-05,true,,true,5,25,0.50,2026-08-25,https://platform.claude.com/docs/en/models/overview
 claude-opus-5-5,true,,,,,,1000000,128000,text|image,text,2026-06,true,,,4.8,24,0.24,2026-09-23,https://models.dev/api.json
+claude-opus-5-6,true,,,,,,1000000,128000,text|image|pdf,text,2026-10,true,,,4,20,0.2,2026-12-21,https://models.dev/api.json
 claude-sonnet-4,true,,,,,,200000,64000,text|image|pdf,text,,true,,,3,15,,2026-09-01,https://models.dev/api.json
 claude-sonnet-4-5,,toggleable,,true,hidden,false,200000,64000,text|image,text,2025-01,true,,true,3,15,0.30,2026-08-25,https://platform.claude.com/docs/en/models/sonnet-4-5/overview
 claude-sonnet-4-6,true,,,,,,1000000,64000,text|image|pdf,text,,true,,,2.4,12,0.24,2026-09-01,https://models.dev/api.json
 claude-sonnet-5,,toggleable,,true,hidden,false,1000000,128000,text|image,text,2026-01,true,,true,2,10,0.20,2026-08-25,https://platform.claude.com/docs/en/models/overview
 claude-sonnet-5-5,true,,,,,,1000000,128000,text|image,text,2026-06,true,,,2.5,12.5,0.25,2026-10-03,https://models.dev/api.json
+claude-sonnet-5-6,true,,,,,,1000000,128000,text|image|pdf,text,2026-10,true,,,2,10,0.1,2026-12-21,https://models.dev/api.json
 codestral,false,none,,,,,256000,4096,text,text,2024-10,true,,,0.3,0.9,,2026-09-01,https://models.dev/api.json
 codestral-2508,false,none,,,,,256000,256000,text,text,2025-03,true,,,0.334,1.003,0.033,2026-09-01,https://models.dev/api.json
 codex-mini,true,,,,,,200000,100000,text,text,2024-04,true,,,1.5,6,0.375,2026-09-01,https://models.dev/api.json
@@ -119,6 +122,7 @@ gemini-4-argon,true,,,,,,1048576,1048576,text|image|audio,text,,true,,,4,20,0.2,
 gemini-4-carbon,true,,,,,,1048576,65536,text|image|video|audio|pdf,text,2026-03,true,,,4,20,0.2,2026-11-11,https://models.dev/api.json
 gemini-4-hydrogen,true,,,,,,1048576,65536,text|image|audio|pdf,text,2026-03,true,,,1.688,8.437,0.085,2026-11-16,https://models.dev/api.json
 gemini-4-neon,true,,,,,,1048576,65536,text|image|audio|video,text,2026-03,true,,,3,15,0.15,2026-11-19,https://models.dev/api.json
+gemini-helium,true,,,,,,1048576,65536,text|image|video|audio,text,,true,,,1.5,7.5,0.075,2026-12-21,https://models.dev/api.json
 gemini-nano-banana-2-1,true,,,,,,65536,58982,image|text|pdf,image|text,,true,,,1.5,7.5,,2026-10-07,https://models.dev/api.json
 gemini-nano-banana-3,true,,,,,,131072,65536,image|text|pdf,text|image,,true,,,1.5,7.5,0.15,2026-12-09,https://models.dev/api.json
 gemini-omni-1-1-flash,true,,,,,,131072,65536,text|image|video|pdf,text|video,,false,,,1.5,9,,2026-11-06,https://models.dev/api.json
@@ -253,6 +257,7 @@ inkling,true,,,,,,65536,65536,text|image,text,,true,,,1.87,4.68,0.374,2026-10-03
 inkling-2-mini,true,,,,,,1048576,65536,text|image,text,,true,,,0.08,0.35,0.016,2026-11-21,https://models.dev/api.json
 inkling-2-small,true,,,,,,1048576,131072,text|image,text,,true,,,0,0,,2026-11-10,https://models.dev/api.json
 inkling-small,true,,,,,,262144,262144,text,text,,true,,,0.5,1.2,0.1,2026-10-03,https://models.dev/api.json
+intellect-4,true,,,,,,1048576,131072,text,text,,true,,,0.1,0.4,0.01,2026-12-21,https://models.dev/api.json
 k2-think,false,none,,,,,128000,32768,text,text,,false,,,0.17,0.68,0.085,2026-10-15,https://models.dev/api.json
 kat-coder-pro-v2-5,false,none,,,,,262144,235929,text,text,,true,,,0.74,2.96,0.15,2026-10-03,https://models.dev/api.json
 kimi-k2,,none,,,,,131072,,text,text,,true,,,0.57,2.30,,2026-08-25,https://huggingface.co/moonshotai/Kimi-K2-Instruct
@@ -327,6 +332,8 @@ ministral-3b,false,none,,,,,128000,128000,text,text,2024-10,true,,,0.04,0.04,,20
 ministral-3b-2512,false,none,,,,,131072,104857,text|image,text,,true,,,0.1,0.1,0.01,2026-09-01,https://models.dev/api.json
 ministral-8b,false,none,,,,,128000,128000,text,text,2024-10,true,,,0.1,0.1,,2026-09-01,https://models.dev/api.json
 ministral-8b-2512,false,none,,,,,262144,209715,text|image,text,,true,,,0.15,0.15,0.015,2026-09-01,https://models.dev/api.json
+mistral-5-flash,true,,,,,,1048576,262144,text|image,text,,true,,,0.21,0.6,0.025,2026-12-21,https://models.dev/api.json
+mistral-5-nano,true,,,,,,1048576,262144,text|image,text,,true,,,0.105,0.3,0.0125,2026-12-21,https://models.dev/api.json
 mistral-7b,,none,,,,,32768,,text,text,,,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.1
 mistral-large,,none,,,,,32768,,text,text,,true,true,,,,,,https://mistral.ai/news/mistral-large
 mistral-large-2407,false,none,,,,,131072,104857,text|pdf,text,,true,,,2,6,0.2,2026-09-01,https://models.dev/api.json
@@ -352,6 +359,7 @@ mixtral-8x7b-instruct,,none,,,,,32768,,text,text,,,,,,,,,https://mistral.ai/news
 motif-3,true,,,,,,262144,262144,text,text,,true,,,0.5,2,0.2,2026-10-15,https://models.dev/api.json
 muse-ember,true,,,,,,1048576,943718,text|image|video|pdf|audio,text,,true,,,0.1,0.5,0.004,2026-11-10,https://models.dev/api.json
 muse-ember-1-1,true,,,,,,1048576,524288,text|image|video|pdf|audio,text,,true,,,0.07,0.35,0.002,2026-12-09,https://models.dev/api.json
+muse-glimmer-1-5,true,,,,,,1048576,1048576,text|image|video|pdf,text,2026-02-28,true,,,0.3,1.2,0.04,2026-12-21,https://models.dev/api.json
 muse-glimmer-30b,true,,,,,,131072,131072,text|image,text,2026-01-04,false,,,0.3,1.1,,2026-09-01,https://models.dev/api.json
 muse-spark-1-1,true,,,,,,1000000,32000,text|image|video,text,,true,,,1.25,4.25,0.15,2026-09-01,https://models.dev/api.json
 muse-spark-1-2,true,,,,,,1048576,131072,text|image|audio|video,text,,true,,,1.25,4.25,0.15,2026-09-01,https://models.dev/api.json
@@ -370,6 +378,7 @@ nemotron-3-super,true,,,,,,262144,65536,text,text,,true,,,,,,2026-09-01,https://
 nemotron-3-super-120b-a12b,true,,,,,,262144,262144,text,text,2024-04,true,,,0.2,0.8,,2026-09-01,https://models.dev/api.json
 nemotron-3-ultra,true,,,,,,262144,128000,text,text,,true,,,,,,2026-09-01,https://models.dev/api.json
 nemotron-3-ultra-550b-a55b,true,,,,,,1000000,65536,text,text,,true,,,0.5,2.5,0.15,2026-09-01,https://models.dev/api.json
+nex-ic,true,,,,,,262144,235929,text|image,text,,true,,,0.6,2.4,0.012,2026-12-21,https://models.dev/api.json
 nex-n2-5-mini,true,,,,,,262144,235929,text|image,text,,false,,,0.025,0.1,0.0025,2026-10-27,https://models.dev/api.json
 nex-n2-5-pro,true,,,,,,262144,235929,text|image,text,,true,,,0.075,0.25,0.015,2026-10-27,https://models.dev/api.json
 nex-n2-6,true,,,,,,262144,235929,text|image,text,,true,,,0.15,0.5,0.03,2026-11-10,https://models.dev/api.json
