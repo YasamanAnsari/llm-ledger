@@ -199,3 +199,18 @@ def test_a_closed_ruling_folds_the_weights_draft_into_api_ga() -> None:
     assert "weights_released" not in folded
     assert folded["api_ga"]["claims"][0].date == date(2025, 1, 15)
     assert "platform_availability" in folded
+
+
+def test_a_new_model_is_named_by_the_catalog_display_name() -> None:
+    draft = reconcile.reconcile_cluster(_cluster(md_name="Acme One", or_name="Acme 1"), TODAY)
+    assert draft["model"]["canonical_name"] == "Acme 1"
+    draft = reconcile.reconcile_cluster(_cluster(md_name="Acme\u20111"), TODAY)
+    assert draft["model"]["canonical_name"] == "Acme-1"
+
+
+def test_only_a_model_named_by_its_id_adopts_the_display_name() -> None:
+    by_id = {"model_id": "acme-1", "canonical_name": "acme-1"}
+    assert reconcile.adopt_display_name(by_id, "Acme One") and by_id["canonical_name"] == "Acme One"
+    by_hand = {"model_id": "acme-1", "canonical_name": "ACME 1"}
+    assert not reconcile.adopt_display_name(by_hand, "Acme One")
+    assert by_hand["canonical_name"] == "ACME 1"

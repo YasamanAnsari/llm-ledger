@@ -658,14 +658,17 @@ rewrite the dataset.
   `hf_precreated_repo`, `hf_recreated_repo`, `hf_backfill_date`,
   `hf_unmapped_namespace`, `catalog_unmapped_vendor`, `vendor_alias_group`, `nhlocal_lead`,
   `lifecycle_ambiguous`, `long_announce_gap`, `predecessor_lead`,
-  `announce_lead`, `paper_lead`, ...),
+  `duplicate_lead`, `announce_lead`, `paper_lead`, ...),
   the two keys involved, a score and a note. Rewritten by every run.
   A `predecessor_lead` (build.py) pairs a model with the one model at the
   next lower version of its family, same developer and same rest of the
   id (`glm-4-6` before `glm-4-7`, `gemini-3-flash` before
   `gemini-3-5-flash`); a person sets `predecessor_id` on the newer model
   and `successor_id` on the older (rule 20 checks both), or rejects it.
-  Nothing writes these columns automatically. An
+  Nothing writes these columns automatically. A `duplicate_lead`
+  (build.py) pairs two models of one developer whose ids differ only by
+  a brand word (`seed-1-6` and `doubao-seed-1-6`); a person folds one
+  into the other with `repair.merge_models`, or rejects it. An
   `announce_lead` (pull_nhlocal.py) names a model with no `announced`
   event that the community timeline mentions, with the month as a hint
   for finding the maker's post; a `paper_lead` (pull_arxiv.py) is an
@@ -746,6 +749,11 @@ rewrite the dataset.
     period bounds with `period_start <= period_end`, a numeric `value`,
     and a known `developer_org_id` when one is set. (Rule 21 is reserved
     for a table that is not merged yet.)
+23. A `model_id` holds only `a-z`, `0-9`, `.` and `-`. A Unicode hyphen
+    copied from a vendor page (OpenAI prints `GPT‑Ada` with U+2011) would
+    make a second id that looks like the first. A warning counts the
+    models still named by their id; reconcile gives them the catalog
+    display name as soon as one exists.
 
 Churn guard (run by `pipeline/validate.py`, not part of the rule set): one
 run may not remove more than 2% of the events committed at `HEAD`, nor

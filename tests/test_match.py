@@ -143,13 +143,13 @@ def _md(key, provider, model_key, release):
            "open_weights": "true", "modalities_in": "text", "modalities_out": "text",
            "context_length": "", "max_output_tokens": "", "cost_input": "", "cost_output": "",
            "cost_cache_read": "", "reasoning": "", "tool_call": "", "knowledge_cutoff": ""}
-    return {key: {"norm": norm, "row": row, "release_date": release, "provider_count": 1,
+    return {key: {"norm": norm, "row": row, "name": "", "release_date": release, "provider_count": 1,
                   "dates": [(provider, release)], "ow_votes": [(provider, "true")]}}
 
 
 def _or(key, or_id, created):
     return {key: {"norm": normalize_name(or_id),
-                  "row": {"id": or_id, "created_date": created, "expiration_date": ""}}}
+                  "row": {"id": or_id, "name": "", "created_date": created, "expiration_date": ""}}}
 
 
 def _epoch(key, name, org, published):
@@ -201,3 +201,17 @@ def test_match_applies_review_decisions_to_the_fuzzy_band():
     reject = {("fuzzy_match", "deepseekmath-v2", "deepseek-math-v2"): {"decision": "reject"}}
     rows, queue = match(md, orr, {}, decisions=reject)
     assert {r["sources"] for r in rows} == {"models_dev", "openrouter"} and queue == []
+
+
+def test_unicode_hyphens_normalize_like_ascii_ones():
+    # OpenAI's blog prints "GPT‑6.3 Astra" with U+2011, the non-breaking hyphen.
+    assert normalize_name("GPT\u20116.3 Astra")["key"] == normalize_name("GPT-6.3 Astra")["key"]
+
+
+def test_find_model_adds_or_drops_a_brand_word_of_the_same_org_only():
+    from match import find_model
+    org_of = {"claude-fable-5-2": "anthropic", "stablelm-2-1-6b": "stability", "gpt-6": "openai"}
+    assert find_model("fable-5-2", "anthropic", org_of) == "claude-fable-5-2"
+    assert find_model("fable-5-2", "openai", org_of) == ""
+    assert find_model("gpt-6", "", org_of) == "gpt-6"
+    assert find_model("japanese-stablelm-2-1-6b", "stability", org_of) == ""

@@ -3,6 +3,39 @@
 All notable changes to the llm-ledger dataset and pipeline are recorded here.
 Data corrections update rows in place; this file preserves the history.
 
+## 2026-12-21
+
+- Three models the news agent created were second copies of catalog
+  models and are folded in: `fable-5-1` into `claude-fable-5-1`,
+  `fable-5-2` into `claude-fable-5-2`, and `gpt‑6-3-astra` (written with
+  U+2011, the non-breaking hyphen OpenAI's blog uses) into
+  `gpt-6-3-astra`. The agent's announce date for Fable 5.1 (2026-09-15)
+  is dropped because it falls after the verified API launch
+  (2026-09-01). Ten research mentions move to the kept models and two
+  that repeated a paper's existing mention are removed. "Fable 5.1" and
+  "Fable 5.2" are recorded as `text_surface_forms`.
+- Six more agent ids written with U+2011 are renamed to ASCII hyphens:
+  `gpt-6-cyber`, `gpt-ada`, `gpt-image-2-6-flare`,
+  `gpt-image-2-6-sunburst`, `gpt-live-1-2`, `gpt-live-1-2-quip`.
+- Name normalization maps every Unicode hyphen and dash to `-`. A name
+  that drops the brand word ("Fable 5.2", "Opus 5.6") now resolves to the
+  ledger model of the same developer (`match.find_model`, brand words
+  from `orgs_seed.PROVIDER_TO_ORG`), in both reconcile and the agent; the
+  agent's gate declines a new model whose id is such a variant
+  (`near_duplicate`).
+- New models are named by Epoch, then OpenRouter (vendor prefix and
+  "(free)" tag removed), then models.dev's own-vendor listing, before
+  falling back to the id. A model still named by its id takes the
+  display name once a catalog gives one; about 75 models are renamed on
+  the next run ("GPT-6 Sol Pro", "Mistral Small 4"). "Claude Opus 5.5",
+  "Claude Opus 5.6", "Claude Sonnet 5.6" and "Claude Fable 5.1" are set
+  now. Names a person wrote are never replaced.
+- Validation rule 23 rejects a `model_id` outside `a-z 0-9 . -` and
+  warns with the count of models named by their id. The build queues a
+  `duplicate_lead` for ids of one developer that differ only by a brand
+  word; 11 are open (Cohere Command A, four NVIDIA Nemotron 3, six
+  ByteDance Seed/Doubao Seed).
+
 ## 2026-12-07
 
 - Four publishers of small open research models are swept by name

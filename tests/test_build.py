@@ -391,3 +391,12 @@ def test_every_bundle_exports_existing_tables_with_ledger_ids() -> None:
     assert {"models.csv", "organizations.csv", "events.csv", "claims.csv", "METHODS.md",
             "LICENSE", "reschedules.csv"} == names
     assert events and all(line.split(",")[1] in model_ids for line in events)
+
+
+def test_ids_that_differ_by_a_brand_word_are_one_duplicate_lead() -> None:
+    from build import duplicate_review_rows
+    models = [{"model_id": mid, "developer_org_id": org} for mid, org in (
+        ("fable-5-2", "anthropic"), ("claude-fable-5-2", "anthropic"),
+        ("stablelm-2", "stability"), ("japanese-stablelm-2", "stability"))]
+    assert [(r["left_key"], r["right_key"]) for r in duplicate_review_rows(models)] == [
+        ("fable-5-2", "claude-fable-5-2")]

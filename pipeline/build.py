@@ -1058,6 +1058,24 @@ def predecessor_review_rows(models: list) -> list:
     return sorted(rows, key=lambda r: r["left_key"])
 
 
+def duplicate_review_rows(models: list) -> list:
+    """One `duplicate_lead` per pair of one developer's models whose ids
+    differ only by a brand word (seed-1-6 and doubao-seed-1-6). A lead,
+    not an error: a person checks the pair is one model before merging."""
+    org_of = {m["model_id"]: m["developer_org_id"] for m in models}
+    rows = []
+    for m in models:
+        for twin in matchmod.brand_variants(m["model_id"], m["developer_org_id"]):
+            if org_of.get(twin) == m["developer_org_id"] and len(twin) > len(m["model_id"]):
+                rows.append({
+                    "kind": "duplicate_lead", "left_source": "ledger",
+                    "left_key": m["model_id"], "right_source": "ledger", "right_key": twin,
+                    "score": "",
+                    "note": "ids differ only by a brand word; if one model, fold one into "
+                            "the other with repair.merge_models, else reject"})
+    return sorted(rows, key=lambda r: (r["left_key"], r["right_key"]))
+
+
 def stamp_observed(rows: list, today: str) -> int:
     """Give rows written without an `observed_on` (hand edits, agent merges)
     the day the ledger first saw them: today. Returns how many were stamped."""
@@ -1082,6 +1100,9 @@ def main() -> int:
     leads = predecessor_review_rows(models)
     schema.merge_review_queue(leads, replace_kinds=("predecessor_lead",))
     print(f"build: {len(leads)} predecessor lead(s) queued for review")
+    twins = duplicate_review_rows(models)
+    schema.merge_review_queue(twins, replace_kinds=("duplicate_lead",))
+    print(f"build: {len(twins)} duplicate lead(s) queued for review")
 
     GENERATED_DIR.mkdir(parents=True, exist_ok=True)
     for filename, regenerate in GENERATED_ARTIFACTS:

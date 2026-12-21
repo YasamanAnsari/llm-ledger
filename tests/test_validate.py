@@ -369,3 +369,9 @@ def test_rule17_research_mentions_are_unique_and_typed():
                         ([dict(row, version="2")], "vN version")):
         tables["research_mentions"] = bad
         assert any(needle in e for e in _errors(tables)), needle
+
+
+def test_rule23_model_id_is_ascii():
+    tables = _tables(models=[_model(model_id="acme\u20111")], events=[])
+    assert any(e.startswith("rule23") for e in _errors(tables))
+    assert not any(e.startswith("rule23") for e in _errors(_tables()))

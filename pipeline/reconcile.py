@@ -262,7 +262,8 @@ def reconcile_cluster(row: dict, today: date, vendor: dict | None = None) -> dic
 
     model = {
         "model_id": model_id,
-        "canonical_name": row["epoch_model"] or row["md_model_key"].split("/")[-1] or row["or_id"],
+        "canonical_name": match.ascii_dashes(row["epoch_model"] or row["or_name"] or row["md_name"]
+                                             or row["md_model_key"].split("/")[-1] or row["or_id"]),
         "variant_role": "",  # build.py fills from the name
         "developer_org_id": org_id,
         "model_type": model_type,
@@ -455,6 +456,15 @@ def without_weights_release(events: list) -> list:
     return out
 
 
+def adopt_display_name(model: dict, name: str) -> bool:
+    """Give `model` the catalog display `name` when a loader named it by its
+    id; a name a person wrote is never replaced. True when it changed."""
+    if model["canonical_name"] != model["model_id"] or name in ("", model["model_id"]):
+        return False
+    model["canonical_name"] = name
+    return True
+
+
 def main() -> int:
     matched = _read_matched()
     today = date.today()
@@ -508,21 +518,24 @@ def main() -> int:
         model_id = draft["model"]["model_id"]
         if model_id not in models_by_id:
             # Already-crosswalked identifiers pin the cluster to an existing
-            # model; failing that, a spelling variant may exist (vendor
-            # "qwen2-5-..." vs aggregator "qwen-2-5-..."). Only draft a new
+            # model; failing that, a spelling or brand variant may exist
+            # (vendor "qwen2-5-..." vs aggregator "qwen-2-5-...", Hub
+            # "nvidia-nemotron-..." vs "nemotron-..."). Only draft a new
             # row when neither resolves.
             existing = next(
                 (identity[(xw["namespace"], xw["identifier"])]
                  for xw in draft["crosswalk"]
                  if (xw["namespace"], xw["identifier"]) in identity), None)
             if not existing:
-                existing = next((v for v in match.key_variants(model_id, identity=True)
-                                 if v in models_by_id), None)
+                org_of = {mid: m["developer_org_id"] for mid, m in models_by_id.items()}
+                existing = match.find_model(model_id, draft["org_id"], org_of, identity=True)
             if existing:
                 model_id = existing
             else:
                 models_by_id[model_id] = draft["model"]
                 added_models += 1
+        if adopt_display_name(models_by_id[model_id], draft["model"]["canonical_name"]):
+            touched.add(model_id)
 
         for xw in draft["crosswalk"]:
             xw["model_id"] = model_id

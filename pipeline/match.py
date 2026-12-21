@@ -34,13 +34,13 @@ QUEUE_FLOOR = 92.0
 MATCHED_COLUMNS = [
     "match_key", "sources", "match_method", "vendor_prefix",
     "or_prefix", "md_prefix",
-    "md_provider", "md_model_key", "md_release_date", "md_provider_count",
+    "md_provider", "md_model_key", "md_name", "md_release_date", "md_provider_count",
     "md_open_weights", "md_release_dates", "md_open_weights_votes",
     "md_modalities_in", "md_modalities_out",
     "md_context_length", "md_max_output_tokens", "md_cost_input",
     "md_cost_output", "md_cost_cache_read", "md_reasoning", "md_tool_call",
     "md_knowledge_cutoff", "md_snapshot_date",
-    "or_id", "or_created", "or_expiration",
+    "or_id", "or_name", "or_created", "or_expiration",
     "epoch_model", "epoch_organization", "epoch_publication_date",
     "epoch_confidence",
 ]
@@ -99,6 +99,16 @@ OUT_OF_SCOPE_RE = re.compile(
     r"lyria|mupt|flux|kontext)(-|$)")
 
 
+# Hyphens and dashes vendors print in names (OpenAI writes "GPT‑Ada" with
+# U+2011, the non-breaking hyphen); ids and names use the ASCII one.
+_DASHES = str.maketrans(dict.fromkeys("\u2010\u2011\u2012\u2013\u2014\u2015\u2212\ufe63\uff0d", "-"))
+
+
+def ascii_dashes(text: str) -> str:
+    """`text` with every Unicode hyphen or dash replaced by '-'."""
+    return text.translate(_DASHES)
+
+
 def is_alias_key(key: str) -> bool:
     """True for ids that point at whatever the vendor currently serves."""
     return key in ALIAS_KEYS or bool(ALIAS_TOKENS & set(key.split("-")))
@@ -118,7 +128,7 @@ def normalize_name(raw: str) -> dict:
     suffix (FP8, BF16, INT4, HF conversion) marks the same weights in
     another container, never a distinct model.
     """
-    text = raw.strip().lower()
+    text = ascii_dashes(raw.strip().lower())
     prefix = ""
     if "/" in text:
         prefix, text = text.split("/", 1)
@@ -183,6 +193,35 @@ def key_variants(key: str, identity: bool = False) -> list:
                 if alt != key and alt.endswith(suffix):
                     variants.append(alt[: -len(suffix)])
     return variants
+
+
+def brand_variants(key: str, org_id: str) -> list:
+    """`key` with one of the org's brand words added or removed: vendors
+    drop the brand in prose ("Fable 5.2" for claude-fable-5-2) and Hub
+    repos add it (nvidia-nemotron-... for nemotron-...). The words are the
+    slugs and family tokens orgs_seed.PROVIDER_TO_ORG maps to the org, a
+    curated list, so a qualifier such as "japanese-" is never one."""
+    variants = []
+    for word, org in orgs_seed.PROVIDER_TO_ORG.items():
+        if org != org_id or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", word):
+            continue
+        stem = f"{word}-"
+        variants.append(key[len(stem):] if key.startswith(stem) else stem + key)
+    return variants
+
+
+def find_model(key: str, org_id: str, org_of: dict, identity: bool = False) -> str:
+    """The ledger model a normalized key names, or "".
+
+    `org_of` maps model_id -> developer_org_id. Spelling variants match any
+    model; a brand variant matches only a model of `org_id`, and only when
+    exactly one does (Mistral's family words could otherwise pick between
+    devstral-small-2 and codestral-small-2)."""
+    exact = next((v for v in key_variants(key, identity) if v in org_of), "")
+    if exact or not org_id:
+        return exact
+    found = {v for v in brand_variants(key, org_id) if org_of.get(v) == org_id}
+    return found.pop() if len(found) == 1 else ""
 
 
 def _read_normalized(source: str) -> list:
@@ -275,11 +314,14 @@ def load_models_dev() -> dict:
         first_party = [
             (n, r) for n, r in pool
             if n["prefix"] and n["prefix"] in r["provider"]
-        ] or pool
-        norm, best = min(first_party, key=lambda item: item[1]["release_date"] or "9999")
+        ]
+        norm, best = min(first_party or pool, key=lambda item: item[1]["release_date"] or "9999")
         result[key] = {
             "norm": norm,
             "row": best,
+            # Resellers decorate names ("OpenAI: GPT-6 Astra Pro ($$$$)",
+            # "Small 4"); only the vendor's own listing names the model.
+            "name": best["name"] if first_party else "",
             "release_date": majority_date([(r["provider"], r["release_date"]) for _, r in dated]),
             "provider_count": len(entry["providers"]),
             "dates": [(r["provider"], r["release_date"]) for _, r in entry["rows"]],
@@ -452,6 +494,7 @@ def match(md: dict, orr: dict, epoch: dict, decisions: dict | None = None,
             "md_prefix": md_rec["norm"]["prefix"] if md_rec else "",
             "md_provider": md_rec["row"]["provider"] if md_rec else "",
             "md_model_key": md_rec["row"]["model_key"] if md_rec else "",
+            "md_name": md_rec["name"] if md_rec else "",
             "md_release_date": md_rec["release_date"] if md_rec else "",
             "md_provider_count": md_rec["provider_count"] if md_rec else "",
             "md_open_weights": md_rec["row"]["open_weights"] if md_rec else "",
@@ -469,6 +512,10 @@ def match(md: dict, orr: dict, epoch: dict, decisions: dict | None = None,
             "md_knowledge_cutoff": md_rec["row"]["knowledge_cutoff"] if md_rec else "",
             "md_snapshot_date": md_snapshot if md_rec else "",
             "or_id": or_rec["row"]["id"] if or_rec else "",
+            # OpenRouter prefixes its display names with the vendor ("Anthropic: ")
+            # and tags its free-tier listing " (free)".
+            "or_name": (or_rec["row"]["name"].split(": ", 1)[-1].removesuffix(" (free)")
+                        if or_rec else ""),
             "or_created": or_rec["row"]["created_date"] if or_rec else "",
             "or_expiration": or_rec["row"]["expiration_date"] if or_rec else "",
             "epoch_model": ep_rec["row"]["model"] if ep_rec else "",

@@ -573,6 +573,22 @@ def check_rule22_adoption(tables: dict) -> list:
     return errors
 
 
+MODEL_ID_RE = re.compile(r"[a-z0-9][a-z0-9.-]*")
+
+
+def check_rule23_model_ids(tables: dict) -> tuple:
+    """A model_id holds only a-z, 0-9, '.' and '-': a Unicode hyphen copied
+    from a vendor page makes a second id that looks like the first. Warns
+    with the count of models still named by their id."""
+    models = tables["models"]
+    errors = [f"rule23: model_id {m['model_id']!r} has characters outside a-z 0-9 . -"
+              for m in models if not MODEL_ID_RE.fullmatch(m["model_id"])]
+    named_by_id = sum(m["canonical_name"] == m["model_id"] for m in models)
+    warnings = ([f"rule23: {named_by_id} of {len(models)} models are named by their model_id"]
+                if named_by_id else [])
+    return errors, warnings
+
+
 def check_rule10_no_epoch_columns(tables: dict) -> list:
     errors = []
     for table in CORE_TABLES:
@@ -614,6 +630,9 @@ def validate_tables(tables: dict, today: date, core_dir: Path = schema.CORE_DIR,
     errors += check_rule19_citations(tables)
     errors += check_rule20_succession(tables)
     errors += check_rule22_adoption(tables)
+    e23, w23 = check_rule23_model_ids(tables)
+    errors += e23
+    warnings += w23
     return errors, warnings
 
 
