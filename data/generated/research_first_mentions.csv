@@ -64,6 +64,7 @@ cosmos3-nano,Cosmos3-Nano,Cosmos3,open_weights,2026-03-10,2026-03-10,2026-06-26,
 cosmos3-super,Cosmos3-Super,Cosmos3-Super,open_weights,2026-03-10,2026-03-10,2026-06-24,2606.23743,106
 d1-3b,d1-3B,d1,open_weights,2026-10-05,2026-10-05,2026-11-01,2611.01631,27
 deepseek-chat-v3-1,deepseek-chat-v3.1,DeepSeek-V3.1,open_weights,2025-08-21,2025-08-21,2025-11-25,2511.19874,96
+deepseek-coder-33b-instruct,deepseek-coder-33b-instruct,deepseek,open_weights,2023-11-01,2023-11-01,2026-12-21,2604.11465,1146
 deepseek-coder-6-7b-instruct,deepseek-coder-6.7b-instruct,deepseek,open_weights,2023-10-29,2023-10-29,2026-08-31,2508.04865,1037
 deepseek-coder-7b-instruct-v1-5,deepseek-coder-7b-instruct-v1.5,deepseek-v1.5,open_weights,2024-01-25,2024-01-25,2025-03-20,2503.11921,420
 deepseek-coder-v2-instruct,DeepSeek-Coder-V2-Instruct,DeepSeek-V2,open_weights,2024-06-14,2024-06-14,2024-10-21,2410.15966,129
@@ -157,7 +158,9 @@ gemini-3-pro,Gemini 3 Pro,Gemini 3,api_only,,2025-11-18,2025-11-23,2511.18302,5
 gemini-4-argon,Gemini 4 Argon,Gemini 4 Argon,api_only,,2026-10-13,2026-10-01,2609.40324,-12
 gemini-4-carbon,Gemini 4 Carbon,Gemini 4 Carbon,api_only,,2026-11-10,2026-11-18,2611.25228,8
 gemini-4-hydrogen,Gemini 4 Hydrogen,Gemini 4 Hydrogen,api_only,,2026-11-12,2026-12-04,2612.08345,22
+gemini-4-live,Gemini 4 Live,Gemini 4 Live,api_only,,2026-11-18,2026-12-19,2612.32416,31
 gemini-4-neon,Gemini 4 Neon,Gemini 4 Neon,api_only,,2026-11-18,2026-11-27,2611.37936,9
+gemini-nano-banana-3,Nano Banana 3,Banana 3,api_only,,2026-12-08,2026-12-10,2612.17346,2
 gemma-2-27b-it,Gemma 2 27B,Gemma 2,open_weights,2024-07-13,2024-07-13,2024-08-19,2408.05147,37
 gemma-2-2b-it,Gemma 2 2B,Gemma 2,open_weights,2024-07-16,2024-07-16,2024-11-02,2410.19278,109
 gemma-2-9b-it,Gemma 2 9B,Gemma 2,open_weights,2024-06-24,2024-06-24,2024-07-19,2407.14371,25
@@ -286,8 +289,10 @@ hy4-flash,Hy4 flash,Hy4,open_weights,2026-11-16,2026-11-16,2026-11-25,2611.34776
 hy4-flash-base,Hy4-flash-base,Hy4,open_weights,2026-11-17,2026-11-17,2026-12-12,2612.19608,25
 hy4-preview,hy4-preview,Hy4,open_weights,2026-08-28,2026-08-28,2026-09-03,2609.04128,6
 inkling-2-mini,Inkling 2 Mini,Inkling 2,open_weights,2026-11-20,2026-11-20,2026-12-07,2612.10513,17
+inkling-2-small,inkling-2-small:free,inkling-2-small:free,open_weights,2026-11-05,2026-11-05,2026-12-19,2612.32598,44
 instructblip-vicuna-7b,instructblip-vicuna-7b,instructblip-vicuna,open_weights,2023-05-22,2023-05-22,2025-01-14,2501.09039,603
 intellect-3,INTELLECT-3,INTELLECT-3,open_weights,2025-11-26,2025-11-26,2025-12-18,2512.16144,22
+intellect-4,INTELLECT-4,INTELLECT-4,open_weights,2026-12-18,2026-12-18,2026-12-21,2612.35428,3
 intern-decision-4b,Intern-Decision-4B,Intern-Decision,open_weights,2026-09-26,2026-09-26,2026-11-12,2611.16565,47
 intern-s1,Intern-S1,Intern-S1,open_weights,2025-07-24,2025-07-24,2025-08-24,2508.15763,31
 intern-s1-pro,Intern-S1-Pro,Intern-S1,open_weights,2026-02-02,2026-02-02,2026-04-02,2603.25040,59
@@ -577,6 +582,7 @@ qwen3-6-plus,qwen3.6-plus,qwen3.6,api_only,,2026-04-02,2026-04-27,2604.23972,25
 qwen3-7-flash,Qwen3.7 Flash,Qwen3.7,api_only,,2026-07-15,2026-08-18,2608.17684,34
 qwen3-7-max,Qwen3.7-Max,Qwen3.7,api_only,,2026-05-21,2026-07-07,2607.06820,47
 qwen3-7-plus,qwen3.7-plus,Qwen3.7,api_only,,2026-06-02,2026-06-22,2606.22872,20
+qwen3-8-2-4t-a95b,Qwen3.8-2.4T-A95B,qwen3.8,open_weights,2026-08-12,2026-08-12,2026-12-21,2612.07307,131
 qwen3-8-27b,qwen3.8-27b,qwen3.8,open_weights,2026-08-14,2026-08-14,2026-08-20,2608.21460,6
 qwen3-8-flash,qwen3.8-flash,qwen3.8,api_only,,2026-08-26,2026-10-09,2610.13075,44
 qwen3-8-flash-next,Qwen3.8-Flash-Next,Qwen3.8-Next,open_weights,2026-08-27,2026-08-27,2026-08-31,2608.30320,4
@@ -622,6 +628,7 @@ sarvam-105b,sarvam-105b,sarvam,open_weights,2026-03-03,2026-03-03,2026-08-15,260
 sarvam-30b,sarvam-30b,sarvam,open_weights,2026-03-03,2026-03-03,2026-05-28,2605.29379,86
 seed-1-6,Seed 1.6,Seed 1.6,api_only,,2025-10-15,2025-09-30,2509.26378,-15
 seed-1-6-flash,seed-1.6-flash,seed-1.6,api_only,,2025-08-28,2026-03-23,2603.22582,207
+seed-2-0-lite,Seed-2.0-Lite,Seed-2.0,api_only,,2026-02-14,2026-12-02,2612.04244,291
 seed-2-0-mini,Seed-2.0-mini,Seed-2.0,api_only,,2026-02-14,2026-11-19,2611.26409,278
 seed-oss-36b-instruct,Seed-OSS-36B-Instruct,Seed-OSS,open_weights,2025-08-20,2025-08-20,2026-02-24,2601.03868,188
 sensenova-mars-32b,SenseNova-MARS-32B,SenseNova-MARS,open_weights,2026-01-29,2026-01-29,2026-01-25,2512.24330,-4

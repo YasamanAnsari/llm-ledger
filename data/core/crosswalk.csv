@@ -426,6 +426,7 @@ claude-opus-5-5,models_dev,venice/claude-opus-5-5
 claude-opus-5-5,openrouter,anthropic/claude-opus-5.5
 claude-opus-5-6,anthropic_api,claude-opus-5-6
 claude-opus-5-6,epoch,Claude Opus 5.6
+claude-opus-5-6,models_dev,abacus/claude-opus-5-6
 claude-opus-5-6,models_dev,anthropic/claude-opus-5-6
 claude-opus-5-6,openrouter,anthropic/claude-opus-5.6
 claude-sonnet-4,epoch,Claude Sonnet 4
@@ -459,6 +460,7 @@ claude-sonnet-5-5,models_dev,venice/claude-sonnet-5-5
 claude-sonnet-5-5,openrouter,anthropic/claude-sonnet-5.5
 claude-sonnet-5-6,anthropic_api,claude-sonnet-5-6
 claude-sonnet-5-6,epoch,Claude Sonnet 5.6
+claude-sonnet-5-6,models_dev,abacus/claude-sonnet-5-6
 claude-sonnet-5-6,models_dev,anthropic/claude-sonnet-5-6
 claude-sonnet-5-6,openrouter,anthropic/claude-sonnet-5.6
 coda-v0-instruct,huggingface,Salesforce/CoDA-v0-Instruct
@@ -2199,6 +2201,7 @@ infindo-qwen3-32b-preview,huggingface,infly/INFIndo-Qwen3-32B-Preview
 infinity-instruct-3m-0625-llama3-8b-coig-p,huggingface,m-a-p/Infinity-Instruct-3M-0625-Llama3-8B-COIG-P
 infinity-parser2-flash,huggingface,infly/Infinity-Parser2-Flash
 infinity-parser2-pro,huggingface,infly/Infinity-Parser2-Pro
+infinity-parser3-preview,huggingface,infly/Infinity-Parser3-Preview
 inflogic-qwen2-5-32b-rl-preview,huggingface,infly/INFLogic-Qwen2.5-32B-RL-Preview
 inkling,epoch,Inkling
 inkling,huggingface,thinkingmachines/Inkling
@@ -3635,6 +3638,7 @@ nekomata-7b-pfn-qfin,huggingface,pfnet/nekomata-7b-pfn-qfin
 nekomata-7b-pfn-qfin,openalex,W4394906428
 nekomata-7b-pfn-qfin,semantic_scholar,01c438352d262c09eed6d7beb007b9a81d4000bd
 nekomata-7b-pfn-qfin-inst-merge,huggingface,pfnet/nekomata-7b-pfn-qfin-inst-merge
+nemochonk-flash-422b-a24b-preview,huggingface,mistralai/NemoChonk-Flash-422B-A24B-Preview
 nemochonk-nano-95b-a7b-preview,huggingface,mistralai/NemoChonk-Nano-95B-A7B-Preview
 nemotron-3-5-bolt-e4b,epoch,Nemotron 3.5 Bolt E4B
 nemotron-3-5-bolt-e4b,models_dev,nvidia/nvidia/nemotron-3.5-bolt-e4b
@@ -4771,6 +4775,7 @@ sa2va-qwen3-vl-4b,huggingface,ByteDance/Sa2VA-Qwen3-VL-4B
 sa2va-qwen3-vl-4b,semantic_scholar,9008b6df6ad1fbf93406911de8d6f233795d5e31
 sa2va-qwen3-vl-4b-sam3,huggingface,ByteDance/Sa2VA-Qwen3-VL-4B-SAM3
 sage-decision-1-5-27b,huggingface,internlm/Sage-Decision-1.5-27B
+sage-decision-1-5-4b,huggingface,internlm/Sage-Decision-1.5-4B
 sage-evolve-35b,huggingface,internlm/Sage-Evolve-35B
 sage-ft-mixtral-8x7b,huggingface,apple/sage-ft-mixtral-8x7b
 sage-ft-mixtral-8x7b,semantic_scholar,cbb8faf4d2e529d5351a68c5f326bae42b95e825
@@ -5443,3 +5448,4 @@ zwz-7b,huggingface,inclusionAI/ZwZ-7B
 zwz-8b,huggingface,inclusionAI/ZwZ-8B
 zwz-8b,openalex,W7128783650
 zwz-8b,semantic_scholar,aae314ed369470c64e3f101526049f1814b18c16
+zwz2-27b-qwen3-8,huggingface,inclusionAI/ZwZ2-27B-Qwen3.8

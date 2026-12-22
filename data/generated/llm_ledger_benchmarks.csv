@@ -760,6 +760,11 @@ claude-opus-5-5,Claude Opus 5.5,anthropic,api_only,SimpleBench,claude-opus-5-5_u
 claude-opus-5-5,Claude Opus 5.5,anthropic,api_only,SimpleQA Verified,claude-opus-5-5_max,CgLfiGcNwMPVzxr8GdNUAK,crosswalk,0.722,true,2026-12-22
 claude-opus-5-5,Claude Opus 5.5,anthropic,api_only,SpireClimb,claude-opus-5-5_max,steambench-sts1-a20h-789f946c67a789f5+steambench-sts2-a10-9e1b6c3dac713992,crosswalk,0.058333333333333334,true,2026-12-22
 claude-opus-5-5,Claude Opus 5.5,anthropic,api_only,WeirdML v3,claude-opus-5-5_xhigh,,crosswalk,0.49830967402597404,true,2026-12-22
+claude-opus-5-6,Claude Opus 5.6,anthropic,api_only,Chess Puzzles,claude-opus-5-6_max,WV5cVzREewcyMvrHWU8yix,crosswalk,0.8,true,2026-12-22
+claude-opus-5-6,Claude Opus 5.6,anthropic,api_only,Furniture Assembly,claude-opus-5-6_max,Dokz4nu3Zw7Bg8AHyiQPtQ,crosswalk,0.9416666666666667,true,2026-12-22
+claude-opus-5-6,Claude Opus 5.6,anthropic,api_only,Mystery Game Puzzles,claude-opus-5-6_max,cUZbu6hbeZbvBFaEb2RHfZ,crosswalk,0.98,true,2026-12-22
+claude-opus-5-6,Claude Opus 5.6,anthropic,api_only,OTIS Mock AIME 2024-2025,claude-opus-5-6_max,KZUmSJGtPtQWU7RQykF6at,crosswalk,1.0,true,2026-12-22
+claude-opus-5-6,Claude Opus 5.6,anthropic,api_only,SimpleQA Verified,claude-opus-5-6_max,d5tsuHzE7Gu3UkKXDm6C5f,crosswalk,0.891,true,2026-12-22
 claude-sonnet-4,Claude Sonnet 4,anthropic,api_only,ARC-AGI,claude-sonnet-4-20250514,recXVePhVjOhYoNSC,crosswalk,0.2383,true,2026-12-22
 claude-sonnet-4,Claude Sonnet 4,anthropic,api_only,ARC-AGI,claude-sonnet-4-20250514_16K,rec00IX4WEZ6XvDQd,crosswalk,0.4,true,2026-12-22
 claude-sonnet-4,Claude Sonnet 4,anthropic,api_only,ARC-AGI,claude-sonnet-4-20250514_1K,recs4iQhoJgUrLWrd,crosswalk,0.28,true,2026-12-22
@@ -977,6 +982,11 @@ claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api_only,SimpleBench,claude-sonnet
 claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api_only,SimpleQA Verified,claude-sonnet-5-5_max,GtJ5yd3ZPQ7HVcm6Q9ssQz,crosswalk,0.465,true,2026-12-22
 claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api_only,SpireClimb,claude-sonnet-5-5_max,steambench-sts1-a20h-e8f930bf4d4f1a14+steambench-sts2-a10-5db0e95e99f6b21c,crosswalk,0.013333333333333334,true,2026-12-22
 claude-sonnet-5-5,Claude Sonnet 5.5,anthropic,api_only,WeirdML v3,claude-sonnet-5-5_xhigh,,crosswalk,0.36991362034632036,true,2026-12-22
+claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,api_only,Chess Puzzles,claude-sonnet-5-6_max,Cr6CZpMDryRjYo4ddozeac,crosswalk,0.57,true,2026-12-22
+claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,api_only,Furniture Assembly,claude-sonnet-5-6_max,huCsZRVcHSA8bPTetqYTRY,crosswalk,0.875,true,2026-12-22
+claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,api_only,Mystery Game Puzzles,claude-sonnet-5-6_max,XRMgCBDsg8CQhg5mftiDWW,crosswalk,0.86,true,2026-12-22
+claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,api_only,OTIS Mock AIME 2024-2025,claude-sonnet-5-6_max,Uoa4tdieE5yabYxHo7DXGC,crosswalk,1.0,true,2026-12-22
+claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,api_only,SimpleQA Verified,claude-sonnet-5-6_max,PNnhoWpMf4AsU8n93S8T5X,crosswalk,0.724,true,2026-12-22
 codestral,Codestral,mistral,open_weights,Aider polyglot,codestral-2501,recqT3OZg5zjaI5oE,crosswalk,11.1,true,2026-12-22
 cohere-command-a,Cohere Command A,cohere,open_weights,Aider polyglot,c4ai-command-a-03-2025,recObZ1Vigx8xfynx,crosswalk,12.0,true,2026-12-22
 cohere-command-a,Cohere Command A,cohere,open_weights,DTBench,c4ai-command-a-03-2025,,crosswalk,0.6133,true,2026-12-22
@@ -1695,6 +1705,14 @@ gemini-4-neon,Gemini 4 Neon,google,api_only,Remote Labor Index,gemini-4-neon_unk
 gemini-4-neon,Gemini 4 Neon,google,api_only,SimpleBench,gemini-4-neon_unknown,recbPninPo45f6Vpe,crosswalk,0.9440000000000001,true,2026-12-22
 gemini-4-neon,Gemini 4 Neon,google,api_only,SimpleQA Verified,gemini-4-neon_xhigh,oNv3qiZwkezTmFHngNKsne,crosswalk,0.752,true,2026-12-22
 gemini-4-neon,Gemini 4 Neon,google,api_only,SpireClimb,gemini-4-neon_xhigh,steambench-sts1-a20h-397ab5111bed8238+steambench-sts2-a10-9a3c306b24777d4b,crosswalk,0.5116666666666667,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,Chess Puzzles,gemini-helium_xhigh,jd9D9VjCZBbxQKYFHvJmhG,name,0.76,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,EBR-bench,gemini-helium_xhigh,FcH4uF2BrAaJ3KKnDeaSGN,name,0.6095238095238095,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,FrontierMath-Tier-4-v2-Private,gemini-helium_xhigh,HLRhMCYMkNcR7uhet4imxV,name,0.8780487804878049,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,FrontierMath-Tiers-1-3-v2-Private,gemini-helium_xhigh,KV7uL4J6xCtWdSt5gs9MpN,name,0.887719298245614,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,Furniture Assembly,gemini-helium_xhigh,o7DfT4g4ETq4gACc6diHta,name,0.7666666666666667,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,GPQA diamond,gemini-helium_xhigh,2xXWrBVNs7hQ9AHubDvMSt,name,0.9362373737373737,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,OTIS Mock AIME 2024-2025,gemini-helium_xhigh,KFUNtyN4JM4xSTYkgsgzVt,name,1.0,true,2026-12-22
+gemini-helium,Gemini Helium,google,api_only,SimpleQA Verified,gemini-helium_xhigh,kMhLupVGjSzXSGmQnomweN,name,0.727,true,2026-12-22
 gemma-2-27b-it,Gemma 2 27B,google,open_weights,DTBench,gemma-2-27b,,crosswalk,0.48,true,2026-12-22
 gemma-2-27b-it,Gemma 2 27B,google,open_weights,GPQA diamond,gemma-2-27b-it,ZUJxsJDpHnLXxNiDcvj22W,crosswalk,0.3648989898989899,true,2026-12-22
 gemma-2-27b-it,Gemma 2 27B,google,open_weights,LMCA,gemma-2-27b,,crosswalk,7.1,true,2026-12-22

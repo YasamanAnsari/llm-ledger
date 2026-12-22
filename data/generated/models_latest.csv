@@ -1,6 +1,7 @@
 first_public_availability_date,first_availability_via,first_availability_confidence,model_id,canonical_name,developer_org_id,family,variant_role,model_type,access_type,license_family
 2026-12-21,api_ga,verified,claude-opus-5-6,Claude Opus 5.6,anthropic,Claude 5.6,,vlm,api_only,proprietary
 2026-12-21,api_ga,verified,claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,Claude 5.6,,vlm,api_only,proprietary
+2026-12-21,weights_released,inferred,infinity-parser3-preview,Infinity-Parser3-Preview,inf-tech,Infinity-Parser3,,vlm,open_weights,osi_approved
 2026-12-18,api_ga,inferred,gemini-helium,Gemini Helium,google,Gemini Helium,,vlm,api_only,proprietary
 2026-12-18,api_ga,inferred,gpt-live-1-2,GPT-Live-1.2,openai,GPT-Live-1.2,,llm,api_only,
 2026-12-18,consumer_rollout,inferred,gpt-live-1-2-quip,GPT-Live-1.2 Quip,openai,GPT-Live-1.2 Quip,,llm,api_only,
@@ -8,9 +9,11 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-18,weights_released,inferred,muse-glimmer-1-5,Muse Glimmer 1.5,meta,Muse Glimmer 1.5,,vlm,open_weights,
 2026-12-17,weights_released,inferred,mistral-5-flash,Mistral 5 Flash,mistral,Mistral 5,mini,vlm,open_weights,
 2026-12-17,weights_released,inferred,mistral-5-nano,Mistral 5 Nano,mistral,Mistral 5,nano,vlm,open_weights,
+2026-12-16,weights_released,inferred,nemochonk-flash-422b-a24b-preview,NemoChonk-Flash-422B-A24B-Preview,mistral,NemoChonk,mini,vlm,open_weights,
 2026-12-16,weights_released,inferred,nemochonk-nano-95b-a7b-preview,NemoChonk-Nano-95B-A7B-Preview,mistral,NemoChonk,nano,vlm,open_weights,
 2026-12-15,api_ga,inferred,fugu-max,Fugu Max,sakana,Fugu,,vlm,api_only,proprietary
 2026-12-15,weights_released,inferred,sage-decision-1-5-27b,Sage-Decision-1.5-27B,shanghai-ai-lab,Sage-Decision-1.5,,vlm,open_weights,osi_approved
+2026-12-15,weights_released,inferred,sage-decision-1-5-4b,Sage-Decision-1.5-4B,shanghai-ai-lab,Sage-Decision-1.5,,vlm,open_weights,osi_approved
 2026-12-14,weights_released,inferred,nex-ic,Nex-IC,nex-agi,Nex-IC,,vlm,open_weights,osi_approved
 2026-12-14,weights_released,inferred,nex-ic-flash,Nex-IC-Flash,nex-agi,Nex-IC,mini,vlm,open_weights,
 2026-12-12,weights_released,inferred,rwkv7-g1n-13-3b,RWKV7-G1n-13.3B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
@@ -43,6 +46,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-01,weights_released,inferred,singvl-s1-27b,SingVL_S1_27B,ant-group,SingVL_S1,,vlm,open_weights,osi_approved
 2026-12-01,api_ga,inferred,step-5,Step 5,stepfun,Step 5,,vlm,api_only,proprietary
 2026-11-30,weights_released,inferred,dr-tulu2-4b,DR-Tulu2-4B,allenai,DR-Tulu2,,llm,open_weights,osi_approved
+2026-11-30,weights_released,inferred,zwz2-27b-qwen3-8,ZwZ2-27B-Qwen3.8,ant-group,ZwZ2-Qwen3.8,,vlm,open_weights,
 2026-11-27,weights_released,inferred,bienenelfe-mini-base,Bienenelfe-Mini-Base,aleph-alpha,Bienenelfe,base,llm,open_weights,osi_approved
 2026-11-27,weights_released,inferred,bienenelfe-mini-sft,Bienenelfe-Mini-SFT,aleph-alpha,Bienenelfe,instruct,llm,open_weights,osi_approved
 2026-11-27,weights_released,inferred,sage-med-preview,Sage-Med-Preview,shanghai-ai-lab,Sage-Med,,vlm,open_weights,

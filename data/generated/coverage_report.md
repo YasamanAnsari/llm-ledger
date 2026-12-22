@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2246; events: 3468
-- Models: curated 73, corroborated 758, single-source 1415
-- Event confidence: verified 1328, inferred 2134, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 519 of 1975
+- Models: 2250; events: 3472
+- Models: curated 73, corroborated 758, single-source 1419
+- Event confidence: verified 1328, inferred 2138, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 521 of 1979
 
 ## By organization
 
@@ -23,14 +23,14 @@ as settled.
 | OpenAI | 86 | 346 | 19 | 56 | 11 | 71% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 78 | 78 | 0 | 0 | 78 | 0% |
-| Ant Group | 71 | 87 | 0 | 35 | 36 | 45% |
+| Ant Group | 72 | 88 | 0 | 35 | 37 | 44% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Meta | 66 | 139 | 4 | 31 | 31 | 35% |
+| Mistral | 66 | 133 | 4 | 34 | 28 | 41% |
 | RWKV | 66 | 66 | 0 | 4 | 62 | 6% |
-| Mistral | 65 | 132 | 4 | 34 | 27 | 42% |
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
-| Shanghai AI Lab | 56 | 56 | 0 | 13 | 43 | 23% |
+| Shanghai AI Lab | 57 | 57 | 0 | 13 | 44 | 23% |
 | IBM | 51 | 56 | 0 | 4 | 47 | 7% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | NVIDIA | 50 | 72 | 0 | 15 | 35 | 22% |
@@ -72,10 +72,10 @@ as settled.
 | LG AI Research | 14 | 14 | 0 | 2 | 12 | 14% |
 | Meituan | 14 | 17 | 0 | 9 | 5 | 53% |
 | Zyphra | 14 | 14 | 0 | 0 | 14 | 0% |
+| INF | 12 | 12 | 0 | 1 | 11 | 8% |
 | Kuaishou | 12 | 13 | 0 | 6 | 6 | 46% |
 | Nex | 12 | 18 | 0 | 6 | 6 | 50% |
 | Baichuan | 11 | 11 | 0 | 5 | 6 | 45% |
-| INF | 11 | 11 | 0 | 1 | 10 | 9% |
 | Amazon | 10 | 20 | 0 | 6 | 4 | 30% |
 | RedNote | 10 | 12 | 0 | 1 | 9 | 17% |
 | ServiceNow | 10 | 10 | 0 | 1 | 9 | 10% |
@@ -102,7 +102,7 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1957 | 459 | 1497 | 1 |
+| weights_released | 1961 | 459 | 1501 | 1 |
 | platform_availability | 394 | 384 | 8 | 2 |
 | retired | 394 | 234 | 160 | 0 |
 | announced | 285 | 61 | 223 | 1 |
@@ -130,7 +130,7 @@ Declined in the 7 days to 2026-12-22, by reason:
 | no_dated_event | 36 |
 | third_party_claim | 20 |
 | budget | 10 |
-| community_lead | 10 |
+| community_lead | 8 |
 | never_cataloged | 7 |
 | launch_event_required | 5 |
 | not_a_model | 3 |
