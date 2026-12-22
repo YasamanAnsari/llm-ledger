@@ -25,6 +25,17 @@ catalog_unmapped_vendor,openrouter,radixark,ledger,,,e.g. daisyrose-27b; add to 
 catalog_unmapped_vendor,openrouter,recursive,ledger,,,e.g. flint-v1-1; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 catalog_unmapped_vendor,openrouter,ricursiveai,ledger,,,e.g. ripple-65b-preview; add to orgs_seed.PROVIDER_TO_ORG or dismiss
 catalog_unmapped_vendor,openrouter,subquadratic,ledger,,,e.g. subq-savant-1-5; add to orgs_seed.PROVIDER_TO_ORG or dismiss
+duplicate_lead,ledger,command-a,ledger,cohere-command-a,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,nemotron-3-5-bolt-e4b,ledger,nvidia-nemotron-3-5-bolt-e4b,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,nemotron-3-nano-30b-a3b,ledger,nvidia-nemotron-3-nano-30b-a3b,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,nemotron-3-super-120b-a12b,ledger,nvidia-nemotron-3-super-120b-a12b,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,nemotron-3-ultra-550b-a55b,ledger,nvidia-nemotron-3-ultra-550b-a55b,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,seed-1-6,ledger,doubao-seed-1-6,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,seed-1-6-flash,ledger,doubao-seed-1-6-flash,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,seed-2-0-code,ledger,doubao-seed-2-0-code,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,seed-2-0-lite,ledger,doubao-seed-2-0-lite,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,seed-2-0-mini,ledger,doubao-seed-2-0-mini,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
+duplicate_lead,ledger,seed-2-1-turbo,ledger,doubao-seed-2-1-turbo,,"ids differ only by a brand word; if one model, fold one into the other with repair.merge_models, else reject"
 fuzzy_match,epoch,allam-7b,ledger_cluster,allam-2-7b,94.1,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,claude-3-5-sonnet,ledger_cluster,claude-4-5-sonnet,94.1,92-97 band: confirm or reject before crosswalking
 fuzzy_match,epoch,claude-3-opus,ledger_cluster,claude-4-opus,92.3,92-97 band: confirm or reject before crosswalking
@@ -276,6 +287,7 @@ hf_unmapped_namespace,huggingface,rwb-ai,,,,1 in-scope repos naming no base mode
 hf_unmapped_namespace,huggingface,sKT-Ai-Labs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,sapientinc,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,sapienzanlp,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,soketlabs,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,sshleifer,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,starvector,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,summerAIO,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -699,6 +711,14 @@ paper_lead,ledger,shanghai-ai-lab/CapRL,arxiv,https://arxiv.org/abs/2509.22647,,
 paper_lead,ledger,shanghai-ai-lab/Intern-Decision,arxiv,https://arxiv.org/abs/2610.22131,,"v1 2026-10-15 'Intern-Decision: Efficient Multimodal Decision Making with Autoregressive Masked Language Modeling'; family first available 2026-09-26; members: intern-decision-0-8b, intern-decision-2b, intern-decision-4b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,shanghai-ai-lab/Intern-S1,arxiv,https://arxiv.org/abs/2508.15763,,"v1 2025-08-21 'Intern-S1: A Scientific Multimodal Foundation Model'; family first available 2025-07-24; members: intern-s1, intern-s1-mini, intern-s1-pro; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,shanghai-ai-lab/Intern-S2-Mobius,arxiv,https://arxiv.org/abs/2608.14290,,"v1 2026-08-14 'Intern-S2-Mobius: Foundation Model with Decoupled Knowledge and Reasoning'; family first available 2026-07-29; members: intern-s2-mobius; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,shanghai-ai-lab/JanusCoder,arxiv,https://arxiv.org/abs/2510.23538,,"v1 2025-10-27 'JanusCoder: Towards a Foundational Visual-Programmatic Interface for Code Intelligence'; family first available 2025-10-27; members: januscoder-14b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,shanghai-ai-lab/Sage-Evolve,arxiv,https://arxiv.org/abs/2612.24800,,"v1 2026-12-15 'Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation'; family first available 2026-12-03; members: sage-evolve-35b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,shanghai-ai-lab/Sage-Med,arxiv,https://arxiv.org/abs/2611.34575,,"v1 2026-11-25 'Sage-Med: Scaling Medical Multimodal Intelligence'; family first available 2026-11-27; members: sage-med-preview; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,shanghai-ai-lab/Spatial-SSRL,arxiv,https://arxiv.org/abs/2510.27606,,"v1 2025-10-31 'Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning'; family first available 2025-10-29; members: spatial-ssrl-3b, spatial-ssrl-7b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,shanghai-ai-lab/internlm-xcomposer,arxiv,https://arxiv.org/abs/2309.15112,,"v1 2023-09-26 'InternLM-XComposer: A Vision-Language Large Model for Advanced Text-image Comprehension and Composition'; family first available 2023-09-26; members: internlm-xcomposer-7b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,shanghai-ai-lab/internlm-xcomposer2,arxiv,https://arxiv.org/abs/2401.16420,,"v1 2024-01-29 'InternLM-XComposer2: Mastering Free-form Text-Image Composition and Comprehension in Vision-Language Large Model'; family first available 2024-01-25; members: internlm-xcomposer2-7b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,shanghai-ai-lab/internlm2,arxiv,https://arxiv.org/abs/2403.17297,,"v1 2024-03-26 'InternLM2 Technical Report'; family first available 2024-01-10; members: internlm2-20b, internlm2-7b, internlm2-base-20b, internlm2-base-7b, internlm2-chat-20b, internlm2-chat-7b ...; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,skywork/Skywork,arxiv,https://arxiv.org/abs/2310.19341,,"v1 2023-10-30 'Skywork: A More Open Bilingual Foundation Model'; family first available 2023-10-22; members: skywork-13b-base; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,skywork/Skywork-Math,arxiv,https://arxiv.org/abs/2407.08348,,"v1 2024-07-11 'Skywork-Math: Data Scaling Laws for Mathematical Reasoning in Large Language Models -- The Story Goes On'; family first available 2023-10-24; members: skywork-13b-math; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,skywork/Skywork-MoE,arxiv,https://arxiv.org/abs/2406.06563,,"v1 2024-06-03 'Skywork-MoE: A Deep Dive into Training Techniques for Mixture-of-Experts Language Models'; family first available 2024-05-31; members: skywork-moe-base; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,skywork/Skywork-R1V,arxiv,https://arxiv.org/abs/2504.05599,,"v1 2025-04-08 'Skywork R1V: Pioneering Multimodal Reasoning with Chain-of-Thought'; family first available 2025-03-17; members: skywork-r1v-38b; add paper_published to the model the paper describes, or reject"
@@ -737,12 +757,11 @@ predecessor_lead,ledger,doubao-seed-1-8,ledger,doubao-seed-1-6,,"Doubao-Seed-1.6
 predecessor_lead,ledger,doubao-seed-2-1-pro,ledger,doubao-seed-2-0-pro,,"Doubao-Seed-2.0 (2026-02-14) -> Doubao Seed 2.1 (2026-06-23); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,exaone-3-5-7-8b-instruct,ledger,exaone-3-0-7-8b-instruct,,"EXAONE-3.0 (2024-07-31) -> EXAONE-3.5 (2024-12-01); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,exaone-4-0-1-32b,ledger,exaone-4-0-32b,,"EXAONE-4.0 (2025-07-11) -> EXAONE-4.0.1 (2025-07-29); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,fable-5-2,ledger,fable-5-1,,"Fable 5.1 (undated) -> Fable 5.2 (undated); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,gemini-2-5-flash,ledger,gemini-2-0-flash,,"Gemini 2.0 (2025-02-05) -> Gemini 2.5 (2025-06-17); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,gemini-2-5-flash-lite,ledger,gemini-2-0-flash-lite,,"Gemini 2.0 (2025-02-25) -> Gemini 2.5 (2025-07-22); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,gemini-3-1-flash-lite,ledger,gemini-2-5-flash-lite,,"Gemini 2.5 (2025-07-22) -> Gemini 3.1 (2026-05-07); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,gemini-3-1-pro,ledger,gemini-3-pro,,"Gemini 3 (2025-11-18) -> Gemini 3.1 (2026-02-19); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,gemini-3-1-pro-preview,ledger,gemini-2-5-pro-preview,,"gemini-2.5 (2025-06-05) -> gemini-3-1 (2026-02-19); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,gemini-3-1-pro-preview,ledger,gemini-2-5-pro-preview,,"gemini-2.5 (2025-06-05) -> Gemini 3.1 (2026-02-19); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,gemini-3-5-flash,ledger,gemini-3-flash,,"Gemini 3 (2025-12-17) -> Gemini 3.5 (2026-05-19); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,gemini-3-5-flash-lite,ledger,gemini-3-1-flash-lite,,"Gemini 3.1 (2026-05-07) -> Gemini 3.5 (2026-07-21); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,gemini-3-6-flash,ledger,gemini-3-5-flash,,"Gemini 3.5 (2026-05-19) -> Gemini 3.6 (2026-07-21); set predecessor_id / successor_id in models.csv, or reject"
@@ -783,7 +802,7 @@ predecessor_lead,ledger,grok-3,ledger,grok-1,,"grok-1 (2024-03-17) -> Grok 3 (20
 predecessor_lead,ledger,grok-4-5,ledger,grok-4-3,,"grok-4.3 (2026-04-17) -> Grok 4.5 (2026-07-08); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,grok-4-6,ledger,grok-4-5,,"Grok 4.5 (2026-07-08) -> Grok 4.6 (2026-08-12); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,grok-4-7,ledger,grok-4-6,,"Grok 4.6 (2026-08-12) -> Grok 4.7 (2026-09-21); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,hy4-preview,ledger,hy3-preview,,"Hy3 (2026-04-20) -> hy4 (2026-08-28); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,hy4-preview,ledger,hy3-preview,,"Hy3 (2026-04-20) -> Hy4 (2026-08-28); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,intellect-3,ledger,intellect-1,,"INTELLECT-1 (2024-11-28) -> INTELLECT-3 (2025-11-26); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,intellect-3-1,ledger,intellect-3,,"INTELLECT-3 (2025-11-26) -> INTELLECT-3.1 (2026-01-20); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,intellect-4,ledger,intellect-3-1,,"INTELLECT-3.1 (2026-01-20) -> INTELLECT-4 (2026-12-18); set predecessor_id / successor_id in models.csv, or reject"
@@ -814,8 +833,8 @@ predecessor_lead,ledger,llama-3-1-70b-instruct,ledger,llama-3-70b-instruct,,"Lla
 predecessor_lead,ledger,llama-3-1-8b-instruct,ledger,llama-3-8b-instruct,,"Llama 3 (2024-07-23) -> Llama 3.1 (2024-07-23); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,llama-3-3-70b-instruct,ledger,llama-3-1-70b-instruct,,"Llama 3.1 (2024-07-23) -> Llama 3.3 (2024-12-06); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,longcat-2-5,ledger,longcat-2-0,,"LongCat-2.0 (2026-06-30) -> LongCat-2.5 (2026-11-04); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,mercury-2-5,ledger,mercury-2,,"mercury-2 (2026-02-24) -> mercury-2.5 (2026-09-08); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,mercury-3,ledger,mercury-2-5,,"mercury-2.5 (2026-09-08) -> mercury-3 (2026-10-16); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,mercury-2-5,ledger,mercury-2,,"Mercury 2 (2026-02-24) -> mercury-2.5 (2026-09-08); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,mercury-3,ledger,mercury-2-5,,"mercury-2.5 (2026-09-08) -> Mercury 3 (2026-10-16); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,mimo-v2-5-pro,ledger,mimo-v2-pro,,"MiMo-V2 (2026-03-18) -> MiMo-V2.5 (2026-04-22); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,mimo-v2-6-flash,ledger,mimo-v2-flash,,"MiMo-V2 (2025-12-16) -> mimo-v2.6 (2026-09-22); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,mimo-v2-6-pro,ledger,mimo-v2-5-pro,,"MiMo-V2.5 (2026-04-22) -> mimo-v2.6 (2026-09-22); set predecessor_id / successor_id in models.csv, or reject"
@@ -827,7 +846,7 @@ predecessor_lead,ledger,minimax-m2,ledger,minimax-m1,,"MiniMax-M1 (2025-06-17) -
 predecessor_lead,ledger,minimax-m2-5,ledger,minimax-m2,,"MiniMax-M2 (2025-10-27) -> MiniMax-M2.5 (2026-02-12); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,minimax-m2-7,ledger,minimax-m2-5,,"MiniMax-M2.5 (2026-02-12) -> MiniMax-M2.7 (2026-03-18); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,minimax-m3,ledger,minimax-m2-7,,"MiniMax-M2.7 (2026-03-18) -> MiniMax-M3 (2026-06-01); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,minimax-m4,ledger,minimax-m3,,"MiniMax-M3 (2026-06-01) -> minimax-m4 (2026-12-03); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,minimax-m4,ledger,minimax-m3,,"MiniMax-M3 (2026-06-01) -> MiniMax M4 (2026-12-03); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,molmo3-4b,ledger,molmo2-4b,,"Molmo2 (2025-12-14) -> Molmo3 (2026-11-24); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,molmo3-8b,ledger,molmo2-8b,,"Molmo2 (2025-12-14) -> Molmo3 (2026-12-02); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,muse-spark-1-2,ledger,muse-spark-1-1,,"Muse Spark 1.1 (2026-04-08) -> Muse Spark 1.2 (2026-08-05); set predecessor_id / successor_id in models.csv, or reject"
@@ -837,7 +856,7 @@ predecessor_lead,ledger,nex-n2-5-pro,ledger,nex-n2-pro,,"Nex-N2 (2026-06-03) -> 
 predecessor_lead,ledger,nvidia-nemotron-parse-v1-2,ledger,nvidia-nemotron-parse-v1-1,,"NVIDIA-Nemotron-Parse-v1.1 (2025-11-15) -> NVIDIA-Nemotron-Parse-v1.2 (2026-02-18); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,o3-pro,ledger,o1-pro,,"o1 (2025-03-19) -> o3 (2025-06-10); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,olmo-3-1-32b-think,ledger,olmo-3-32b-think,,"Olmo-3 (2025-11-19) -> Olmo-3.1 (2025-12-10); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,perceptron-mk1-5,ledger,perceptron-mk1,,"perceptron-mk1 (2026-05-12) -> perceptron-mk1.5 (2026-09-25); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,perceptron-mk1-5,ledger,perceptron-mk1,,"Perceptron Mk1 (2026-05-12) -> perceptron-mk1.5 (2026-09-25); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,phi-1-5,ledger,phi-1,,"phi-1 (2023-09-10) -> phi-1_5 (2023-09-10); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,phi-2,ledger,phi-1-5,,"phi-1_5 (2023-09-10) -> phi-2 (2023-12-13); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,phi-4,ledger,phi-2,,"phi-2 (2023-12-13) -> Phi-4 (2024-12-12); set predecessor_id / successor_id in models.csv, or reject"
@@ -852,12 +871,12 @@ predecessor_lead,ledger,qwen3-8-27b,ledger,qwen3-6-27b,,"qwen3.6 (2026-04-22) ->
 predecessor_lead,ledger,qwen3-8-flash,ledger,qwen3-7-flash,,"Qwen3.7 (2026-07-15) -> qwen3.8 (2026-08-26); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen3-8-max,ledger,qwen3-7-max,,"Qwen3.7 (2026-05-21) -> qwen3.8 (2026-08-03); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,qwen3-vl-2b-instruct,ledger,qwen2-vl-2b-instruct,,"Qwen2 (2024-08-28) -> Qwen3 (2025-10-19); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,qwen4-35b-a3b,ledger,qwen3-6-35b-a3b,,"qwen3.6 (2026-04-17) -> qwen4 (2026-12-04); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,qwen4-max,ledger,qwen3-8-max,,"qwen3.8 (2026-08-03) -> qwen4 (2026-11-16); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,qwen4-35b-a3b,ledger,qwen3-6-35b-a3b,,"qwen3.6 (2026-04-17) -> Qwen4 (2026-12-04); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,qwen4-max,ledger,qwen3-8-max,,"qwen3.8 (2026-08-03) -> Qwen4 (2026-11-16); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,ring-2-6-1t,ledger,ring-2-5-1t,,"Ring-2.5 (2026-02-10) -> Ring-2.6 (2026-05-07); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,skywork-r1v3-38b,ledger,skywork-r1v2-38b,,"Skywork-R1V2 (2025-04-22) -> Skywork-R1V3 (2025-07-06); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,step-3-7-flash,ledger,step-3-5-flash,,"Step 3.5 (2026-01-29) -> Step 3.7 (2026-05-29); set predecessor_id / successor_id in models.csv, or reject"
-predecessor_lead,ledger,step-5,ledger,step3,,"Step3 (2025-07-28) -> step-5 (2026-12-01); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,step-5,ledger,step3,,"Step3 (2025-07-28) -> Step 5 (2026-12-01); set predecessor_id / successor_id in models.csv, or reject"
 vendor_alias_group,mistral_api,mistral-medium,ledger,mistral-medium-2604|mistral-medium-3|mistral-medium-3-5|mistral-vibe-cli-with-tools,,vendor lists these ids as one model; merge (repair.merge_models) or reject
 vendor_alias_group,mistral_api,mistral-ocr-2512,ledger,mistral-ocr-3|mistral-ocr-3-0,,vendor lists these ids as one model; merge (repair.merge_models) or reject
 vendor_alias_group,mistral_api,mistral-ocr-4,ledger,mistral-ocr-4-1,,vendor lists these ids as one model; merge (repair.merge_models) or reject

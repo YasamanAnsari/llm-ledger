@@ -35,7 +35,7 @@ claude-3-haiku,Claude 3 Haiku,Claude 3,api_only,,2024-03-13,2024-06-26,2406.1851
 claude-3-opus,Claude 3 Opus,Claude 3,api_only,,2024-03-04,2024-04-04,2404.03647,31
 claude-3-sonnet,Claude 3 Sonnet,Claude 3,api_only,,2024-03-04,2024-06-05,2312.17080,93
 claude-fable-5,Claude Fable 5,Claude Fable 5,api_only,,2026-06-07,2026-06-12,2606.14600,5
-claude-fable-5-1,claude-fable-5-1,claude-fable-5-1,api_only,,2026-09-01,2026-09-24,2609.15494,23
+claude-fable-5-1,Claude Fable 5.1,claude-fable-5-1,api_only,,2026-09-01,2026-09-20,2606.18193,19
 claude-fable-5-2,Claude Fable 5.2,Claude Fable 5.2,api_only,,2026-11-09,2026-11-13,2611.18562,4
 claude-haiku-4-5,Claude Haiku 4.5,Claude 4.5,api_only,,2025-10-15,2025-12-22,2409.01382,68
 claude-haiku-5-5,anthropic.claude-haiku-5-5,anthropic.claude-5-5,api_only,,2026-10-07,2026-10-17,2610.24649,10
@@ -48,14 +48,14 @@ claude-opus-4-6,Claude Opus 4.6,Claude 4.6,api_only,,2026-02-04,2026-02-11,2602.
 claude-opus-4-7,Claude Opus 4.7,Claude 4.7,api_only,,2026-04-14,2026-04-20,2604.18478,6
 claude-opus-4-8,Claude Opus 4.8,Claude 4.8,api_only,,2026-05-28,2026-05-31,2606.14723,3
 claude-opus-5,Claude Opus 5,Claude 5,api_only,,2026-07-24,2026-07-30,2607.27739,6
-claude-opus-5-5,claude-opus-5-5,claude-5-5,api_only,,2026-09-22,2026-09-28,2609.34112,6
+claude-opus-5-5,Claude Opus 5.5,claude-5-5,api_only,,2026-09-22,2026-09-28,2609.34112,6
 claude-sonnet-4,Claude Sonnet 4,Claude 4,api_only,,2025-05-22,2025-06-09,2506.07501,18
 claude-sonnet-4-5,Claude Sonnet 4.5,Claude 4,api_only,,2025-09-29,2025-10-22,2510.19866,23
 claude-sonnet-4-6,Claude Sonnet 4.6,Claude 4.6,api_only,,2026-02-17,2026-02-26,2602.23193,9
 claude-sonnet-5,Claude Sonnet 5,Claude 5,api_only,,2026-06-30,2026-07-15,2607.13618,15
 claude-sonnet-5-5,Claude Sonnet 5.5,Claude 5.5,api_only,,2026-09-28,2026-10-12,2610.09458,14
 codegen-2b-mono,codegen-2B-mono,codegen-mono,open_weights,2022-04-11,2022-04-11,2023-12-01,2306.03438,
-codestral-2508,codestral-2508,Codestral,open_weights,,2025-07-30,2026-05-18,2605.18073,292
+codestral-2508,Codestral 2508,Codestral,open_weights,,2025-07-30,2026-05-18,2605.18073,292
 cola2,Cola2,Cola2,open_weights,2026-11-06,2026-11-06,2026-10-22,2610.31305,-15
 cosmo-1b,cosmo-1b,cosmo,open_weights,2024-02-19,2024-02-19,2026-09-23,2609.19513,947
 cosmos-reason2-2b,Cosmos-Reason2-2B,Cosmos-Reason2,open_weights,2025-12-12,2025-12-12,2026-06-02,2606.01624,172
@@ -95,7 +95,7 @@ deepseek-v3-2-exp,DeepSeek-V3.2-Exp,DeepSeek-V3.2,open_weights,2025-09-29,2025-0
 deepseek-v4-1-flash,deepseek-v4.1-flash,deepseek-v4.1,open_weights,2026-10-17,2026-10-17,2026-09-17,2609.19969,-30
 deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017,DeepSeek V4.1,open_weights,2026-10-17,2026-10-17,2026-10-26,2610.35671,9
 deepseek-v4-flash,DeepSeek V4 Flash 0731,DeepSeek V4,open_weights,2026-07-31,2026-07-31,2026-04-26,2606.19348,-96
-deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision-exp,DeepSeek-V4,open_weights,2026-08-21,2026-08-21,2026-12-02,2612.03735,103
+deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,DeepSeek V4,open_weights,2026-08-21,2026-08-21,2026-12-02,2612.03735,103
 deepseek-v4-pro,DeepSeek-V4-Pro,DeepSeek-V4,open_weights,2026-08-13,2026-08-13,2026-04-26,2606.19348,-109
 deepseek-vl2-tiny,deepseek-vl2-tiny,deepseek-vl2,open_weights,2024-12-13,2024-12-13,2024-12-13,2412.10302,0
 devstral-small-2,Devstral Small 2,Devstral 2,open_weights,2025-12-09,2025-12-09,2026-05-29,2601.20789,171
@@ -114,7 +114,6 @@ ernie-5-5-flash-base,ERNIE-5.5-Flash-Base,ERNIE-5.5,open_weights,2026-10-21,2026
 exaone-3-0-7-8b-instruct,EXAONE-3.0-7.8B-Instruct,EXAONE-3.0,open_weights,2024-07-31,2024-07-31,2026-01-02,2408.03541,520
 exaone-deep-2-4b,EXAONE-Deep-2.4B,EXAONE-Deep,open_weights,2025-03-12,2025-03-12,2026-01-02,2503.12524,296
 exaone-deep-32b,EXAONE-Deep-32B,EXAONE-Deep,open_weights,2025-03-12,2025-03-12,2025-08-13,2508.10948,154
-fable-5-1,Fable 5.1,Fable 5.1,api_only,,,2026-09-20,2606.18193,
 falcon-11b,falcon-11B,falcon,open_weights,2024-05-09,2024-05-09,2024-09-12,2409.07772,126
 falcon-40b,falcon-40b,falcon,open_weights,2023-05-24,2023-05-24,2023-10-19,2305.12947,148
 falcon-40b-instruct,falcon-40b-instruct,falcon,open_weights,2023-05-25,2023-05-25,2023-11-24,2311.14543,183
@@ -146,22 +145,22 @@ gemini-2-5-pro-preview-05-06,gemini-2.5-pro-preview-05-06,gemini-2.5-05-06,api_o
 gemini-3-1-flash-lite,Gemini 3.1 Flash-Lite,Gemini 3.1,api_only,,2026-05-07,2026-04-01,2604.00344,-36
 gemini-3-1-flash-lite-preview,gemini-3.1-flash-lite-preview,gemini-3.1,api_only,,2026-03-03,2026-06-18,2606.20769,107
 gemini-3-1-pro,Gemini 3.1 Pro,Gemini 3.1,api_only,,2026-02-19,2026-03-01,2603.01239,10
-gemini-3-1-pro-preview,gemini-3-1-pro-preview,gemini-3-1,api_only,,2026-02-19,2026-02-26,2603.03352,7
+gemini-3-1-pro-preview,Gemini 3.1 Pro Preview,Gemini 3.1,api_only,,2026-02-19,2026-02-26,2603.03352,7
 gemini-3-5-flash,Gemini 3.5 Flash,Gemini 3.5,api_only,,2026-05-19,2026-05-27,2605.28065,8
 gemini-3-5-flash-lite,Gemini 3.5 Flash-Lite,Gemini 3.5,api_only,,2026-07-21,2026-08-15,2608.15223,25
 gemini-3-6-flash,Gemini 3.6 Flash,Gemini 3.6,api_only,,2026-07-21,2026-08-01,2607.23893,11
 gemini-3-7-flash,Gemini 3.7 Flash,Gemini 3.7,api_only,,2026-08-13,2026-08-20,2608.20563,7
 gemini-3-8-flash,Gemini 3.8 Flash,Gemini 3.8,api_only,,2026-09-02,2026-09-07,2610.00084,5
 gemini-3-flash,Gemini 3 Flash,Gemini 3,api_only,,2025-12-17,2025-12-30,2512.24165,13
-gemini-3-flash-preview,gemini-3-flash-preview,gemini-3,api_only,,2025-12-17,2026-01-10,2601.06423,24
+gemini-3-flash-preview,Gemini 3 Flash Preview,Gemini 3,api_only,,2025-12-17,2026-01-10,2601.06423,24
 gemini-3-pro,Gemini 3 Pro,Gemini 3,api_only,,2025-11-18,2025-11-23,2511.18302,5
 gemini-4-argon,Gemini 4 Argon,Gemini 4 Argon,api_only,,2026-10-13,2026-10-01,2609.40324,-12
 gemini-4-carbon,Gemini 4 Carbon,Gemini 4 Carbon,api_only,,2026-11-10,2026-11-18,2611.25228,8
 gemini-4-hydrogen,Gemini 4 Hydrogen,Gemini 4 Hydrogen,api_only,,2026-11-12,2026-12-04,2612.08345,22
-gemini-4-neon,gemini-4-neon,gemini-4-neon,api_only,,2026-11-18,2026-11-27,2611.37936,9
+gemini-4-neon,Gemini 4 Neon,Gemini 4 Neon,api_only,,2026-11-18,2026-11-27,2611.37936,9
 gemma-2-27b-it,Gemma 2 27B,Gemma 2,open_weights,2024-07-13,2024-07-13,2024-08-19,2408.05147,37
 gemma-2-2b-it,Gemma 2 2B,Gemma 2,open_weights,2024-07-16,2024-07-16,2024-11-02,2410.19278,109
-gemma-2-9b-it,gemma-2-9b-it,gemma-2,open_weights,2024-06-24,2024-06-24,2024-07-19,2407.14371,25
+gemma-2-9b-it,Gemma 2 9B,Gemma 2,open_weights,2024-06-24,2024-06-24,2024-07-19,2407.14371,25
 gemma-3-12b-it,Gemma 3 12B,Gemma 3,open_weights,2025-03-12,2025-03-12,2025-04-16,2504.13950,35
 gemma-3-12b-pt,gemma-3-12b-pt,gemma-3-pt,open_weights,2025-03-01,2025-03-01,2026-11-27,2611.36951,636
 gemma-3-1b-it,gemma-3-1b-it,gemma-3,open_weights,2025-03-10,2025-03-10,2025-09-15,2507.09931,189
@@ -196,7 +195,7 @@ glm-5-3,GLM-5.3,GLM-5.3,open_weights,2026-08-14,2026-08-14,2026-08-31,2608.31142
 glm-5-3-flash,z-ai-glm-5-3-flash,z-ai-glm-5-3,open_weights,2026-08-26,2026-08-26,2026-09-09,2609.09793,14
 glm-5-3-flashx,glm-5.3-flashx,glm-5.3-flashx,open_weights,2026-09-18,2026-09-18,2026-12-02,2612.03088,75
 glm-5-3-prime,glm-5.3-prime,glm-5.3-prime,api_only,,2026-09-23,2026-12-05,2612.08465,73
-glm-5v-turbo,glm-5v-turbo,glm-5v,api_only,,2026-04-02,2026-05-12,2604.26752,40
+glm-5v-turbo,GLM 5V Turbo,GLM 5V,api_only,,2026-04-02,2026-05-12,2604.26752,40
 glm-z1-9b,GLM-Z1-9B-0414,GLM-Z1,open_weights,2025-04-08,2025-04-08,2025-09-29,2509.15110,174
 gpt-3,GPT-3,GPT-3,api_only,,2021-11-18,2022-03-29,2203.15556,
 gpt-3-5,GPT-3.5,GPT-3,api_only,,2023-02-01,2022-12-08,2212.08104,-55
@@ -240,11 +239,12 @@ gpt-6-1-sol,GPT-6.1 Sol,GPT-6.1 Sol,api_only,,2026-09-29,2026-10-14,2610.19704,1
 gpt-6-1-terra,GPT-6.1 Terra,GPT-6.1 Terra,api_only,,2026-10-26,2026-11-09,2611.13011,14
 gpt-6-2-astra,GPT-6.2 Astra,GPT-6.2 Astra,api_only,,2026-11-17,2026-11-24,2610.24744,7
 gpt-6-2-sol,GPT-6.2 Sol,GPT-6.2 Sol,api_only,,2026-11-17,2026-11-25,2611.34575,8
+gpt-6-3-astra,GPT-6.3 Astra,GPT-6.3 Astra,api_only,,2026-12-11,2026-12-15,2612.19135,4
 gpt-6-astra,GPT-6 Astra,GPT-6 Astra,api_only,,2026-09-04,2026-09-06,2609.25050,2
-gpt-6-astra-pro,gpt-6-astra-pro,gpt-6-astra,api_only,,2026-09-04,2026-10-01,2610.02204,27
-gpt-6-luna,gpt-6-luna,gpt-6-luna,api_only,,2026-09-22,2026-09-29,2609.33628,7
-gpt-6-luna-pro,gpt-6-luna-pro,gpt-6-luna,api_only,,2026-09-22,2026-09-28,2609.34913,6
-gpt-6-sol,gpt-6-sol,gpt-6-sol,api_only,,2026-09-22,2026-10-02,2612.22981,10
+gpt-6-astra-pro,GPT-6 Astra Pro,GPT-6 Astra,api_only,,2026-09-04,2026-10-01,2610.02204,27
+gpt-6-luna,GPT-6 Luna,GPT-6 Luna,api_only,,2026-09-22,2026-09-29,2609.33628,7
+gpt-6-luna-pro,GPT-6 Luna Pro,GPT-6 Luna,api_only,,2026-09-22,2026-09-28,2609.34913,6
+gpt-6-sol,GPT-6 Sol,GPT-6 Sol,api_only,,2026-09-22,2026-10-02,2612.22981,10
 gpt-neox-20b,gpt-neox-20b,gpt-neox,open_weights,2022-04-07,2022-04-07,2023-10-04,2305.17359,
 gpt-oss-120b,gpt-oss-120b,gpt-oss,open_weights,2025-08-05,2025-08-05,2025-08-08,2508.10925,3
 gpt-oss-20b,gpt-oss-20b,gpt-oss,open_weights,2025-08-05,2025-08-05,2025-08-08,2508.10925,3
@@ -279,13 +279,13 @@ grok-code-fast-1,Grok Code Fast 1,Grok Fast 1,api_only,,2025-08-28,2026-04-24,26
 hermes-4-70b,hermes-4-70b,Hermes-4,open_weights,2025-08-26,2025-08-26,2025-10-30,2510.26732,65
 hy-embodied-vlm-1-0,Hy-Embodied-VLM-1.0,Hy-Embodied-VLM-1.0,open_weights,2026-07-14,2026-07-14,2026-07-14,2607.12894,0
 hy-memory-30b-a3b,Hy-Memory-30B-A3B,Hy-Memory,open_weights,2026-10-15,2026-10-15,2026-10-15,2610.22196,0
-hy-mt2-7b,hy-mt2-7b,hy-mt2,open_weights,2026-05-21,2026-05-21,2026-10-12,2610.16466,144
+hy-mt2-7b,Hy-MT2-7B,Hy-MT2,open_weights,2026-05-21,2026-05-21,2026-10-12,2610.16466,144
 hy3-preview,hy3-preview,Hy3,open_weights,2026-04-20,2026-04-20,2026-04-28,2604.25727,8
 hy3-preview-base,Hy3-preview-Base,Hy3,open_weights,2026-04-13,2026-04-13,2026-11-16,2611.21315,217
-hy4-flash,hy4-flash,hy4,open_weights,2026-11-16,2026-11-16,2026-11-25,2611.34776,9
-hy4-flash-base,Hy4-flash-base,hy4,open_weights,2026-11-17,2026-11-17,2026-12-12,2612.19608,25
-hy4-preview,hy4-preview,hy4,open_weights,2026-08-28,2026-08-28,2026-09-03,2609.04128,6
-inkling-2-mini,inkling-2-mini,inkling-2,open_weights,2026-11-20,2026-11-20,2026-12-07,2612.10513,17
+hy4-flash,Hy4 flash,Hy4,open_weights,2026-11-16,2026-11-16,2026-11-25,2611.34776,9
+hy4-flash-base,Hy4-flash-base,Hy4,open_weights,2026-11-17,2026-11-17,2026-12-12,2612.19608,25
+hy4-preview,hy4-preview,Hy4,open_weights,2026-08-28,2026-08-28,2026-09-03,2609.04128,6
+inkling-2-mini,Inkling 2 Mini,Inkling 2,open_weights,2026-11-20,2026-11-20,2026-12-07,2612.10513,17
 instructblip-vicuna-7b,instructblip-vicuna-7b,instructblip-vicuna,open_weights,2023-05-22,2023-05-22,2025-01-14,2501.09039,603
 intellect-3,INTELLECT-3,INTELLECT-3,open_weights,2025-11-26,2025-11-26,2025-12-18,2512.16144,22
 intern-decision-4b,Intern-Decision-4B,Intern-Decision,open_weights,2026-09-26,2026-09-26,2026-11-12,2611.16565,47
@@ -383,7 +383,7 @@ medgemma-27b-it,medgemma-27b-it,medgemma,open_weights,2025-07-09,2025-07-09,2025
 medgemma-4b-it,medgemma-4b-it,medgemma,open_weights,2025-05-19,2025-05-19,2025-06-04,2506.04353,16
 medmo-4b-next,MedMO-4B-Next,MedMO-Next,open_weights,2026-03-11,2026-03-11,2026-03-11,2602.06965,0
 medmo-8b-next,MedMO-8B-Next,MedMO-Next,open_weights,2026-02-23,2026-02-23,2026-03-11,2602.06965,16
-mercury-2,mercury-2,mercury-2,api_only,,2026-02-24,2026-09-03,2609.04010,191
+mercury-2,Mercury 2,Mercury 2,api_only,,2026-02-24,2026-09-03,2609.04010,191
 mimo-7b-base,MiMo-7B-Base,MiMo,open_weights,2025-04-29,2025-04-29,2025-06-05,2505.07608,37
 mimo-7b-rl,MiMo-7B-RL,MiMo-RL,open_weights,2025-04-29,2025-04-29,2025-06-05,2505.07608,37
 mimo-7b-sft,MiMo-7B-SFT,MiMo,open_weights,2025-04-29,2025-04-29,2026-09-15,2609.16648,504
@@ -412,8 +412,8 @@ minimax-m2-1,MiniMax M2.1,MiniMax M2,open_weights,2025-12-23,2025-12-23,2026-03-
 minimax-m2-5,MiniMax-M2.5,MiniMax-M2.5,open_weights,2026-02-12,2026-02-12,2026-03-16,2603.15372,32
 minimax-m2-7,MiniMax-M2.7,MiniMax-M2.7,open_weights,2026-03-18,2026-03-18,2026-03-29,2603.27703,11
 minimax-m3,MiniMax-M3,MiniMax-M3,open_weights,2026-06-01,2026-06-01,2026-06-11,2606.13473,10
-minimax-m3-1-flash,minimax-m3-1-flash,minimax-m3-1,open_weights,2026-10-19,2026-10-19,2026-11-10,2611.14681,22
-minimax-m4,minimax-m4,minimax-m4,api_only,,2026-12-03,2026-12-04,2612.07395,1
+minimax-m3-1-flash,MiniMax M3.1 Flash,MiniMax M3.1,open_weights,2026-10-19,2026-10-19,2026-11-10,2611.14681,22
+minimax-m4,MiniMax M4,MiniMax M4,api_only,,2026-12-03,2026-12-04,2612.07395,1
 minimax-text-01,MiniMax-Text-01,MiniMax-Text-01,open_weights,2025-01-15,2025-01-15,2025-01-14,2501.08313,-1
 minimax-vl-01,MiniMax-VL-01,minimax-01,open_weights,2025-01-12,2025-01-12,2025-01-14,2501.08313,2
 ministral-3-3b,Ministral 3 3B,Ministral 3,open_weights,2025-12-02,2025-12-02,2026-10-25,2610.34386,327
@@ -427,7 +427,7 @@ mistral-7b-instruct-v0-2,Mistral-7B-Instruct-v0.2,Mistral-v0.2,open_weights,2023
 mistral-7b-instruct-v0-3,Mistral-7B-Instruct-v0.3,Mistral-v0.3,open_weights,2024-05-22,2024-05-22,2024-07-02,2407.02552,41
 mistral-7b-v0-3,Mistral-7B-v0.3,Mistral-v0.3,open_weights,2024-05-22,2024-05-22,2024-06-18,2406.12347,27
 mistral-large-2407,mistral-large-2407,Mistral,open_weights,2024-07-24,2024-07-24,2025-06-02,2506.01859,313
-mistral-large-2512,mistral-large-2512,Mistral,open_weights,2025-12-02,2025-12-02,2026-07-27,2607.24551,237
+mistral-large-2512,Mistral Large 3 2512,Mistral 3,open_weights,2025-12-02,2025-12-02,2026-07-27,2607.24551,237
 mistral-large-3,Mistral Large 3,Mistral 3,open_weights,2025-12-02,2025-12-02,2026-03-03,2603.02601,91
 mistral-large-instruct-2407,Mistral-Large-Instruct-2407,Mistral,open_weights,2024-07-24,2024-07-24,2024-09-28,2410.03718,66
 mistral-medium-3,Mistral Medium 3,Mistral 3,api_only,,2025-05-07,2025-06-12,2506.10910,36
@@ -435,7 +435,7 @@ mistral-medium-3-1,Mistral Medium 3.1,Mistral 3.1,api_only,,2025-08-12,2026-05-1
 mistral-nemo,Mistral NeMo,Mistral NeMo,open_weights,2024-07-18,2024-07-18,2025-09-09,2509.07768,418
 mistral-nemo-base-2407,Mistral-Nemo-Base-2407,Mistral-Nemo,open_weights,2024-07-18,2024-07-18,2025-12-06,2512.06256,506
 mistral-small-24b-base-2501,Mistral-Small-24B-Base-2501,Mistral,open_weights,2025-01-23,2025-01-23,2026-03-22,2603.08104,423
-mistral-small-24b-instruct-2501,mistral-small-24b-instruct-2501,Mistral,open_weights,2025-01-30,2025-01-30,2025-09-22,2502.00085,235
+mistral-small-24b-instruct-2501,Mistral Small 3,Mistral 3,open_weights,2025-01-30,2025-01-30,2025-09-22,2502.00085,235
 mistral-small-3-1,Mistral Small 3.1,Mistral 3.1,open_weights,2025-03-17,2025-03-17,2026-12-15,2612.24496,638
 mistral-small-3-2,Mistral Small 3.2,Mistral 3.2,open_weights,2025-06-20,2025-06-20,2026-08-09,2611.18585,415
 mistral-small-3-2-24b-instruct,mistral-small-3.2-24b-instruct,mistral-3.2,open_weights,2025-06-20,2025-06-20,2026-10-01,2610.01861,468
@@ -460,9 +460,9 @@ nemotron-3-5-bolt-e4b,Nemotron 3.5 Bolt E4B,Nemotron 3.5 Bolt E4B,open_weights,2
 nemotron-3-5-lightning,Nemotron 3.5 Lightning,Nemotron 3.5 Lightning,open_weights,2026-08-11,2026-08-11,2026-10-15,2610.22019,65
 nemotron-3-5-super-vl,nemotron-3.5-super-vl,nemotron-3.5-super,open_weights,2026-10-15,2026-10-15,2026-10-15,2610.33039,0
 nemotron-3-nano-30b-a3b,Nemotron 3-Nano-30B-A3B,Nemotron 3,open_weights,2025-12-15,2025-12-15,2025-12-23,2512.20848,8
-nemotron-3-nano-omni-30b-a3b-reasoning,nemotron-3-nano-omni-30b-a3b-reasoning,nemotron-3-omni,open_weights,2026-04-28,2026-04-28,2026-08-07,2608.06758,101
+nemotron-3-nano-omni-30b-a3b-reasoning,Nemotron 3 Nano Omni,Nemotron 3 Omni,open_weights,2026-04-28,2026-04-28,2026-08-07,2608.06758,101
 nemotron-3-super,Nemotron 3 Super,Nemotron 3 Super,open_weights,2026-03-11,2026-03-11,2026-01-26,2601.18089,-44
-nemotron-3-super-120b-a12b,nemotron-3-super-120b-a12b,nemotron-3-super,open_weights,2026-03-11,2026-03-11,2026-03-22,2603.21383,11
+nemotron-3-super-120b-a12b,Nemotron 3 Super,Nemotron 3 Super,open_weights,2026-03-11,2026-03-11,2026-03-22,2603.21383,11
 nemotron-3-ultra,Nemotron 3 Ultra,Nemotron 3,open_weights,2026-06-04,2026-06-04,2026-06-12,2606.15007,8
 nemotron-labs-diffusion-8b,Nemotron-Labs-Diffusion-8B,Nemotron-Labs-Diffusion,open_weights,2026-03-18,2026-03-18,2026-07-07,2607.05722,111
 nex-n2-mini,Nex-N2-mini,Nex-N2,open_weights,2026-06-04,2026-06-04,2026-08-21,2608.16386,78
@@ -549,10 +549,10 @@ qwen3-1-7b,Qwen3-1.7B,Qwen3,open_weights,2025-04-27,2025-04-27,2025-05-19,2505.1
 qwen3-1-7b-base,Qwen3-1.7B-Base,Qwen3,open_weights,2025-04-28,2025-04-28,2026-02-02,2602.02104,280
 qwen3-14b,Qwen3-14B,Qwen3,open_weights,2025-04-28,2025-04-28,2025-07-22,2507.14447,85
 qwen3-235b-a22b,Qwen3 235B-A22B,Qwen3,open_weights,,2025-04-28,2025-05-10,2505.07877,12
-qwen3-235b-a22b-2507,qwen3-235b-a22b-2507,Qwen3,open_weights,2025-07-21,2025-07-21,2025-08-07,2508.05257,17
+qwen3-235b-a22b-2507,Qwen3 235B A22B Instruct 2507,Qwen3,open_weights,2025-07-21,2025-07-21,2025-08-07,2508.05257,17
 qwen3-235b-a22b-thinking-2507,qwen3-235b-a22b-thinking-2507,Qwen3,open_weights,2025-07-25,2025-07-25,2025-11-14,2511.11373,112
 qwen3-30b-a3b,Qwen3-30B-A3B,Qwen3,open_weights,2025-04-28,2025-04-28,2025-05-17,2505.11854,19
-qwen3-30b-a3b-instruct-2507,qwen3-30b-a3b-instruct-2507,Qwen3,open_weights,2025-07-28,2025-07-28,2026-02-11,2602.11091,198
+qwen3-30b-a3b-instruct-2507,Qwen3 30B A3B Instruct 2507,Qwen3,open_weights,2025-07-28,2025-07-28,2026-02-11,2602.11091,198
 qwen3-30b-a3b-thinking-2507,Qwen3-30B-A3B-Thinking-2507,Qwen3,open_weights,,2025-08-28,2025-08-12,2508.05387,-16
 qwen3-32b,Qwen3-32B,Qwen3,open_weights,2025-04-28,2025-04-28,2025-05-26,2505.20155,28
 qwen3-4b,Qwen3-4B,Qwen3,open_weights,2025-04-29,2025-04-29,2025-06-03,2505.20573,35
@@ -584,10 +584,10 @@ qwen3-8-max,qwen3.8-max,qwen3.8,api_only,,2026-08-03,2026-08-19,2608.15265,16
 qwen3-8-omni-flash,qwen3.8-omni-flash,qwen3.8-omni,api_only,,2026-09-17,2026-09-22,2609.25611,5
 qwen3-8b,Qwen3-8B,Qwen3,open_weights,2025-04-29,2025-04-29,2025-05-29,2505.22375,30
 qwen3-8b-base,Qwen3-8B-Base,Qwen3,open_weights,2025-04-28,2025-04-28,2026-11-06,2611.09233,557
-qwen3-coder,qwen3-coder,Qwen3,open_weights,2025-07-22,2025-07-22,2025-08-30,2312.10448,39
-qwen3-coder-30b-a3b-instruct,qwen3-coder-30b-a3b-instruct,Qwen3,open_weights,2025-07-31,2025-07-31,2026-09-29,2609.37216,425
+qwen3-coder,Qwen3 Coder 480B A35B,Qwen3,open_weights,2025-07-22,2025-07-22,2025-08-30,2312.10448,39
+qwen3-coder-30b-a3b-instruct,Qwen3 Coder 30B A3B Instruct,Qwen3,open_weights,2025-07-31,2025-07-31,2026-09-29,2609.37216,425
 qwen3-coder-480b-a35b-instruct,Qwen3-Coder-480B-A35B,Qwen3,open_weights,2025-07-22,2025-07-22,2026-10-12,2610.16867,447
-qwen3-coder-flash,qwen3-coder-flash,Qwen3,api_only,,2025-07-28,2025-12-26,2512.21919,151
+qwen3-coder-flash,Qwen3 Coder Flash,Qwen3,api_only,,2025-07-28,2025-12-26,2512.21919,151
 qwen3-coder-next,Qwen3-Coder-Next,Qwen3-Next,open_weights,2026-02-03,2026-02-03,2026-02-28,2603.00729,25
 qwen3-coder-plus,qwen3-coder-plus,Qwen3,open_weights,2025-07-23,2025-07-23,2026-09-14,2609.16096,418
 qwen3-max,Qwen3-Max,Qwen3,api_only,,2025-09-23,2025-11-20,2511.16707,58
@@ -596,7 +596,7 @@ qwen3-next-80b-a3b-instruct,Qwen3-Next-80B-A3B,Qwen3-Next,api_only,,2025-09-11,2
 qwen3-next-80b-a3b-thinking,qwen3-next-80b-a3b-thinking,Qwen3-Next,open_weights,,2025-09-11,2026-02-24,2512.16602,166
 qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B,Qwen3-Omni,open_weights,2025-09-24,2025-09-24,2025-09-22,2509.17765,-2
 qwen3-vl-235b-a22b,Qwen3-VL-235B-A22B,Qwen3,open_weights,2025-09-23,2025-09-23,2026-10-08,2610.12417,380
-qwen3-vl-235b-a22b-instruct,qwen3-vl-235b-a22b-instruct,Qwen3,open_weights,2025-09-23,2025-09-23,2026-04-17,2604.15871,206
+qwen3-vl-235b-a22b-instruct,Qwen3 VL 235B A22B Instruct,Qwen3,open_weights,2025-09-23,2025-09-23,2026-04-17,2604.15871,206
 qwen3-vl-235b-a22b-thinking,qwen3-vl-235b-a22b-thinking,Qwen3,open_weights,2025-09-23,2025-09-23,2026-01-29,2601.21821,128
 qwen3-vl-2b-instruct,Qwen3-VL-2B-Instruct,Qwen3,open_weights,2025-10-19,2025-10-19,2026-04-23,2604.22062,186
 qwen3-vl-30b-a3b,Qwen3-VL-30B-A3B,Qwen3,open_weights,,,2026-11-04,2611.05927,
@@ -604,10 +604,10 @@ qwen3-vl-30b-a3b-instruct,Qwen3-VL-30B-A3B-Instruct,Qwen3,open_weights,2025-10-0
 qwen3-vl-30b-a3b-thinking,qwen3-vl-30b-a3b-thinking,Qwen3,api_only,,2025-10-06,2026-01-29,2601.21821,115
 qwen3-vl-32b-instruct,Qwen3-VL-32B-Instruct,Qwen3,open_weights,2025-10-21,2025-10-21,2026-01-29,2601.22055,100
 qwen3-vl-4b-instruct,Qwen3-VL-4B-Instruct,Qwen3,open_weights,2025-10-11,2025-10-11,2026-03-06,2603.06024,146
-qwen3-vl-8b-instruct,qwen3-vl-8b-instruct,Qwen3,open_weights,2025-10-15,2025-10-15,2026-02-09,2602.10146,117
+qwen3-vl-8b-instruct,Qwen3-VL-8B,Qwen3,open_weights,2025-10-15,2025-10-15,2026-02-09,2602.10146,117
 qwen3-vl-8b-thinking,qwen3-vl-8b-thinking,Qwen3,api_only,,2025-10-14,2026-01-29,2601.21821,107
-qwen4-35b-a3b,qwen4-35b-a3b,qwen4,open_weights,2026-12-04,2026-12-04,2026-12-09,2612.14209,5
-qwen4-max,qwen4-max,qwen4,api_only,,2026-11-16,2026-12-01,2611.35868,15
+qwen4-35b-a3b,Qwen4-35B-A3B,Qwen4,open_weights,2026-12-04,2026-12-04,2026-12-09,2612.14209,5
+qwen4-max,Qwen4-Max,Qwen4,api_only,,2026-11-16,2026-12-01,2611.35868,15
 qwq-32b,QwQ-32B,QwQ,open_weights,2025-03-05,2025-03-05,2025-01-03,2501.01257,-61
 ring-1t,Ring-1T,Ring,open_weights,2025-10-12,2025-10-12,2025-10-25,2510.18855,13
 ring-2-5-1t,Ring-2.5-1T,Ring-2.5,open_weights,2026-02-10,2026-02-10,2026-07-16,2607.12395,156
@@ -640,7 +640,7 @@ solar-10-7b-instruct-v1-0,SOLAR-10.7B-Instruct-v1.0,SOLAR-v1.0,open_weights,2023
 solar-open-100b,Solar-Open-100B,Solar-Open,open_weights,2025-12-10,2025-12-10,2026-07-24,2607.20062,226
 stablebeluga-13b,StableBeluga-13B,StableBeluga,open_weights,2023-07-27,2023-07-27,2023-08-25,2308.13207,29
 step-3-5-flash,Step 3.5 Flash,Step 3.5,open_weights,2026-01-29,2026-01-29,2026-02-23,2602.10604,25
-step-5,step-5,step-5,api_only,,2026-12-01,2026-11-30,2611.40988,-1
+step-5,Step 5,Step 5,api_only,,2026-12-01,2026-11-30,2611.40988,-1
 step-5-preview,Step 5 Preview,Step 5,open_weights,2026-09-16,2026-09-16,2026-11-27,2611.37610,72
 step3,step3,Step3,open_weights,2025-07-28,2025-07-28,2024-03-19,2308.13812,-496
 step3-vl-10b,Step3-VL-10B,Step3,open_weights,2026-01-13,2026-01-13,2026-01-15,2601.09668,2

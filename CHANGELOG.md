@@ -894,3 +894,9 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 - withdrew `voxtral-mini-transcribe-realtime-3`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days
 - withdrew `voxtral-mini-tts-3`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days
 - withdrew `voxtral-small-transcribe-3`: only the agent's single-page reading since 2026-10-21; no catalog listed it in 60 days
+
+## 2026-12-22
+
+- new model `gpt-6-2-cyber`
+- `gpt-6-2-cyber-announced-1` 2026-12-21 inferred (vendor_blog; evidence: "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patche)
+- `gpt-6-2-cyber-system_card-1` 2026-12-21 inferred (vendor_blog; evidence: "For full results from our capability and alignment evaluations, see the GPT‑6.2 Cyber system card")

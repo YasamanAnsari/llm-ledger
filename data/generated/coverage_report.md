@@ -9,9 +9,9 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2248; events: 3467
-- Models: curated 73, corroborated 756, single-source 1419
-- Event confidence: verified 1324, inferred 2137, disputed 6
+- Models: 2246; events: 3468
+- Models: curated 73, corroborated 758, single-source 1415
+- Event confidence: verified 1328, inferred 2134, disputed 6
 - Open-weight models with no `license_family` (license tag missing or `other`): 519 of 1975
 
 ## By organization
@@ -20,7 +20,7 @@ as settled.
 |---|---|---|---|---|---|---|
 | Alibaba | 93 | 217 | 2 | 72 | 19 | 50% |
 | Google | 86 | 206 | 7 | 35 | 44 | 40% |
-| OpenAI | 86 | 343 | 19 | 54 | 13 | 71% |
+| OpenAI | 86 | 346 | 19 | 56 | 11 | 71% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 78 | 78 | 0 | 0 | 78 | 0% |
 | Ant Group | 71 | 87 | 0 | 35 | 36 | 45% |
@@ -45,8 +45,8 @@ as settled.
 | Cohere | 38 | 51 | 1 | 10 | 27 | 24% |
 | Stability | 37 | 37 | 0 | 11 | 26 | 30% |
 | Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
-| Anthropic | 32 | 183 | 25 | 5 | 2 | 71% |
 | Nous | 32 | 40 | 0 | 9 | 23 | 28% |
+| Anthropic | 30 | 181 | 25 | 5 | 0 | 73% |
 | M-A-P | 30 | 30 | 0 | 3 | 27 | 10% |
 | PFN | 26 | 26 | 0 | 2 | 24 | 8% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
@@ -104,10 +104,10 @@ as settled.
 |---|---|---|---|---|
 | weights_released | 1957 | 459 | 1497 | 1 |
 | platform_availability | 394 | 384 | 8 | 2 |
-| retired | 392 | 232 | 160 | 0 |
-| announced | 286 | 59 | 226 | 1 |
-| api_ga | 283 | 67 | 215 | 1 |
-| system_card | 38 | 31 | 7 | 0 |
+| retired | 394 | 234 | 160 | 0 |
+| announced | 285 | 61 | 223 | 1 |
+| api_ga | 282 | 67 | 214 | 1 |
+| system_card | 39 | 31 | 8 | 0 |
 | consumer_rollout | 37 | 23 | 14 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
 | paper_published | 14 | 14 | 0 | 0 |
@@ -120,17 +120,17 @@ as settled.
 
 ## Page-reading agent
 
-- Events it wrote: 78 (verified 15, single-source inferred 63)
-- Models no catalog has listed yet (withdrawn after 60 days unless one does): 18
+- Events it wrote: 77 (verified 17, single-source inferred 60)
+- Models no catalog has listed yet (withdrawn after 60 days unless one does): 14
 
-Declined in the 7 days to 2026-12-21, by reason:
+Declined in the 7 days to 2026-12-22, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 39 |
+| no_dated_event | 36 |
 | third_party_claim | 20 |
-| community_lead | 11 |
 | budget | 10 |
+| community_lead | 10 |
 | never_cataloged | 7 |
 | launch_event_required | 5 |
 | not_a_model | 3 |
