@@ -428,6 +428,7 @@ claude-opus-5-6,anthropic_api,claude-opus-5-6
 claude-opus-5-6,epoch,Claude Opus 5.6
 claude-opus-5-6,models_dev,abacus/claude-opus-5-6
 claude-opus-5-6,models_dev,anthropic/claude-opus-5-6
+claude-opus-5-6,models_dev,infer/infer/claude-opus-5-6:low-cost
 claude-opus-5-6,openrouter,anthropic/claude-opus-5.6
 claude-sonnet-4,epoch,Claude Sonnet 4
 claude-sonnet-4,models_dev,abacus/claude-sonnet-4-20250514
@@ -462,6 +463,7 @@ claude-sonnet-5-6,anthropic_api,claude-sonnet-5-6
 claude-sonnet-5-6,epoch,Claude Sonnet 5.6
 claude-sonnet-5-6,models_dev,abacus/claude-sonnet-5-6
 claude-sonnet-5-6,models_dev,anthropic/claude-sonnet-5-6
+claude-sonnet-5-6,models_dev,infer/infer/claude-sonnet-5-6:low-cost
 claude-sonnet-5-6,openrouter,anthropic/claude-sonnet-5.6
 coda-v0-instruct,huggingface,Salesforce/CoDA-v0-Instruct
 coda-v0-instruct,openalex,W4414968642
@@ -1572,6 +1574,7 @@ glm-5-3-prime,models_dev,alibaba/glm-5.3-prime
 glm-5-3-prime,models_dev,kilo/z-ai/glm-5.3-prime
 glm-5-3-prime,openrouter,z-ai/glm-5.3-prime
 glm-5-4,epoch,GLM-5.4
+glm-5-4,models_dev,302ai/glm-5.4
 glm-5-4,models_dev,alibaba-cn/ZHIPU/GLM-5.4
 glm-5-4,models_dev,alibaba/glm-5.4
 glm-5-4,models_dev,baseten/zai-org/GLM-5.4
@@ -2021,6 +2024,7 @@ granite-swash-3b-a600m,huggingface,ibm-granite/granite-swash-3b-a600m
 granite-switch-4-1-8b,huggingface,ibm-granite/granite-switch-4.1-8b
 granite-vision-3-2-2b,huggingface,ibm-granite/granite-vision-3.2-2b
 granite-vision-4-1-4b,huggingface,ibm-granite/granite-vision-4.1-4b
+granite-vision-5-0-4b,huggingface,ibm-granite/granite-vision-5.0-4b
 grok-1,huggingface,xai-org/grok-1
 grok-3,epoch,Grok 3
 grok-3,models_dev,helicone/grok-3
@@ -3312,6 +3316,7 @@ minimax-m3-1-flash,openalex,W7164548514
 minimax-m3-1-flash,openrouter,minimax/minimax-m3.1-flash
 minimax-m3-1-flash,openrouter,minimax/minimax-m3.1-flash:free
 minimax-m3-1-flash,semantic_scholar,f67a29537aa3f04aae5aac40f6b4e02972b4be27
+minimax-m4,models_dev,302ai/MiniMax-M4
 minimax-m4,models_dev,abacus/MiniMaxAI/MiniMax-M4
 minimax-m4,models_dev,alibaba-cn/MiniMax/MiniMax-M4
 minimax-m4,models_dev,concentrate/minimax-m4
@@ -3489,6 +3494,7 @@ mistral-small-3-2-24b-instruct,models_dev,nano-gpt/mistralai/mistral-small-3.2-2
 mistral-small-3-2-24b-instruct,openrouter,mistralai/mistral-small-3.2-24b-instruct
 mistral-small-4,epoch,Mistral Small 4
 mistral-small-4,huggingface,mistralai/Mistral-Small-4-119B-2603
+mistral-small-4,models_dev,concentrate/mistral-small-4
 mistral-small-4,models_dev,empiriolabs/mistral-small-4
 mistral-small-instruct-2409,huggingface,mistralai/Mistral-Small-Instruct-2409
 mixtral-8x22b-instruct,epoch,Mixtral 8x22B
@@ -3555,6 +3561,7 @@ motif-2-6b-v1-1-lc,semantic_scholar,637731c710a2e48bbf5a57ab01840881c7650977
 motif-3,epoch,Motif-3
 motif-3,huggingface,Motif-Technologies/Motif-3
 motif-3,models_dev,aiand/motif-technologies/motif-3
+motif-3,models_dev,huggingface/Motif-Technologies/Motif-3
 motif-3,models_dev,kilo/motif-technologies/motif-3
 motif-3,openalex,W7202168841
 motif-3,openrouter,motif-technologies/motif-3
@@ -3583,6 +3590,7 @@ muse-ember-1-1,models_dev,cloudflare-ai-gateway/meta/muse-ember-1.1
 muse-ember-1-1,openrouter,meta/muse-ember-1.1
 muse-ember-1-1,openrouter,meta/muse-ember-1.1:free
 muse-glimmer-1-5,epoch,Muse Glimmer 1.5
+muse-glimmer-1-5,models_dev,concentrate/muse-glimmer-1.5
 muse-glimmer-1-5,models_dev,kilo/meta/muse-glimmer-1.5
 muse-glimmer-1-5,openrouter,meta/muse-glimmer-1.5
 muse-glimmer-1-5-30b,huggingface,meta-models/Muse-Glimmer-1.5-30B
@@ -3680,6 +3688,7 @@ nemotron-3-ultra-550b-a55b,models_dev,nvidia/nvidia/nemotron-3-ultra-550b-a55b
 nemotron-3-ultra-550b-a55b,openrouter,nvidia/nemotron-3-ultra-550b-a55b
 nemotron-h-56b-base-8k,huggingface,nvidia/Nemotron-H-56B-Base-8K
 nemotron-h-8b-base-8k,huggingface,nvidia/Nemotron-H-8B-Base-8K
+nemotron-labs-cascade-3-30b-a3b,huggingface,nvidia/Nemotron-Labs-Cascade-3-30B-A3B
 nemotron-labs-diffusion-3b,huggingface,nvidia/Nemotron-Labs-Diffusion-3B
 nemotron-labs-diffusion-8b,huggingface,nvidia/Nemotron-Labs-Diffusion-8B
 nemotron-labs-diffusion-8b-base,huggingface,nvidia/Nemotron-Labs-Diffusion-8B-Base
@@ -4518,6 +4527,7 @@ qwen3-8-max,openrouter,qwen/qwen3.8-max-0902
 qwen3-8-max-prime,models_dev,aimlapi/alibaba/qwen3.8-max-prime
 qwen3-8-max-prime,models_dev,kilo/qwen/qwen3.8-max-prime
 qwen3-8-max-prime,openrouter,qwen/qwen3.8-max-prime
+qwen3-8-omni-flash,models_dev,302ai/qwen3.8-omni-flash
 qwen3-8-omni-flash,models_dev,aihubmix/qwen3.8-omni-flash
 qwen3-8-omni-flash,openrouter,qwen/qwen3.8-omni-flash
 qwen3-8b,epoch,Qwen3-8B
@@ -4737,6 +4747,7 @@ rwkv7-g1m-1-5b,huggingface,RWKV/RWKV7-G1m-1.5B-20261130
 rwkv7-g1m-13-3b,huggingface,RWKV/RWKV7-G1m-13.3B-20261130
 rwkv7-g1m-2-9b,huggingface,RWKV/RWKV7-G1m-2.9B-20261130
 rwkv7-g1m-7-2b,huggingface,RWKV/RWKV7-G1m-7.2B-20261130
+rwkv7-g1n-1-5b,huggingface,RWKV/RWKV7-G1n-1.5B-20261212
 rwkv7-g1n-13-3b,huggingface,RWKV/RWKV7-G1n-13.3B-20261212
 rwkv7-g1n-7-2b,huggingface,RWKV/RWKV7-G1n-7.2B-20261212
 rwkv7-goose-pile-1-47b,huggingface,RWKV/RWKV7-Goose-Pile-1.47B-HF
@@ -4877,6 +4888,7 @@ shieldgemma-9b,huggingface,google/shieldgemma-9b
 shieldstral-1-0-3b,huggingface,mistralai/Shieldstral-1.0-3B
 shieldstral-1-0-3b,openalex,W7171739582
 shieldstral-1-0-3b,semantic_scholar,cf432094da03571fcef62b489d3fcdeea293ea26
+sico-gui-2b,huggingface,microsoft/Sico-GUI-2B
 sico-gui-4b,huggingface,microsoft/Sico-GUI-4B
 sico-gui-9b,huggingface,microsoft/Sico-GUI-9B
 simplesd-30b-instruct,huggingface,apple/SimpleSD-30B-instruct

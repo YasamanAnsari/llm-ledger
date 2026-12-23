@@ -9,37 +9,37 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2250; events: 3472
-- Models: curated 73, corroborated 758, single-source 1419
-- Event confidence: verified 1328, inferred 2138, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 521 of 1979
+- Models: 2254; events: 3476
+- Models: curated 73, corroborated 758, single-source 1423
+- Event confidence: verified 1329, inferred 2141, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 522 of 1983
 
 ## By organization
 
 | org | models | events | curated | corroborated | single-source | events verified |
 |---|---|---|---|---|---|---|
-| Alibaba | 93 | 217 | 2 | 72 | 19 | 50% |
+| Alibaba | 93 | 218 | 2 | 72 | 19 | 50% |
 | Google | 86 | 206 | 7 | 35 | 44 | 40% |
 | OpenAI | 86 | 346 | 19 | 56 | 11 | 71% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 78 | 78 | 0 | 0 | 78 | 0% |
 | Ant Group | 72 | 88 | 0 | 35 | 37 | 44% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
+| RWKV | 67 | 67 | 0 | 4 | 63 | 6% |
 | Meta | 66 | 139 | 4 | 31 | 31 | 35% |
 | Mistral | 66 | 133 | 4 | 34 | 28 | 41% |
-| RWKV | 66 | 66 | 0 | 4 | 62 | 6% |
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
 | Shanghai AI Lab | 57 | 57 | 0 | 13 | 44 | 23% |
-| IBM | 51 | 56 | 0 | 4 | 47 | 7% |
+| IBM | 52 | 57 | 0 | 4 | 48 | 7% |
+| NVIDIA | 51 | 73 | 0 | 15 | 36 | 22% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
-| NVIDIA | 50 | 72 | 0 | 15 | 35 | 22% |
 | DeepSeek | 48 | 110 | 3 | 28 | 17 | 52% |
 | Tencent | 48 | 61 | 1 | 17 | 30 | 38% |
 | OpenBMB | 47 | 47 | 0 | 9 | 38 | 19% |
 | Liquid AI | 44 | 48 | 0 | 27 | 17 | 60% |
+| Microsoft | 42 | 59 | 0 | 15 | 27 | 32% |
 | Zhipu | 42 | 93 | 3 | 19 | 20 | 47% |
-| Microsoft | 41 | 58 | 0 | 15 | 26 | 33% |
 | Salesforce | 41 | 41 | 0 | 6 | 35 | 15% |
 | Arcee | 38 | 42 | 0 | 18 | 20 | 48% |
 | Cohere | 38 | 51 | 1 | 10 | 27 | 24% |
@@ -81,7 +81,7 @@ as settled.
 | ServiceNow | 10 | 10 | 0 | 1 | 9 | 10% |
 | AI21 | 9 | 9 | 0 | 1 | 8 | 11% |
 | TinyLlama | 9 | 9 | 0 | 1 | 8 | 11% |
-| Motif | 8 | 11 | 0 | 3 | 5 | 27% |
+| Motif | 8 | 10 | 0 | 3 | 5 | 30% |
 | Prime Intellect | 8 | 9 | 0 | 5 | 3 | 56% |
 | IEIT | 7 | 7 | 0 | 0 | 7 | 0% |
 | NAVER | 6 | 6 | 0 | 3 | 3 | 50% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1961 | 459 | 1501 | 1 |
+| weights_released | 1965 | 459 | 1505 | 1 |
+| retired | 395 | 235 | 160 | 0 |
 | platform_availability | 394 | 384 | 8 | 2 |
-| retired | 394 | 234 | 160 | 0 |
 | announced | 285 | 61 | 223 | 1 |
-| api_ga | 282 | 67 | 214 | 1 |
+| api_ga | 281 | 67 | 213 | 1 |
 | system_card | 39 | 31 | 8 | 0 |
 | consumer_rollout | 37 | 23 | 14 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -123,15 +123,13 @@ as settled.
 - Events it wrote: 77 (verified 17, single-source inferred 60)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 14
 
-Declined in the 7 days to 2026-12-22, by reason:
+Declined in the 7 days to 2026-12-23, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 36 |
-| third_party_claim | 20 |
+| no_dated_event | 30 |
+| third_party_claim | 17 |
+| community_lead | 12 |
 | budget | 10 |
-| community_lead | 8 |
 | never_cataloged | 7 |
-| launch_event_required | 5 |
-| not_a_model | 3 |
-| already_recorded | 1 |
+| not_a_model | 1 |

@@ -7,6 +7,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-18,consumer_rollout,inferred,gpt-live-1-2-quip,GPT-Live-1.2 Quip,openai,GPT-Live-1.2 Quip,,llm,api_only,
 2026-12-18,weights_released,inferred,intellect-4,INTELLECT-4,prime-intellect,INTELLECT-4,,llm,open_weights,osi_approved
 2026-12-18,weights_released,inferred,muse-glimmer-1-5,Muse Glimmer 1.5,meta,Muse Glimmer 1.5,,vlm,open_weights,
+2026-12-18,weights_released,inferred,nemotron-labs-cascade-3-30b-a3b,Nemotron-Labs-Cascade-3-30B-A3B,nvidia,Nemotron-Labs-Cascade-3,,llm,open_weights,
 2026-12-17,weights_released,inferred,mistral-5-flash,Mistral 5 Flash,mistral,Mistral 5,mini,vlm,open_weights,
 2026-12-17,weights_released,inferred,mistral-5-nano,Mistral 5 Nano,mistral,Mistral 5,nano,vlm,open_weights,
 2026-12-16,weights_released,inferred,nemochonk-flash-422b-a24b-preview,NemoChonk-Flash-422B-A24B-Preview,mistral,NemoChonk,mini,vlm,open_weights,
@@ -16,6 +17,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-15,weights_released,inferred,sage-decision-1-5-4b,Sage-Decision-1.5-4B,shanghai-ai-lab,Sage-Decision-1.5,,vlm,open_weights,osi_approved
 2026-12-14,weights_released,inferred,nex-ic,Nex-IC,nex-agi,Nex-IC,,vlm,open_weights,osi_approved
 2026-12-14,weights_released,inferred,nex-ic-flash,Nex-IC-Flash,nex-agi,Nex-IC,mini,vlm,open_weights,
+2026-12-12,weights_released,inferred,rwkv7-g1n-1-5b,RWKV7-G1n-1.5B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
 2026-12-12,weights_released,inferred,rwkv7-g1n-13-3b,RWKV7-G1n-13.3B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
 2026-12-12,weights_released,inferred,rwkv7-g1n-7-2b,RWKV7-G1n-7.2B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
 2026-12-11,api_ga,inferred,gpt-6-3-astra,GPT-6.3 Astra,openai,GPT-6.3 Astra,,vlm,api_only,proprietary
@@ -30,6 +32,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-06,weights_released,inferred,nex-n3-266b-base,Nex-N3-266B-Base,nex-agi,Nex-N3,base,llm,open_weights,osi_approved
 2026-12-06,weights_released,inferred,nex-n3-266b-phase3,Nex-N3-266B-Phase3,nex-agi,Nex-N3-Phase3,,llm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,qwen4-35b-a3b,Qwen4-35B-A3B,alibaba,Qwen4,,vlm,open_weights,
+2026-12-04,weights_released,inferred,sico-gui-2b,Sico-GUI-2B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,sico-gui-4b,Sico-GUI-4B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,sico-gui-9b,Sico-GUI-9B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-03,api_ga,inferred,minimax-m4,MiniMax M4,minimax,MiniMax M4,,vlm,api_only,proprietary
@@ -159,6 +162,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-10-15,weights_released,inferred,muse-spark-open,Muse Spark Open,meta,Muse Spark Open,,vlm,open_weights,open_weights_restricted
 2026-10-15,weights_released,inferred,nemotron-3-5-super-vl,nemotron-3.5-super-vl,nvidia,nemotron-3.5-super,vision,vlm,open_weights,
 2026-10-14,weights_released,inferred,granite-switch-4-1-8b,granite-switch-4.1-8b,ibm,granite-switch-4.1,,llm,open_weights,osi_approved
+2026-10-14,weights_released,inferred,granite-vision-5-0-4b,granite-vision-5.0-4b,ibm,granite-5.0,vision,vlm,open_weights,osi_approved
 2026-10-14,weights_released,inferred,ling-3-0-flash-ubtree,Ling-3.0-flash-UBTree,ant-group,Ling-3.0-UBTree,mini,llm,open_weights,osi_approved
 2026-10-13,api_ga,verified,gemini-4-argon,Gemini 4 Argon,google,Gemini 4 Argon,,vlm,api_only,proprietary
 2026-10-13,weights_released,verified,lfm-2-5-24b-a2b,lfm-2.5-24b-a2b,liquid-ai,lfm-2.5,,llm,open_weights,
