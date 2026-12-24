@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2254; events: 3476
-- Models: curated 73, corroborated 758, single-source 1423
-- Event confidence: verified 1329, inferred 2141, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 522 of 1983
+- Models: 2257; events: 3480
+- Models: curated 73, corroborated 759, single-source 1425
+- Event confidence: verified 1330, inferred 2144, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 523 of 1986
 
 ## By organization
 
@@ -30,12 +30,12 @@ as settled.
 | Mistral | 66 | 133 | 4 | 34 | 28 | 41% |
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
-| Shanghai AI Lab | 57 | 57 | 0 | 13 | 44 | 23% |
+| Shanghai AI Lab | 58 | 58 | 0 | 13 | 45 | 22% |
 | IBM | 52 | 57 | 0 | 4 | 48 | 7% |
 | NVIDIA | 51 | 73 | 0 | 15 | 36 | 22% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
+| Tencent | 49 | 63 | 1 | 18 | 30 | 38% |
 | DeepSeek | 48 | 110 | 3 | 28 | 17 | 52% |
-| Tencent | 48 | 61 | 1 | 17 | 30 | 38% |
 | OpenBMB | 47 | 47 | 0 | 9 | 38 | 19% |
 | Liquid AI | 44 | 48 | 0 | 27 | 17 | 60% |
 | Microsoft | 42 | 59 | 0 | 15 | 27 | 32% |
@@ -55,11 +55,11 @@ as settled.
 | 01.AI | 23 | 24 | 1 | 8 | 14 | 38% |
 | BigScience | 23 | 23 | 0 | 2 | 21 | 9% |
 | Sakana | 19 | 23 | 0 | 5 | 14 | 22% |
+| SenseTime | 18 | 18 | 0 | 2 | 16 | 11% |
 | StepFun | 18 | 22 | 0 | 11 | 7 | 50% |
 | Apple | 17 | 17 | 0 | 3 | 14 | 18% |
 | MiniMax | 17 | 42 | 1 | 11 | 5 | 55% |
 | rinna | 17 | 17 | 0 | 7 | 10 | 41% |
-| SenseTime | 17 | 17 | 0 | 2 | 15 | 12% |
 | Writer | 17 | 19 | 0 | 1 | 16 | 5% |
 | Kyutai | 16 | 16 | 0 | 1 | 15 | 6% |
 | Moonshot | 16 | 43 | 0 | 15 | 1 | 60% |
@@ -102,9 +102,9 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1965 | 459 | 1505 | 1 |
+| weights_released | 1968 | 459 | 1508 | 1 |
+| platform_availability | 395 | 385 | 8 | 2 |
 | retired | 395 | 235 | 160 | 0 |
-| platform_availability | 394 | 384 | 8 | 2 |
 | announced | 285 | 61 | 223 | 1 |
 | api_ga | 281 | 67 | 213 | 1 |
 | system_card | 39 | 31 | 8 | 0 |
