@@ -1,5 +1,6 @@
 first_public_availability_date,first_availability_via,first_availability_confidence,model_id,canonical_name,developer_org_id,family,variant_role,model_type,access_type,license_family
-2026-12-24,api_ga,inferred,hy4-1-flash,Hy4.1 flash,tencent,Hy4.1,mini,vlm,api_only,proprietary
+2026-12-24,weights_released,verified,hy4-1-flash,Hy4.1 flash,tencent,Hy4.1,mini,vlm,open_weights,
+2026-12-22,weights_released,inferred,agent-venus-35ba3b,Agent-Venus-35BA3B,ant-group,Agent-Venus-35BA3B,,vlm,open_weights,osi_approved
 2026-12-21,api_ga,verified,claude-opus-5-6,Claude Opus 5.6,anthropic,Claude 5.6,,vlm,api_only,proprietary
 2026-12-21,api_ga,verified,claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,Claude 5.6,,vlm,api_only,proprietary
 2026-12-21,weights_released,inferred,infinity-parser3-preview,Infinity-Parser3-Preview,inf-tech,Infinity-Parser3,,vlm,open_weights,osi_approved
@@ -1378,6 +1379,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2025-04-05,weights_released,inferred,llama-4-scout,Llama 4 Scout,meta,Llama 4,,vlm,open_weights,
 2025-04-02,weights_released,verified,baichuanmed-ocr-72b,BaichuanMed-OCR-72B,baichuan,BaichuanMed,vision,vlm,open_weights,
 2025-04-02,weights_released,inferred,infinity-instruct-3m-0625-llama3-8b-coig-p,Infinity-Instruct-3M-0625-Llama3-8B-COIG-P,m-a-p,Infinity-Llama3-COIG-P,instruct,llm,open_weights,osi_approved
+2025-04-02,weights_released,inferred,infinity-instruct-3m-0625-mistral-7b-coig-p,Infinity-Instruct-3M-0625-Mistral-7B-COIG-P,m-a-p,Infinity-Mistral-COIG-P,instruct,llm,open_weights,
 2025-04-02,weights_released,inferred,llama-4-maverick-17b-128e,Llama-4-Maverick-17B-128E,meta,Llama-4-128E,,vlm,open_weights,
 2025-04-02,weights_released,inferred,llama-4-scout-17b-16e,Llama-4-Scout-17B-16E,meta,Llama-4-16E,,vlm,open_weights,
 2025-04-02,weights_released,inferred,llama-4-scout-17b-16e-instruct,Llama-4-Scout-17B-16E-Instruct,meta,Llama-4-16E,instruct,vlm,open_weights,

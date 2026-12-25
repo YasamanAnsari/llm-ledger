@@ -13,6 +13,7 @@ afm-4-5b-base-pre-anneal,semantic_scholar,97803ac38c2dedd85fde1e96f2ba799fedd0b7
 afm-4-5b-preview,huggingface,arcee-ai/AFM-4.5B-Preview
 afm-4-5b-preview,openalex,W4403345223
 afm-4-5b-preview,semantic_scholar,97803ac38c2dedd85fde1e96f2ba799fedd0b7f9
+agent-venus-35ba3b,huggingface,inclusionAI/Agent-Venus-35BA3B
 agentcpm-explore,huggingface,openbmb/AgentCPM-Explore
 agentcpm-report,huggingface,openbmb/AgentCPM-Report
 ahn-dn-for-qwen-2-5-instruct-14b,huggingface,ByteDance-Seed/AHN-DN-for-Qwen-2.5-Instruct-14B
@@ -1576,6 +1577,7 @@ glm-5-3-prime,openrouter,z-ai/glm-5.3-prime
 glm-5-4,epoch,GLM-5.4
 glm-5-4,huggingface,zai-org/GLM-5.4
 glm-5-4,huggingface,zai-org/GLM-5.4-BF16
+glm-5-4,huggingface,zai-org/GLM-5.4-FP8
 glm-5-4,models_dev,302ai/glm-5.4
 glm-5-4,models_dev,alibaba-cn/ZHIPU/GLM-5.4
 glm-5-4,models_dev,alibaba/glm-5.4
@@ -2180,6 +2182,9 @@ hy3-preview,huggingface,tencent/Hy3-preview
 hy3-preview,models_dev,aihubmix/hy3-preview
 hy3-preview,openrouter,tencent/hy3-preview
 hy3-preview-base,huggingface,tencent/Hy3-preview-Base
+hy4-1-flash,huggingface,tencent/Hy4.1-flash
+hy4-1-flash,huggingface,tencent/Hy4.1-flash-INT4
+hy4-1-flash,models_dev,cortecs/hy4.1-flash
 hy4-1-flash,models_dev,vercel/tencent/hy4.1-flash
 hy4-1-flash,openrouter,tencent/hy4.1-flash
 hy4-base,huggingface,tencent/Hy4-base
@@ -2207,6 +2212,7 @@ inf-34b-chat,huggingface,infly/INF-34B-Chat
 inf-az-7b,huggingface,infly/INF-AZ-7B-0524
 infindo-qwen3-32b-preview,huggingface,infly/INFIndo-Qwen3-32B-Preview
 infinity-instruct-3m-0625-llama3-8b-coig-p,huggingface,m-a-p/Infinity-Instruct-3M-0625-Llama3-8B-COIG-P
+infinity-instruct-3m-0625-mistral-7b-coig-p,huggingface,m-a-p/Infinity-Instruct-3M-0625-Mistral-7B-COIG-P
 infinity-parser2-flash,huggingface,infly/Infinity-Parser2-Flash
 infinity-parser2-pro,huggingface,infly/Infinity-Parser2-Pro
 infinity-parser3-preview,huggingface,infly/Infinity-Parser3-Preview
