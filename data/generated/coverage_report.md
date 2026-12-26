@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2259; events: 3483
-- Models: curated 73, corroborated 759, single-source 1427
-- Event confidence: verified 1331, inferred 2146, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 525 of 1989
+- Models: 2263; events: 3488
+- Models: curated 73, corroborated 760, single-source 1430
+- Event confidence: verified 1332, inferred 2150, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 526 of 1992
 
 ## By organization
 
@@ -22,8 +22,8 @@ as settled.
 | Google | 86 | 206 | 7 | 35 | 44 | 40% |
 | OpenAI | 86 | 347 | 19 | 56 | 11 | 70% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
-| Marin | 78 | 78 | 0 | 0 | 78 | 0% |
-| Ant Group | 73 | 89 | 0 | 35 | 38 | 44% |
+| Marin | 79 | 79 | 0 | 0 | 79 | 0% |
+| Ant Group | 74 | 90 | 0 | 35 | 39 | 43% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | RWKV | 67 | 67 | 0 | 4 | 63 | 6% |
 | Meta | 66 | 139 | 4 | 31 | 31 | 35% |
@@ -32,7 +32,7 @@ as settled.
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
 | Shanghai AI Lab | 58 | 58 | 0 | 13 | 45 | 22% |
 | IBM | 52 | 57 | 0 | 4 | 48 | 7% |
-| NVIDIA | 51 | 73 | 0 | 15 | 36 | 22% |
+| NVIDIA | 52 | 74 | 0 | 15 | 37 | 22% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | Tencent | 49 | 63 | 1 | 18 | 30 | 40% |
 | DeepSeek | 48 | 110 | 3 | 28 | 17 | 52% |
@@ -59,10 +59,10 @@ as settled.
 | StepFun | 18 | 22 | 0 | 11 | 7 | 50% |
 | Apple | 17 | 17 | 0 | 3 | 14 | 18% |
 | MiniMax | 17 | 42 | 1 | 11 | 5 | 55% |
+| Moonshot | 17 | 45 | 0 | 16 | 1 | 60% |
 | rinna | 17 | 17 | 0 | 7 | 10 | 41% |
 | Writer | 17 | 19 | 0 | 1 | 16 | 5% |
 | Kyutai | 16 | 16 | 0 | 1 | 15 | 6% |
-| Moonshot | 16 | 43 | 0 | 15 | 1 | 60% |
 | Sber | 16 | 16 | 0 | 4 | 12 | 25% |
 | Skywork | 16 | 16 | 0 | 7 | 9 | 44% |
 | Upstage | 16 | 22 | 0 | 8 | 8 | 45% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1971 | 460 | 1510 | 1 |
+| weights_released | 1974 | 460 | 1513 | 1 |
+| platform_availability | 396 | 386 | 8 | 2 |
 | retired | 396 | 235 | 161 | 0 |
-| platform_availability | 395 | 385 | 8 | 2 |
 | announced | 285 | 61 | 223 | 1 |
-| api_ga | 280 | 67 | 212 | 1 |
+| api_ga | 281 | 67 | 213 | 1 |
 | system_card | 39 | 31 | 8 | 0 |
 | consumer_rollout | 37 | 23 | 14 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -123,13 +123,13 @@ as settled.
 - Events it wrote: 77 (verified 17, single-source inferred 60)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 13
 
-Declined in the 7 days to 2026-12-25, by reason:
+Declined in the 7 days to 2026-12-26, by reason:
 
 | reason | count |
 |---|---|
 | no_dated_event | 30 |
 | third_party_claim | 17 |
-| community_lead | 13 |
+| community_lead | 15 |
 | budget | 10 |
 | never_cataloged | 7 |
 | not_a_model | 1 |

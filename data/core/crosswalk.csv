@@ -13,6 +13,7 @@ afm-4-5b-base-pre-anneal,semantic_scholar,97803ac38c2dedd85fde1e96f2ba799fedd0b7
 afm-4-5b-preview,huggingface,arcee-ai/AFM-4.5B-Preview
 afm-4-5b-preview,openalex,W4403345223
 afm-4-5b-preview,semantic_scholar,97803ac38c2dedd85fde1e96f2ba799fedd0b7f9
+agent-venus-125ba6b,huggingface,inclusionAI/Agent-Venus-125BA6B
 agent-venus-35ba3b,huggingface,inclusionAI/Agent-Venus-35BA3B
 agentcpm-explore,huggingface,openbmb/AgentCPM-Explore
 agentcpm-report,huggingface,openbmb/AgentCPM-Report
@@ -816,6 +817,7 @@ delphi-1e23-25bparams-628btokens,huggingface,marin-community/delphi-1e23-25Bpara
 delphi-2e19-1-2bparams-2-5btokens,huggingface,marin-community/delphi-2e19-1.2Bparams-2.5Btokens
 delphi-2e19-1-4bparams-2-1btokens,huggingface,marin-community/delphi-2e19-1.4Bparams-2.1Btokens
 delphi-2e19-157mparams-25-8btokens,huggingface,marin-community/delphi-2e19-157Mparams-25.8Btokens
+delphi-2e19-273mparams-13-4btokens,huggingface,marin-community/delphi-2e19-273Mparams-13.4Btokens
 delphi-2e19-447mparams-7-3btokens,huggingface,marin-community/delphi-2e19-447Mparams-7.3Btokens
 delphi-2e19-550mparams-5-8btokens,huggingface,marin-community/delphi-2e19-550Mparams-5.8Btokens
 delphi-2e19-669mparams-4-7btokens,huggingface,marin-community/delphi-2e19-669Mparams-4.7Btokens
@@ -1804,6 +1806,7 @@ gpt-5-6-cyber,openrouter,openai/gpt-5.6-cyber
 gpt-5-6-luna,epoch,GPT-5.6 Luna
 gpt-5-6-luna,models_dev,302ai/gpt-5.6-luna
 gpt-5-6-luna,models_dev,abacus/gpt-5.6-luna
+gpt-5-6-luna,models_dev,infer/infer/gpt-5.6-luna:low-cost
 gpt-5-6-luna,openai_api,gpt-5.6-luna
 gpt-5-6-luna,openrouter,openai/gpt-5.6-luna
 gpt-5-6-luna-pro,models_dev,302ai/gpt-5.6-luna-pro
@@ -2526,6 +2529,8 @@ kimi-k3-1-pro,models_dev,302ai/kimi-k3.1-pro
 kimi-k3-1-pro,models_dev,cline-pass/cline-pass/kimi-k3.1-pro
 kimi-k3-1-pro,models_dev,edenai/moonshot/kimi-k3.1-pro
 kimi-k3-1-pro,openrouter,moonshotai/kimi-k3.1-pro
+kimi-k3-2-flash,models_dev,kilo/moonshotai/kimi-k3.2-flash
+kimi-k3-2-flash,openrouter,moonshotai/kimi-k3.2-flash
 kimi-linear-48b-a3b-base,huggingface,moonshotai/Kimi-Linear-48B-A3B-Base
 kimi-linear-48b-a3b-instruct,huggingface,moonshotai/Kimi-Linear-48B-A3B-Instruct
 kimi-vl-a3b-instruct,huggingface,moonshotai/Kimi-VL-A3B-Instruct
@@ -3790,6 +3795,7 @@ nvidia-nemotron-parse-v1-1,huggingface,nvidia/NVIDIA-Nemotron-Parse-v1.1
 nvidia-nemotron-parse-v1-1,openalex,W7106826257
 nvidia-nemotron-parse-v1-1,semantic_scholar,0d63c46586cd44bf62c2168449009c47bd0f6a8b
 nvidia-nemotron-parse-v1-2,huggingface,nvidia/NVIDIA-Nemotron-Parse-v1.2
+nvlm-d-72b,huggingface,nvidia/NVLM-D-72B
 o1-preview,epoch,o1-preview
 o1-preview,models_dev,nano-gpt/openai/o1-preview
 o1-pro,epoch,o1-pro

@@ -1,6 +1,8 @@
 first_public_availability_date,first_availability_via,first_availability_confidence,model_id,canonical_name,developer_org_id,family,variant_role,model_type,access_type,license_family
 2026-12-24,weights_released,verified,hy4-1-flash,Hy4.1 flash,tencent,Hy4.1,mini,vlm,open_weights,
+2026-12-22,weights_released,inferred,agent-venus-125ba6b,Agent-Venus-125BA6B,ant-group,Agent-Venus-125BA6B,,vlm,open_weights,
 2026-12-22,weights_released,inferred,agent-venus-35ba3b,Agent-Venus-35BA3B,ant-group,Agent-Venus-35BA3B,,vlm,open_weights,osi_approved
+2026-12-22,api_ga,inferred,kimi-k3-2-flash,Kimi K3.2 Flash,moonshot,Kimi K3.2,mini,vlm,api_only,proprietary
 2026-12-21,api_ga,verified,claude-opus-5-6,Claude Opus 5.6,anthropic,Claude 5.6,,vlm,api_only,proprietary
 2026-12-21,api_ga,verified,claude-sonnet-5-6,Claude Sonnet 5.6,anthropic,Claude 5.6,,vlm,api_only,proprietary
 2026-12-21,weights_released,inferred,infinity-parser3-preview,Infinity-Parser3-Preview,inf-tech,Infinity-Parser3,,vlm,open_weights,osi_approved
@@ -500,6 +502,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-05-05,weights_released,inferred,delphi-2e19-1-2bparams-2-5btokens,delphi-2e19-1.2Bparams-2.5Btokens,marin,delphi-2e19-1.2Bparams-2.5Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e19-1-4bparams-2-1btokens,delphi-2e19-1.4Bparams-2.1Btokens,marin,delphi-2e19-1.4Bparams-2.1Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e19-157mparams-25-8btokens,delphi-2e19-157Mparams-25.8Btokens,marin,delphi-2e19-157Mparams-25.8Btokens,,llm,open_weights,osi_approved
+2026-05-05,weights_released,inferred,delphi-2e19-273mparams-13-4btokens,delphi-2e19-273Mparams-13.4Btokens,marin,delphi-2e19-273Mparams-13.4Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e19-447mparams-7-3btokens,delphi-2e19-447Mparams-7.3Btokens,marin,delphi-2e19-447Mparams-7.3Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e19-550mparams-5-8btokens,delphi-2e19-550Mparams-5.8Btokens,marin,delphi-2e19-550Mparams-5.8Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e19-669mparams-4-7btokens,delphi-2e19-669Mparams-4.7Btokens,marin,delphi-2e19-669Mparams-4.7Btokens,,llm,open_weights,osi_approved
@@ -1626,6 +1629,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2024-10-02,weights_released,inferred,granite-3-0-8b-base,granite-3.0-8b-base,ibm,granite-3.0,base,llm,open_weights,osi_approved
 2024-10-02,weights_released,inferred,granite-3-0-8b-instruct,granite-3.0-8b-instruct,ibm,granite-3.0,instruct,llm,open_weights,osi_approved
 2024-10-02,weights_released,inferred,supernova-medius,SuperNova-Medius,arcee,SuperNova-Medius,,llm,open_weights,osi_approved
+2024-09-30,weights_released,inferred,nvlm-d-72b,NVLM-D-72B,nvidia,NVLM-D,,vlm,open_weights,open_weights_restricted
 2024-09-25,api_ga,inferred,llama-3-2-11b-instruct,Llama 3.2 11B,meta,Llama 3.2,,llm,open_weights,
 2024-09-25,weights_released,inferred,llama-3-2-1b-instruct,Llama 3.2 1B,meta,Llama 3.2,,llm,open_weights,open_weights_restricted
 2024-09-25,weights_released,inferred,llama-3-2-3b-instruct,Llama 3.2 3B,meta,Llama 3.2,,llm,open_weights,open_weights_restricted
