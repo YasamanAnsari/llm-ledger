@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2263; events: 3488
-- Models: curated 73, corroborated 760, single-source 1430
-- Event confidence: verified 1332, inferred 2150, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 526 of 1992
+- Models: 2266; events: 3491
+- Models: curated 73, corroborated 761, single-source 1432
+- Event confidence: verified 1333, inferred 2152, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 527 of 1995
 
 ## By organization
 
@@ -23,21 +23,21 @@ as settled.
 | OpenAI | 86 | 347 | 19 | 56 | 11 | 70% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 79 | 79 | 0 | 0 | 79 | 0% |
-| Ant Group | 74 | 90 | 0 | 35 | 39 | 43% |
+| Ant Group | 75 | 91 | 0 | 35 | 40 | 43% |
+| RWKV | 68 | 68 | 0 | 4 | 64 | 6% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
-| RWKV | 67 | 67 | 0 | 4 | 63 | 6% |
 | Meta | 66 | 139 | 4 | 31 | 31 | 35% |
 | Mistral | 66 | 133 | 4 | 34 | 28 | 41% |
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
 | Shanghai AI Lab | 58 | 58 | 0 | 13 | 45 | 22% |
 | IBM | 52 | 57 | 0 | 4 | 48 | 7% |
-| NVIDIA | 52 | 74 | 0 | 15 | 37 | 22% |
+| NVIDIA | 52 | 74 | 0 | 16 | 36 | 23% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | Tencent | 49 | 63 | 1 | 18 | 30 | 40% |
 | DeepSeek | 48 | 110 | 3 | 28 | 17 | 52% |
 | OpenBMB | 47 | 47 | 0 | 9 | 38 | 19% |
-| Liquid AI | 44 | 48 | 0 | 27 | 17 | 60% |
+| Liquid AI | 45 | 49 | 0 | 27 | 18 | 59% |
 | Microsoft | 42 | 59 | 0 | 15 | 27 | 32% |
 | Zhipu | 42 | 93 | 3 | 19 | 20 | 47% |
 | Salesforce | 41 | 41 | 0 | 6 | 35 | 15% |
@@ -102,7 +102,7 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1974 | 460 | 1513 | 1 |
+| weights_released | 1977 | 461 | 1515 | 1 |
 | platform_availability | 396 | 386 | 8 | 2 |
 | retired | 396 | 235 | 161 | 0 |
 | announced | 285 | 61 | 223 | 1 |

@@ -1,5 +1,6 @@
 first_public_availability_date,first_availability_via,first_availability_confidence,model_id,canonical_name,developer_org_id,family,variant_role,model_type,access_type,license_family
 2026-12-24,weights_released,verified,hy4-1-flash,Hy4.1 flash,tencent,Hy4.1,mini,vlm,open_weights,
+2026-12-24,weights_released,inferred,ling-3-3-flash,Ling-3.3-flash,ant-group,Ling-3.3,mini,vlm,open_weights,osi_approved
 2026-12-22,weights_released,inferred,agent-venus-125ba6b,Agent-Venus-125BA6B,ant-group,Agent-Venus-125BA6B,,vlm,open_weights,
 2026-12-22,weights_released,inferred,agent-venus-35ba3b,Agent-Venus-35BA3B,ant-group,Agent-Venus-35BA3B,,vlm,open_weights,osi_approved
 2026-12-22,api_ga,inferred,kimi-k3-2-flash,Kimi K3.2 Flash,moonshot,Kimi K3.2,mini,vlm,api_only,proprietary
@@ -25,6 +26,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-14,weights_released,inferred,nex-ic-flash,Nex-IC-Flash,nex-agi,Nex-IC,mini,vlm,open_weights,
 2026-12-12,weights_released,inferred,rwkv7-g1n-1-5b,RWKV7-G1n-1.5B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
 2026-12-12,weights_released,inferred,rwkv7-g1n-13-3b,RWKV7-G1n-13.3B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
+2026-12-12,weights_released,inferred,rwkv7-g1n-2-9b,RWKV7-G1n-2.9B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
 2026-12-12,weights_released,inferred,rwkv7-g1n-7-2b,RWKV7-G1n-7.2B-20261212,rwkv,RWKV7-G1n,,llm,open_weights,osi_approved
 2026-12-11,api_ga,inferred,gpt-6-3-astra,GPT-6.3 Astra,openai,GPT-6.3 Astra,,vlm,api_only,proprietary
 2026-12-10,weights_released,inferred,muse-glimmer-1-5-30b,Muse-Glimmer-1.5-30B,meta,Muse-Glimmer-1.5,,vlm,open_weights,osi_approved
@@ -37,6 +39,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-08,api_ga,inferred,muse-ember-1-1,muse-ember-1.1,meta,muse-ember-1.1,,vlm,api_only,proprietary
 2026-12-06,weights_released,inferred,nex-n3-266b-base,Nex-N3-266B-Base,nex-agi,Nex-N3,base,llm,open_weights,osi_approved
 2026-12-06,weights_released,inferred,nex-n3-266b-phase3,Nex-N3-266B-Phase3,nex-agi,Nex-N3-Phase3,,llm,open_weights,osi_approved
+2026-12-04,weights_released,inferred,lfm3-1-7b-dflash2,LFM3-1.7B-DFlash2,liquid-ai,LFM3-DFlash2,,llm,open_weights,
 2026-12-04,weights_released,inferred,qwen4-35b-a3b,Qwen4-35B-A3B,alibaba,Qwen4,,vlm,open_weights,
 2026-12-04,weights_released,inferred,sico-gui-2b,Sico-GUI-2B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,sico-gui-4b,Sico-GUI-4B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
@@ -1629,7 +1632,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2024-10-02,weights_released,inferred,granite-3-0-8b-base,granite-3.0-8b-base,ibm,granite-3.0,base,llm,open_weights,osi_approved
 2024-10-02,weights_released,inferred,granite-3-0-8b-instruct,granite-3.0-8b-instruct,ibm,granite-3.0,instruct,llm,open_weights,osi_approved
 2024-10-02,weights_released,inferred,supernova-medius,SuperNova-Medius,arcee,SuperNova-Medius,,llm,open_weights,osi_approved
-2024-09-30,weights_released,inferred,nvlm-d-72b,NVLM-D-72B,nvidia,NVLM-D,,vlm,open_weights,open_weights_restricted
+2024-09-30,weights_released,verified,nvlm-d-72b,NVLM-D-72B,nvidia,NVLM-D,,vlm,open_weights,open_weights_restricted
 2024-09-25,api_ga,inferred,llama-3-2-11b-instruct,Llama 3.2 11B,meta,Llama 3.2,,llm,open_weights,
 2024-09-25,weights_released,inferred,llama-3-2-1b-instruct,Llama 3.2 1B,meta,Llama 3.2,,llm,open_weights,open_weights_restricted
 2024-09-25,weights_released,inferred,llama-3-2-3b-instruct,Llama 3.2 3B,meta,Llama 3.2,,llm,open_weights,open_weights_restricted

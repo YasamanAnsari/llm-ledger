@@ -236,12 +236,13 @@ hf_recreated_repo,huggingface,allenai/OLMo-2-1124-7B-SFT,ledger,olmo-2-1124-7b-s
 hf_recreated_repo,huggingface,openbmb/MiniCPM-V-4.7-35B-A3B,ledger,minicpm-v-4-7-35b-a3b,,first archive capture 2026-10-06 predates repo creation 2026-10-07; weights date needs a primary source
 hf_recreated_repo,huggingface,tencent/Hunyuan-7B-Instruct,ledger,hunyuan-7b-instruct,,first archive capture 2025-01-24 predates repo creation 2025-07-30; weights date needs a primary source
 hf_unmapped_namespace,huggingface,ATH-MaaS,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,AZERDSQ,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Alibaba-NLP,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,AlmawaveLabs,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Anindya121,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,BILGEM-AI,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Cactus-Compute,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,Emergent-Knowledge,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,Emergent-Knowledge,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,EmotionMachine,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,GeneralReasoning,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,Gustavosta,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -263,7 +264,7 @@ hf_unmapped_namespace,huggingface,TinyNX,,,,1 in-scope repos naming no base mode
 hf_unmapped_namespace,huggingface,WizardLMTeam,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,XingChen-AGI,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,YuyaoTechnology,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,ai-forever,,,,7 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
+hf_unmapped_namespace,huggingface,ai-forever,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,audnai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,berkeley-nest,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,bigcode,,,,2 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -273,7 +274,6 @@ hf_unmapped_namespace,huggingface,distilbert,,,,1 in-scope repos naming no base 
 hf_unmapped_namespace,huggingface,dphn,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,erwanf,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,gradientai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
-hf_unmapped_namespace,huggingface,hoilai-ltd,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,jinaai,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,lenalibon,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
 hf_unmapped_namespace,huggingface,litert-community,,,,1 in-scope repos naming no base model; add to pull_hf.NAMESPACE_TO_ORG or dismiss
@@ -644,6 +644,7 @@ paper_lead,ledger,bytedance/Stable-DiffCoder,arxiv,https://arxiv.org/abs/2601.15
 paper_lead,ledger,bytedance/UI-TARS,arxiv,https://arxiv.org/abs/2501.12326,,"v1 2025-01-21 'UI-TARS: Pioneering Automated GUI Interaction with Native Agents'; family first available 2025-01-20; members: ui-tars-2b-sft, ui-tars-72b-sft, ui-tars-7b-sft; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,chuxin/Chuxin,arxiv,https://arxiv.org/abs/2405.04828,,"v1 2024-05-08 'ChuXin: 1.6B Technical Report'; family first available 2024-05-07; members: chuxin-1-6b-1m, chuxin-1-6b-base; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,cohere/aya-23,arxiv,https://arxiv.org/abs/2405.15032,,"v1 2024-05-23 'Aya 23: Open Weight Releases to Further Multilingual Progress'; family first available 2024-05-19; members: aya-23-35b, aya-23-8b; add paper_published to the model the paper describes, or reject"
+paper_lead,ledger,cohere/aya-expanse,arxiv,https://arxiv.org/abs/2412.04261,,"v1 2024-12-05 'Aya Expanse: Combining Research Breakthroughs for a New Multilingual Frontier'; family first available 2024-10-23; members: aya-expanse-32b, aya-expanse-8b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek V4,arxiv,https://arxiv.org/abs/2606.19348,,"v1 2026-04-26 'DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence'; family first available 2026-07-31; members: deepseek-v4-flash, deepseek-v4-flash-0731; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-Prover-V2,arxiv,https://arxiv.org/abs/2504.21801,,"v1 2025-04-30 'DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition'; family first available 2025-04-30; members: deepseek-prover-v2-671b; add paper_published to the model the paper describes, or reject"
 paper_lead,ledger,deepseek/DeepSeek-V2,arxiv,https://arxiv.org/abs/2405.04434,,"v1 2024-05-07 'DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model'; family first available 2024-04-22; members: deepseek-coder-v2-instruct, deepseek-coder-v2-lite-base, deepseek-coder-v2-lite-instruct, deepseek-v2, deepseek-v2-chat, deepseek-v2-lite ...; add paper_published to the model the paper describes, or reject"
@@ -839,6 +840,7 @@ predecessor_lead,ledger,ling-3-0-flash,ledger,ling-2-6-flash,,"Ling-2.6 (2026-04
 predecessor_lead,ledger,ling-3-0-flash-base,ledger,ling-2-6-flash-base,,"Ling-2.6 (2026-06-02) -> Ling-3.0 (2026-08-11); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,ling-3-1-flash,ledger,ling-3-0-flash,,"Ling-3.0 (2026-07-23) -> ling-3.1 (2026-09-29); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,ling-3-2-flash,ledger,ling-3-1-flash,,"ling-3.1 (2026-09-29) -> Ling-3.2 (2026-11-05); set predecessor_id / successor_id in models.csv, or reject"
+predecessor_lead,ledger,ling-3-3-flash,ledger,ling-3-2-flash,,"Ling-3.2 (2026-11-05) -> Ling-3.3 (2026-12-24); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,llada2-1-flash,ledger,llada2-0-flash,,"LLaDA2.0 (2025-11-25) -> LLaDA2.1 (2026-02-09); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,llada2-1-mini,ledger,llada2-0-mini,,"LLaDA2.0 (2025-11-25) -> LLaDA2.1 (2026-02-09); set predecessor_id / successor_id in models.csv, or reject"
 predecessor_lead,ledger,llada2-2-flash,ledger,llada2-1-flash,,"LLaDA2.1 (2026-02-09) -> LLaDA2.2 (2026-07-16); set predecessor_id / successor_id in models.csv, or reject"
