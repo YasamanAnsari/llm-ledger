@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2266; events: 3491
-- Models: curated 73, corroborated 761, single-source 1432
-- Event confidence: verified 1333, inferred 2152, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 527 of 1995
+- Models: 2267; events: 3492
+- Models: curated 73, corroborated 761, single-source 1433
+- Event confidence: verified 1334, inferred 2152, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 527 of 1996
 
 ## By organization
 
@@ -23,7 +23,7 @@ as settled.
 | OpenAI | 86 | 347 | 19 | 56 | 11 | 70% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 79 | 79 | 0 | 0 | 79 | 0% |
-| Ant Group | 75 | 91 | 0 | 35 | 40 | 43% |
+| Ant Group | 75 | 92 | 0 | 35 | 40 | 43% |
 | RWKV | 68 | 68 | 0 | 4 | 64 | 6% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Meta | 66 | 139 | 4 | 31 | 31 | 35% |
@@ -31,8 +31,8 @@ as settled.
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
 | Shanghai AI Lab | 58 | 58 | 0 | 13 | 45 | 22% |
+| NVIDIA | 53 | 75 | 0 | 16 | 37 | 23% |
 | IBM | 52 | 57 | 0 | 4 | 48 | 7% |
-| NVIDIA | 52 | 74 | 0 | 16 | 36 | 23% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | Tencent | 49 | 63 | 1 | 18 | 30 | 40% |
 | DeepSeek | 48 | 110 | 3 | 28 | 17 | 52% |
@@ -44,7 +44,7 @@ as settled.
 | Arcee | 38 | 42 | 0 | 18 | 20 | 48% |
 | Cohere | 38 | 51 | 1 | 10 | 27 | 24% |
 | Stability | 37 | 37 | 0 | 11 | 26 | 30% |
-| Baidu | 33 | 43 | 0 | 25 | 8 | 63% |
+| Baidu | 33 | 42 | 0 | 25 | 8 | 64% |
 | Nous | 32 | 40 | 0 | 9 | 23 | 28% |
 | M-A-P | 31 | 31 | 0 | 3 | 28 | 10% |
 | Anthropic | 30 | 181 | 25 | 5 | 0 | 73% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1977 | 461 | 1515 | 1 |
+| weights_released | 1978 | 461 | 1516 | 1 |
+| retired | 397 | 236 | 161 | 0 |
 | platform_availability | 396 | 386 | 8 | 2 |
-| retired | 396 | 235 | 161 | 0 |
 | announced | 285 | 61 | 223 | 1 |
-| api_ga | 281 | 67 | 213 | 1 |
+| api_ga | 280 | 67 | 212 | 1 |
 | system_card | 39 | 31 | 8 | 0 |
 | consumer_rollout | 37 | 23 | 14 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -123,13 +123,9 @@ as settled.
 - Events it wrote: 77 (verified 17, single-source inferred 60)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 13
 
-Declined in the 7 days to 2026-12-26, by reason:
+Declined in the 7 days to 2026-12-28, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 30 |
-| third_party_claim | 17 |
-| community_lead | 15 |
-| budget | 10 |
-| never_cataloged | 7 |
-| not_a_model | 1 |
+| no_dated_event | 11 |
+| community_lead | 7 |
