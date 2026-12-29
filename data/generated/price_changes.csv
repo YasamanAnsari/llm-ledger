@@ -766,6 +766,13 @@ deepseek-v4-1-flash,deepseek,models_dev,llmgateway-providers,canopywave/deepseek
 deepseek-v4-1-flash,deepseek,models_dev,saygm,deepseek-v4.1-flash,false,2026-12-27,2026-12-28,0.2781,0.24411,1.1124,0.97644,0.005562,0.0048822,https://models.dev/api.json
 deepseek-v4-1-flash,deepseek,models_dev,trustedrouter,deepseek/deepseek-v4.1-flash-1214,false,2026-12-27,2026-12-28,0.0422,0.030595,0.250035,0.180405,0.01,0.01,https://models.dev/api.json
 deepseek-v4-1-flash,deepseek,openrouter,openrouter,deepseek/deepseek-v4.1-flash-1214:batch,false,2026-12-27,2026-12-28,0.02,0.023,0.115,0.135,,,https://openrouter.ai/api/v1/models
+deepseek-v4-1-flash,deepseek,models_dev,cortecs,deepseek-v4.1-flash,false,2026-12-28,2026-12-29,0.306,0.307,1.225,1.227,0.077,0.077,https://models.dev/api.json
+deepseek-v4-1-flash,deepseek,models_dev,cortecs,deepseek-v4.1-flash-1214,false,2026-12-28,2026-12-29,0.102,0.103,0.511,0.512,0.003,0.003,https://models.dev/api.json
+deepseek-v4-1-flash,deepseek,models_dev,greenpt,deepseek-v4.1-flash,false,2026-12-28,2026-12-29,0.255552,0.38502,1.27776,1.550775,0.0127776,0.04278,https://models.dev/api.json
+deepseek-v4-1-flash,deepseek,models_dev,huggingface,deepseek-ai/DeepSeek-V4.1-Flash-1214,false,2026-12-28,2026-12-29,0.02,0.05,0.1,0.15,0.018,0.018,https://models.dev/api.json
+deepseek-v4-1-flash,deepseek,models_dev,openrouter,deepseek/deepseek-v4.1-flash-1214,false,2026-12-28,2026-12-29,0.02,0.015,0.1,0.06,0.018,0.0003,https://models.dev/api.json
+deepseek-v4-1-flash,deepseek,openrouter,openrouter,deepseek/deepseek-v4.1-flash-1214,false,2026-12-28,2026-12-29,0.02,0.015,0.1,0.06,,,https://openrouter.ai/api/v1/models
+deepseek-v4-1-flash,deepseek,openrouter,openrouter,deepseek/deepseek-v4.1-flash-1214:batch,false,2026-12-28,2026-12-29,0.023,0.038,0.135,0.135,,,https://openrouter.ai/api/v1/models
 deepseek-v4-1-flash-1017,deepseek,models_dev,nano-gpt,deepseek/deepseek-v4.1-flash-1017,false,2026-10-17,2026-10-18,0.15,0.1,0.6,0.6,0.003,0.003,https://models.dev/api.json
 deepseek-v4-1-flash-1017,deepseek,models_dev,nano-gpt,deepseek/deepseek-v4.1-flash-1017:thinking,false,2026-10-17,2026-10-18,0.15,0.1,0.6,0.6,0.003,0.003,https://models.dev/api.json
 deepseek-v4-1-flash-1017,deepseek,models_dev,vercel,deepseek/deepseek-v4.1-flash-1017,false,2026-10-17,2026-10-18,0.15,0.075,0.6,0.3,0.003,0.0015,https://models.dev/api.json
@@ -930,6 +937,7 @@ deepseek-v4-1-flash-1017,deepseek,openrouter,openrouter,deepseek/deepseek-v4.1-f
 deepseek-v4-1-flash-1017,deepseek,openrouter,openrouter,deepseek/deepseek-v4.1-flash-1017:tee,false,2026-12-26,2026-12-27,0.21,0.3,1.1,1.2,,,https://openrouter.ai/api/v1/models
 deepseek-v4-1-flash-1017,deepseek,models_dev,cortecs,deepseek-v4.1-flash-1017,false,2026-12-27,2026-12-28,0.306,0.204,0.459,0.459,0.003,0.003,https://models.dev/api.json
 deepseek-v4-1-flash-1017,deepseek,models_dev,inceptron,deepseek-ai/DeepSeek-V4.1-Flash-1017,false,2026-12-27,2026-12-28,0.3,0.2,0.45,0.45,0.003,0.003,https://models.dev/api.json
+deepseek-v4-1-flash-1017,deepseek,models_dev,cortecs,deepseek-v4.1-flash-1017,false,2026-12-28,2026-12-29,0.204,0.204,0.459,0.46,0.003,0.003,https://models.dev/api.json
 deepseek-v4-flash,deepseek,litellm_git,deepseek,deepseek-v4-flash,true,2026-08-20,2026-08-21,0.14,0.44,0.28,1.32,0.0028,0.014,https://raw.githubusercontent.com/BerriAI/litellm/418c7c6012d7c39a9d4a28c72cabe1995595ad2b/model_prices_and_context_window.json
 deepseek-v4-flash,deepseek,litellm_git,deepseek,deepseek/deepseek-v4-flash,true,2026-08-20,2026-08-21,0.14,0.44,0.28,1.32,0.0028,0.014,https://raw.githubusercontent.com/BerriAI/litellm/418c7c6012d7c39a9d4a28c72cabe1995595ad2b/model_prices_and_context_window.json
 deepseek-v4-flash,deepseek,litellm_git,azure_ai,azure_ai/deepseek-v4-flash,false,2026-09-02,2026-09-03,0.19,0.19,0.51,0.51,,0.028,https://raw.githubusercontent.com/BerriAI/litellm/5be7ed1307478a7f53d7d84914b2d453cde224cf/model_prices_and_context_window.json
@@ -1254,6 +1262,8 @@ deepseek-v4-flash-0731,deepseek,models_dev,engy,deepseek-v4-flash-0731,false,202
 deepseek-v4-flash-0731,deepseek,models_dev,saygm,deepseek-v4-flash-0731,false,2026-12-24,2026-12-25,0.40788,0.43702076,1.22364,1.31106228,0.012978,0.013905206,https://models.dev/api.json
 deepseek-v4-flash-0731,deepseek,models_dev,trustedrouter,deepseek/deepseek-v4-flash-0731,false,2026-12-24,2026-12-25,0.047475,0.0633,0.09495,0.15825,0.01,0.015825,https://models.dev/api.json
 deepseek-v4-flash-0731,deepseek,models_dev,trustedrouter,deepseek/deepseek-v4-flash-0731,false,2026-12-26,2026-12-27,0.0633,0.0633,0.15825,0.1899,0.015825,0.015825,https://models.dev/api.json
+deepseek-v4-flash-0731,deepseek,models_dev,cortecs,deepseek-v4-flash-0731,false,2026-12-28,2026-12-29,0.255,0.256,0.306,0.307,0.064,0.064,https://models.dev/api.json
+deepseek-v4-flash-0731,deepseek,models_dev,greenpt,deepseek-v4-flash-0731,false,2026-12-28,2026-12-29,0.1596,0.38502,0.399,1.550775,0.0456,0.04278,https://models.dev/api.json
 deepseek-v4-flash-vision-exp,deepseek,litellm_git,deepseek,deepseek-v4-flash-vision-exp,true,2026-09-12,2026-09-13,0.44,0.3,1.32,1.2,0.014,0.006,https://raw.githubusercontent.com/BerriAI/litellm/30f33a949b8a2bb890a2baee18e2ab7ab015a4f7/model_prices_and_context_window.json
 deepseek-v4-flash-vision-exp,deepseek,litellm_git,deepseek,deepseek/deepseek-v4-flash-vision-exp,true,2026-09-12,2026-09-13,0.44,0.3,1.32,1.2,0.014,0.006,https://raw.githubusercontent.com/BerriAI/litellm/30f33a949b8a2bb890a2baee18e2ab7ab015a4f7/model_prices_and_context_window.json
 deepseek-v4-flash-vision-exp,deepseek,litellm_git,openrouter,openrouter/deepseek/deepseek-v4-flash-vision-exp,false,2026-09-17,2026-09-18,0.22,0.2156,0.66,0.6468,0.007,0.00686,https://raw.githubusercontent.com/BerriAI/litellm/ec05cd01282807ceed577f8b19165852bc10145e/model_prices_and_context_window.json
@@ -1615,6 +1625,7 @@ deepseek-v4-pro,deepseek,models_dev,chutes,deepseek-ai/DeepSeek-V4-Pro-0813,fals
 deepseek-v4-pro,deepseek,models_dev,keln,deepseek-ai/deepseek-v4-pro-0813,false,2026-12-26,2026-12-27,1.32,1.32,3.96,3.96,0.15,0.115,https://models.dev/api.json
 deepseek-v4-pro,deepseek,models_dev,obscurify,deepseek/deepseek-v4-pro-0813,false,2026-12-26,2026-12-27,1.521,1.69,3.042,3.38,0.117,0.13,https://models.dev/api.json
 deepseek-v4-pro,deepseek,models_dev,cortecs,deepseek-v4-pro,false,2026-12-27,2026-12-28,1.734,1.735,3.468,3.471,0.153,0.153,https://models.dev/api.json
+deepseek-v4-pro,deepseek,models_dev,cortecs,deepseek-v4-pro,false,2026-12-28,2026-12-29,1.735,1.738,3.471,3.477,0.153,0.153,https://models.dev/api.json
 devstral-2512,mistral,litellm_git,openrouter,openrouter/mistralai/devstral-2512,false,2026-09-04,2026-09-05,0.15,0.4,0.6,2,,,https://raw.githubusercontent.com/BerriAI/litellm/e56b26c255c1c059b62107be784fbe3c827db2a0/model_prices_and_context_window.json
 devstral-2512,mistral,litellm_git,openrouter,openrouter/mistralai/devstral-2512,false,2026-09-17,2026-09-18,0.4,0.4,2,2,,0.04,https://raw.githubusercontent.com/BerriAI/litellm/ec05cd01282807ceed577f8b19165852bc10145e/model_prices_and_context_window.json
 devstral-2512,mistral,models_dev,aimlapi,mistralai/devstral-2512,false,2026-10-22,2026-10-23,0.605176,0.46552,3.02588,2.3276,0.060518,0.046552,https://models.dev/api.json
@@ -1867,6 +1878,7 @@ gemini-4-argon,google,litellm,perplexity,perplexity/google/gemini-4-argon,false,
 gemini-4-argon,google,models_dev,merge-gateway,google/gemini-4-argon,false,2026-12-08,2026-12-09,2,4,10,20,0.1,0.2,https://models.dev/api.json
 gemini-4-argon,google,models_dev,saygm,gemini-4-argon,false,2026-12-10,2026-12-11,1.648,3.296,8.24,16.48,0.0824,0.1648,https://models.dev/api.json
 gemini-4-argon,google,models_dev,cortecs,gemini-4-argon,false,2026-12-16,2026-12-21,4.6,4.42,22.999,22.098,0.229,0.221,https://models.dev/api.json
+gemini-4-argon,google,models_dev,commandcode,google/gemini-4-argon,false,2026-12-28,2026-12-29,2,4,10,20,0.1,0.2,https://models.dev/api.json
 gemini-4-carbon,google,models_dev,llmgateway,gemini-4-carbon,false,2026-11-16,2026-11-17,4,2,20,10,0.2,0.1,https://models.dev/api.json
 gemini-4-carbon,google,models_dev,llmgateway-providers,google-ai-studio/gemini-4-carbon,false,2026-11-16,2026-11-17,4,2,20,10,0.2,0.1,https://models.dev/api.json
 gemini-4-carbon,google,models_dev,llmgateway-providers,google-vertex/gemini-4-carbon,false,2026-11-16,2026-11-17,4,2,20,10,0.2,0.1,https://models.dev/api.json
@@ -2211,6 +2223,9 @@ gemma-4-31b-it,google,models_dev,huggingface,google/gemma-4-31B-it,false,2026-12
 gemma-4-31b-it,google,models_dev,kilo,google/gemma-4-31b-it,false,2026-12-27,2026-12-28,0.14,0.14,0.4,0.4,0.034,0.042,https://models.dev/api.json
 gemma-4-31b-it,google,models_dev,openrouter,google/gemma-4-31b-it,false,2026-12-27,2026-12-28,0.069,0.085,0.116,0.142,0.034,0.042,https://models.dev/api.json
 gemma-4-31b-it,google,openrouter,openrouter,google/gemma-4-31b-it,false,2026-12-27,2026-12-28,0.069,0.08,0.116,0.133,,,https://openrouter.ai/api/v1/models
+gemma-4-31b-it,google,models_dev,huggingface,google/gemma-4-31B-it,false,2026-12-28,2026-12-29,0.085,0.083,0.142,0.139,0.042,0.042,https://models.dev/api.json
+gemma-4-31b-it,google,models_dev,openrouter,google/gemma-4-31b-it,false,2026-12-28,2026-12-29,0.085,0.083,0.142,0.139,0.042,0.042,https://models.dev/api.json
+gemma-4-31b-it,google,openrouter,openrouter,google/gemma-4-31b-it,false,2026-12-28,2026-12-29,0.08,0.083,0.133,0.139,,,https://openrouter.ai/api/v1/models
 gemma-sea-lion-v4-27b-it,google,models_dev,nano-gpt,aisingapore/gemma-sea-lion-v4-27b-it,false,2026-11-11,2026-11-16,0.24,0.24,0.48,0.48,,0.12,https://models.dev/api.json
 glm-4-5,zhipu,litellm_git,deepinfra,deepinfra/zai-org/GLM-4.5,false,2025-10-03,2025-10-04,0.55,0.4,2,1.6,,,https://raw.githubusercontent.com/BerriAI/litellm/cb385e080f41af040e86ecf79006ec914c5d2304/model_prices_and_context_window.json
 glm-4-5,zhipu,litellm_git,novita,novita/zai-org/glm-4.5,false,2026-01-12,2026-01-13,4800,0.6,17600,2.2,880,0.11,https://raw.githubusercontent.com/BerriAI/litellm/a445d8a4b491a189bc01cc62ccbbf9be70903769/model_prices_and_context_window.json
@@ -2601,6 +2616,7 @@ glm-5-2,zhipu,models_dev,gmicloud,zai-org/GLM-5.2-FP8,false,2026-12-24,2026-12-2
 glm-5-2,zhipu,litellm,empiriolabs,empiriolabs/glm-5-2,false,2026-12-26,2026-12-27,1.4,1.4,4.4,4.4,,0.26,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json
 glm-5-2,zhipu,models_dev,aimlapi,zhipu/glm-5.2,false,2026-12-26,2026-12-27,0.31,0.19,2.4,4.4,0.075,0.18,https://models.dev/api.json
 glm-5-2,zhipu,models_dev,kilo,z-ai/glm-5.2,false,2026-12-27,2026-12-28,1.4,1.4,4.4,4.4,0.26,0.14,https://models.dev/api.json
+glm-5-2,zhipu,models_dev,greenpt,glm-5.2,false,2026-12-28,2026-12-29,1.738325,1.17645,5.1589,4.7058,0.4486,0.294112,https://models.dev/api.json
 glm-5-3,zhipu,litellm_git,openrouter,openrouter/z-ai/glm-5.3,false,2026-09-17,2026-09-18,1.4,0.91,4.4,2.86,0.14,0.169,https://raw.githubusercontent.com/BerriAI/litellm/ec05cd01282807ceed577f8b19165852bc10145e/model_prices_and_context_window.json
 glm-5-3,zhipu,litellm_git,openrouter,openrouter/z-ai/glm-5.3,false,2026-09-21,2026-09-22,0.91,0.6538,2.86,2.0548,0.169,0.12142,https://raw.githubusercontent.com/BerriAI/litellm/95d4613bd3f64cbbdb752f77c935015166718409/model_prices_and_context_window.json
 glm-5-3,zhipu,litellm_git,openrouter,openrouter/z-ai/glm-5.3:batch,false,2026-09-21,2026-09-22,0.7,0.72,2.2,2.4,0.13,0.12,https://raw.githubusercontent.com/BerriAI/litellm/95d4613bd3f64cbbdb752f77c935015166718409/model_prices_and_context_window.json
@@ -2772,6 +2788,7 @@ glm-5-3,zhipu,models_dev,huggingface,zai-org/GLM-5.3,false,2026-12-25,2026-12-26
 glm-5-3,zhipu,models_dev,inceptron,zai-org/GLM-5.3,false,2026-12-25,2026-12-26,0.6,0.6,2,2.75,0.14,0.14,https://models.dev/api.json
 glm-5-3,zhipu,models_dev,obscurify,z-ai/glm-5.3,false,2026-12-26,2026-12-27,0.702,0.78,1.287,1.43,0.234,0.26,https://models.dev/api.json
 glm-5-3,zhipu,models_dev,friendli,zai-org/GLM-5.3,false,2026-12-27,2026-12-28,1.26,1.4,3.96,4.4,0.234,0.26,https://models.dev/api.json
+glm-5-3,zhipu,models_dev,cortecs,glm-5.3,false,2026-12-28,2026-12-29,0.511,0.512,2.041,2.046,0.153,0.153,https://models.dev/api.json
 glm-5-3-flash,zhipu,litellm_git,openrouter,openrouter/z-ai/glm-5.3-flash,false,2026-09-12,2026-09-13,0.075,0.15,0.25,0.5,0.015,0.03,https://raw.githubusercontent.com/BerriAI/litellm/30f33a949b8a2bb890a2baee18e2ab7ab015a4f7/model_prices_and_context_window.json
 glm-5-3-flash,zhipu,litellm_git,openrouter,openrouter/z-ai/glm-5.3-flash,false,2026-09-15,2026-09-16,0.15,0.09,0.5,0.3,0.03,0.018,https://raw.githubusercontent.com/BerriAI/litellm/319f427c403043756917aea39cab89021a7f92e7/model_prices_and_context_window.json
 glm-5-3-flash,zhipu,litellm_git,openrouter,openrouter/z-ai/glm-5.3-flash,false,2026-09-20,2026-09-21,0.09,0.15,0.3,0.5,0.018,0.05,https://raw.githubusercontent.com/BerriAI/litellm/707c7493cfce501fa9da5f17fc3580e68310d947/model_prices_and_context_window.json
@@ -2977,6 +2994,9 @@ glm-5-3-flash,zhipu,models_dev,ofox,z-ai/glm-5.3-flash,false,2026-12-24,2026-12-
 glm-5-3-flash,zhipu,litellm,empiriolabs,empiriolabs/glm-5-3-flash,false,2026-12-26,2026-12-27,0.075,0.075,0.25,0.25,,0.0675,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json
 glm-5-3-flash,zhipu,models_dev,keln,zai-org/glm-5.3-flash,false,2026-12-26,2026-12-27,0.15,0.15,0.5,0.5,0.05,0.0345,https://models.dev/api.json
 glm-5-3-flash,zhipu,models_dev,trustedrouter,z-ai/glm-5.3-flash,false,2026-12-27,2026-12-28,0.026375,0.05275,0.07385,0.211,0.026375,0.03165,https://models.dev/api.json
+glm-5-3-flash,zhipu,models_dev,cortecs,glm-5.3-flash,false,2026-12-28,2026-12-29,0.102,0.103,0.358,0.358,0.018,0.018,https://models.dev/api.json
+glm-5-3-flash,zhipu,models_dev,obscurify,z-ai/glm-5.3-flash,false,2026-12-28,2026-12-29,0.0845,0.07605,0.312,0.3055,,,https://models.dev/api.json
+glm-5-3-flash,zhipu,models_dev,trustedrouter,z-ai/glm-5.3-flash,false,2026-12-28,2026-12-29,0.05275,0.026375,0.211,0.07385,0.03165,0.026375,https://models.dev/api.json
 glm-5-3-flashx,zhipu,litellm_git,openrouter,openrouter/z-ai/glm-5.3-flashx,false,2026-09-23,2026-09-24,0.37,0.37,1.25,1.25,0.075,0.09,https://raw.githubusercontent.com/BerriAI/litellm/bc1ebf7e9fb42d86a86e6b585952c0e03502d39a/model_prices_and_context_window.json
 glm-5-3-flashx,zhipu,models_dev,zhipuai,glm-5.3-flashx,true,2026-10-19,2026-10-20,0.37,0.29879,1.25,1.04577,0.075,0.08516,https://models.dev/api.json
 glm-5-3-flashx,zhipu,models_dev,kilo,z-ai/glm-5.3-flashx,false,2026-11-01,2026-11-02,0.37,0.37,1.25,1.25,0.09,0.075,https://models.dev/api.json
@@ -3011,6 +3031,8 @@ glm-5-4,zhipu,models_dev,friendli,zai-org/GLM-5.4,false,2026-12-26,2026-12-27,1.
 glm-5-4,zhipu,models_dev,keln,zai-org/glm-5.4,false,2026-12-26,2026-12-27,1.4,1.4,4.4,4.4,0.3,0.299,https://models.dev/api.json
 glm-5-4,zhipu,models_dev,friendli,zai-org/GLM-5.4,false,2026-12-27,2026-12-28,1.26,1.19,3.96,3.74,0.234,0.221,https://models.dev/api.json
 glm-5-4,zhipu,models_dev,huggingface,zai-org/GLM-5.4,false,2026-12-27,2026-12-28,1,0.9,3.5,2.4,0.22,0.19,https://models.dev/api.json
+glm-5-4,zhipu,models_dev,cortecs,glm-5.4,false,2026-12-28,2026-12-29,1.225,1.227,4.288,4.294,0.265,0.265,https://models.dev/api.json
+glm-5-4,zhipu,models_dev,llmgateway,glm-5.4,false,2026-12-28,2026-12-29,1.2,1.19,4,3.74,0.22,0.221,https://models.dev/api.json
 glm-5-turbo,zhipu,models_dev,aimlapi,z-ai/glm-5-turbo,false,2026-10-22,2026-10-23,1.56,1.2,5.2,4,0.312,0.24,https://models.dev/api.json
 glm-5v-turbo,zhipu,models_dev,zhipuai,glm-5v-turbo,true,2026-10-19,2026-10-20,5,0.74698,22,3.28669,1.2,0.17927,https://models.dev/api.json
 glm-5v-turbo,zhipu,models_dev,aimlapi,z-ai/glm-5v-turbo,false,2026-10-22,2026-10-23,1.56,1.2,5.2,4,0.312,0.24,https://models.dev/api.json
@@ -4090,6 +4112,11 @@ inkling-2-small,thinking-machines,models_dev,llmgateway,inkling-2-small,false,20
 inkling-2-small,thinking-machines,models_dev,nano-gpt,thinkingmachines/inkling-2-small,false,2026-12-16,2026-12-21,0.15,0.3,0.5,1,0.03,0.0001,https://models.dev/api.json
 inkling-2-small,thinking-machines,models_dev,cortecs,inkling-2-small,false,2026-12-23,2026-12-24,0.294,0.306,0.983,1.02,0.059,0.061,https://models.dev/api.json
 inkling-2-small,thinking-machines,models_dev,cortecs,inkling-2-small,false,2026-12-27,2026-12-28,0.306,0.306,1.02,1.021,0.061,0.061,https://models.dev/api.json
+inkling-2-small,thinking-machines,models_dev,cortecs,inkling-2-small,false,2026-12-28,2026-12-29,0.306,0.307,1.021,1.022,0.061,0.061,https://models.dev/api.json
+inkling-2-small,thinking-machines,models_dev,huggingface,thinkingmachines/Inkling-2-Small,false,2026-12-28,2026-12-29,0.15,0.3,0.5,1,0.03,0.03,https://models.dev/api.json
+inkling-2-small,thinking-machines,models_dev,nano-gpt,thinkingmachines/inkling-2-small,false,2026-12-28,2026-12-29,0.3,0.3,1,1,0.0001,0.03,https://models.dev/api.json
+inkling-2-small,thinking-machines,models_dev,openrouter,thinkingmachines/inkling-2-small,false,2026-12-28,2026-12-29,0.15,0.19,0.5,1.5,0.03,,https://models.dev/api.json
+inkling-2-small,thinking-machines,openrouter,openrouter,thinkingmachines/inkling-2-small,false,2026-12-28,2026-12-29,0.15,0.19,0.5,1.5,,,https://openrouter.ai/api/v1/models
 inkling-small,thinking-machines,litellm_git,together_ai,together_ai/thinkingmachines/Inkling-Small,false,2026-08-27,2026-08-28,0.5,0.5,1.2,1.2,,0.1,https://raw.githubusercontent.com/BerriAI/litellm/e55dbaf34710783ce263a2d1a3039953c4a05148/model_prices_and_context_window.json
 inkling-small,thinking-machines,models_dev,nano-gpt,thinkingmachines/Inkling-Small,false,2026-10-17,2026-10-18,0.5,0.45,1.2,1.2,0.1,0.1,https://models.dev/api.json
 inkling-small,thinking-machines,models_dev,nano-gpt,thinkingmachines/Inkling-Small:thinking,false,2026-10-17,2026-10-18,0.5,0.45,1.2,1.2,0.1,0.1,https://models.dev/api.json
@@ -4269,6 +4296,11 @@ kimi-k2-6,moonshot,models_dev,edenai,kimi-k2.6,false,2026-12-24,2026-12-25,0.640
 kimi-k2-6,moonshot,models_dev,kilo,moonshotai/kimi-k2.6,false,2026-12-24,2026-12-25,0.95,0.95,4,4,0.16,0.19,https://models.dev/api.json
 kimi-k2-6,moonshot,models_dev,vercel,moonshotai/kimi-k2.6,false,2026-12-24,2026-12-25,0.95,0.95,4,4,0.16,0.19,https://models.dev/api.json
 kimi-k2-6,moonshot,models_dev,trustedrouter,moonshotai/kimi-k2.6,false,2026-12-26,2026-12-27,0.68575,0.60135,3.587,3.587,0.15825,0.15825,https://models.dev/api.json
+kimi-k2-6,moonshot,models_dev,cortecs,kimi-k2.6,false,2026-12-28,2026-12-29,0.582,0.583,3.481,3.487,0.153,0.143,https://models.dev/api.json
+kimi-k2-6,moonshot,models_dev,edenai,kimi-k2.6,false,2026-12-28,2026-12-29,0.6417,0.64062,3.208501,3.203099,,,https://models.dev/api.json
+kimi-k2-6,moonshot,models_dev,greenpt,kimi-k2.6,false,2026-12-28,2026-12-29,0.7524,2.31012,4.275,11.5506,0.2508,0.25668,https://models.dev/api.json
+kimi-k2-6,moonshot,models_dev,inceptron,moonshotai/Kimi-K2.6,false,2026-12-28,2026-12-29,0.57,0.57,3.41,3.41,0.15,0.14,https://models.dev/api.json
+kimi-k2-6,moonshot,models_dev,trustedrouter,moonshotai/kimi-k2.6,false,2026-12-28,2026-12-29,0.60135,0.60135,3.587,3.587,0.15825,0.1477,https://models.dev/api.json
 kimi-k2-7-code,moonshot,litellm_git,together_ai,together_ai/moonshotai/Kimi-K2.7-Code,false,2026-08-27,2026-08-28,0.95,0.95,4,4,,0.19,https://raw.githubusercontent.com/BerriAI/litellm/e55dbaf34710783ce263a2d1a3039953c4a05148/model_prices_and_context_window.json
 kimi-k2-7-code,moonshot,litellm_git,openrouter,openrouter/moonshotai/kimi-k2.7-code,false,2026-09-12,2026-09-13,0.66,0.71,3.4,3.5,0.18,0.15,https://raw.githubusercontent.com/BerriAI/litellm/30f33a949b8a2bb890a2baee18e2ab7ab015a4f7/model_prices_and_context_window.json
 kimi-k2-7-code,moonshot,litellm_git,openrouter,openrouter/moonshotai/kimi-k2.7-code,false,2026-09-15,2026-09-16,0.71,0.7062,3.5,3.21,0.15,0.18,https://raw.githubusercontent.com/BerriAI/litellm/319f427c403043756917aea39cab89021a7f92e7/model_prices_and_context_window.json
@@ -4352,6 +4384,8 @@ kimi-k2-7-code,moonshot,models_dev,cortecs,kimi-k2.7-code,false,2026-12-24,2026-
 kimi-k2-7-code,moonshot,models_dev,empiriolabs,kimi-k2-7-code,false,2026-12-24,2026-12-25,0.95,0.95,4,4,0.22,0.19,https://models.dev/api.json
 kimi-k2-7-code,moonshot,models_dev,kilo,moonshotai/kimi-k2.7-code,false,2026-12-24,2026-12-25,0.95,0.63,4,3.5,0.19,0.15,https://models.dev/api.json
 kimi-k2-7-code,moonshot,litellm,empiriolabs,empiriolabs/kimi-k2-7-code,false,2026-12-26,2026-12-27,0.95,0.95,4,4,0.22,0.19,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json
+kimi-k2-7-code,moonshot,models_dev,cortecs,kimi-k2.7-code,false,2026-12-28,2026-12-29,0.643,0.644,3.573,3.579,0.153,0.153,https://models.dev/api.json
+kimi-k2-7-code,moonshot,models_dev,greenpt,kimi-k2.7-code,false,2026-12-28,2026-12-29,0.863555,2.31012,4.317775,11.5506,0.222057,0.25668,https://models.dev/api.json
 kimi-k2-thinking,moonshot,litellm_git,novita,novita/moonshotai/kimi-k2-thinking,false,2026-01-12,2026-01-13,4800,0.6,20000,2.5,,,https://raw.githubusercontent.com/BerriAI/litellm/a445d8a4b491a189bc01cc62ccbbf9be70903769/model_prices_and_context_window.json
 kimi-k2-thinking,moonshot,litellm_git,novita,novita/moonshotai/kimi-k2-thinking,false,2026-08-27,2026-08-28,0.6,0.6,2.5,2.5,,0.15,https://raw.githubusercontent.com/BerriAI/litellm/e55dbaf34710783ce263a2d1a3039953c4a05148/model_prices_and_context_window.json
 kimi-k2-thinking,moonshot,models_dev,kilo,moonshotai/kimi-k2-thinking,false,2026-10-09,2026-10-10,0.6,0.6,2.5,2.5,,0.15,https://models.dev/api.json
@@ -4489,6 +4523,10 @@ kimi-k3,moonshot,models_dev,respan,kimi-k3,false,2026-12-24,2026-12-25,1.85,1.5,
 kimi-k3,moonshot,openrouter,openrouter,moonshotai/kimi-k3:tee,false,2026-12-24,2026-12-25,1.85,2.3,9.5,12,,,https://openrouter.ai/api/v1/models
 kimi-k3,moonshot,models_dev,cortecs,kimi-k3,false,2026-12-27,2026-12-28,3.06,3.062,15.3,15.313,0.306,0.306,https://models.dev/api.json
 kimi-k3,moonshot,models_dev,nano-gpt,moonshotai/kimi-k3,false,2026-12-27,2026-12-28,0.45,0.45,10.656,10.656,0.1443,0.187,https://models.dev/api.json
+kimi-k3,moonshot,models_dev,cortecs,kimi-k3,false,2026-12-28,2026-12-29,3.062,3.068,15.313,15.339,0.306,0.307,https://models.dev/api.json
+kimi-k3,moonshot,models_dev,edenai,kimi-k3,false,2026-12-28,2026-12-29,2.310121,2.306231,11.550604,11.531156,0.25668,0.256248,https://models.dev/api.json
+kimi-k3,moonshot,models_dev,greenpt,kimi-k3,false,2026-12-28,2026-12-29,3.762,2.31012,18.81,11.5506,0.9405,0.25668,https://models.dev/api.json
+kimi-k3,moonshot,models_dev,nano-gpt,moonshotai/kimi-k3,false,2026-12-28,2026-12-29,0.45,2,10.656,10,0.187,0.2,https://models.dev/api.json
 kimi-k3-1-pro,moonshot,models_dev,venice,kimi-k3-1-pro,false,2026-10-30,2026-10-31,3,3.75,15,18.75,0.30000000000000004,0.375,https://models.dev/api.json
 kimi-k3-1-pro,moonshot,models_dev,llmgateway,kimi-k3.1-pro,false,2026-11-04,2026-11-05,2,1.9,10,9.5,0.2,0.19,https://models.dev/api.json
 kimi-k3-1-pro,moonshot,models_dev,venice,kimi-k3-1-pro,false,2026-11-04,2026-11-05,3.75,2,18.75,10,0.375,0.2,https://models.dev/api.json
@@ -4550,6 +4588,7 @@ kimi-k3-1-pro,moonshot,models_dev,openrouter,moonshotai/kimi-k3.1-pro:tee,false,
 kimi-k3-1-pro,moonshot,models_dev,trustedrouter,moonshotai/kimi-k3.1-pro,false,2026-12-26,2026-12-27,0.199395,0.2532,4.1567,4.1567,0.1899,0.1266,https://models.dev/api.json
 kimi-k3-1-pro,moonshot,openrouter,openrouter,moonshotai/kimi-k3.1-pro:tee,false,2026-12-26,2026-12-27,4,2.7,20,13.5,,,https://openrouter.ai/api/v1/models
 kimi-k3-1-pro,moonshot,models_dev,cortecs,kimi-k3.1-pro,false,2026-12-27,2026-12-28,2.04,2.041,10.2,10.208,0.204,0.204,https://models.dev/api.json
+kimi-k3-1-pro,moonshot,models_dev,cortecs,kimi-k3.1-pro,false,2026-12-28,2026-12-29,2.041,2.046,10.208,10.226,0.204,0.204,https://models.dev/api.json
 laguna-s-2-1,poolside,models_dev,vercel,poolside/laguna-s-2.1,false,2026-10-05,2026-10-06,0.1,0.09,0.2,0.18,0.01,0.009,https://models.dev/api.json
 lfm-2-5-24b-a2b,liquid-ai,models_dev,huggingface,LiquidAI/LFM2.5-24B-A2B,false,2026-12-02,2026-12-03,0.05,0.05,0.7,0.7,,0.025,https://models.dev/api.json
 ling-3-0-flash,ant-group,models_dev,huggingface,inclusionAI/Ling-3.0-flash,false,2026-12-02,2026-12-03,0.06,0.06,0.18,0.18,,0.012,https://models.dev/api.json
@@ -4586,6 +4625,7 @@ ling-3-1-flash,ant-group,models_dev,openrouter,inclusionai/ling-3.1-flash,false,
 ling-3-1-flash,ant-group,openrouter,openrouter,inclusionai/ling-3.1-flash,false,2026-12-15,2026-12-16,0.3,0.075,0.9,0.225,,,https://openrouter.ai/api/v1/models
 ling-3-1-flash,ant-group,models_dev,openrouter,inclusionai/ling-3.1-flash,false,2026-12-27,2026-12-28,0.075,0.4,0.225,1.2,0.015,0.08,https://models.dev/api.json
 ling-3-1-flash,ant-group,openrouter,openrouter,inclusionai/ling-3.1-flash,false,2026-12-27,2026-12-28,0.075,0.4,0.225,1.2,,,https://openrouter.ai/api/v1/models
+ling-3-2-air,ant-group,models_dev,alibaba-cn,antdigital/ling-3.2-air,false,2026-12-28,2026-12-29,0.299153,0.074786,0.897458,0.224359,0.059831,0.014957,https://models.dev/api.json
 lingsante-3-1-air-vl,ant-group,models_dev,huggingface,inclusionAI/LingSante-3.1-air-VL,false,2026-12-02,2026-12-03,0.06,0.06,0.18,0.18,,0.012,https://models.dev/api.json
 lingsante-3-1-air-vl,ant-group,models_dev,deepinfra,inclusionAI/LingSante-3.1-air-VL,false,2026-12-06,2026-12-07,0.06,0.12,0.18,0.36,0.012,0.024,https://models.dev/api.json
 lingsante-3-1-air-vl,ant-group,models_dev,huggingface,inclusionAI/LingSante-3.1-air-VL,false,2026-12-06,2026-12-07,0.06,0.12,0.18,0.36,0.012,0.024,https://models.dev/api.json
@@ -5030,6 +5070,7 @@ minimax-m3,minimax,models_dev,trustedrouter,minimax/minimax-m3,false,2026-12-22,
 minimax-m3,minimax,models_dev,cortecs,minimax-m3,false,2026-12-23,2026-12-24,0.288,0.306,1.153,1.223,0.058,0.061,https://models.dev/api.json
 minimax-m3,minimax,models_dev,gmicloud,MiniMaxAI/MiniMax-M3,false,2026-12-24,2026-12-25,0.6,0.24,2.4,0.96,0.12,0.048,https://models.dev/api.json
 minimax-m3,minimax,models_dev,cortecs,minimax-m3,false,2026-12-27,2026-12-28,0.306,0.306,1.223,1.225,0.061,0.061,https://models.dev/api.json
+minimax-m3,minimax,models_dev,cortecs,minimax-m3,false,2026-12-28,2026-12-29,0.306,0.307,1.225,1.227,0.061,0.061,https://models.dev/api.json
 minimax-m3-1-flash,minimax,models_dev,minimax-cn,MiniMax-M3.1-Flash,false,2026-10-19,2026-10-20,0.15,0.1494,0.6,0.5976,0.015,0.0149,https://models.dev/api.json
 minimax-m3-1-flash,minimax,models_dev,vercel,minimax/minimax-m3.1-flash,false,2026-10-22,2026-10-23,0,0.15,0,0.6,,0.015,https://models.dev/api.json
 minimax-m3-1-flash,minimax,models_dev,llmgateway,minimax-m3.1-flash,false,2026-10-23,2026-10-24,0.15,0.1,0.6,0.5,0.015,0.005,https://models.dev/api.json
@@ -5118,6 +5159,9 @@ minimax-m3-1-flash,minimax,openrouter,openrouter,minimax/minimax-m3.1-flash,fals
 minimax-m3-1-flash,minimax,models_dev,cortecs,minimax-m3.1-flash,false,2026-12-23,2026-12-24,0.147,0.153,0.589,0.612,0.015,0.015,https://models.dev/api.json
 minimax-m3-1-flash,minimax,models_dev,keln,minimaxai/minimax-m3.1-flash,false,2026-12-26,2026-12-27,0.15,0.15,0.6,0.6,0.018,0.0173,https://models.dev/api.json
 minimax-m3-1-flash,minimax,openrouter,openrouter,minimax/minimax-m3.1-flash,false,2026-12-27,2026-12-28,0.15,0.075,0.6,0.3,,,https://openrouter.ai/api/v1/models
+minimax-m3-1-flash,minimax,models_dev,cortecs,minimax-m3.1-flash,false,2026-12-28,2026-12-29,0.153,0.153,0.612,0.613,0.015,0.015,https://models.dev/api.json
+minimax-m3-1-flash,minimax,models_dev,huggingface,MiniMaxAI/MiniMax-M3.1-Flash,false,2026-12-28,2026-12-29,0.0975,0.09,0.39,0.38,0.00975,0.009,https://models.dev/api.json
+minimax-m3-1-flash,minimax,models_dev,obscurify,minimax/minimax-m3.1-flash,false,2026-12-28,2026-12-29,0.143,0.12675,0.624,0.585,0.0143,0.012675,https://models.dev/api.json
 minimax-m4,minimax,models_dev,kenari,minimax-m4,false,2026-12-09,2026-12-10,0.9143,0.8889,3.43,3.33,0.0571,0.0556,https://models.dev/api.json
 ministral-14b-2512,mistral,litellm_git,mistral,mistral/ministral-14b-2512,true,2026-09-04,2026-09-05,0.2,0.2,0.2,0.2,,0.02,https://raw.githubusercontent.com/BerriAI/litellm/e56b26c255c1c059b62107be784fbe3c827db2a0/model_prices_and_context_window.json
 ministral-14b-2512,mistral,litellm_git,openrouter,openrouter/mistralai/ministral-14b-2512,false,2026-09-17,2026-09-18,0.2,0.2,0.2,0.2,,0.02,https://raw.githubusercontent.com/BerriAI/litellm/ec05cd01282807ceed577f8b19165852bc10145e/model_prices_and_context_window.json
@@ -5519,6 +5563,9 @@ qwen3-235b-a22b-2507,alibaba,openrouter,openrouter,qwen/qwen3-235b-a22b-2507,fal
 qwen3-235b-a22b-2507,alibaba,models_dev,kilo,qwen/qwen3-235b-a22b-2507,false,2026-12-16,2026-12-21,0.072,0.14,0.44,0.8,,0.05,https://models.dev/api.json
 qwen3-235b-a22b-2507,alibaba,models_dev,openrouter,qwen/qwen3-235b-a22b-2507,false,2026-12-16,2026-12-21,0.09,0.14,0.55,0.8,,0.05,https://models.dev/api.json
 qwen3-235b-a22b-2507,alibaba,openrouter,openrouter,qwen/qwen3-235b-a22b-2507,false,2026-12-16,2026-12-21,0.09,0.14,0.55,0.8,,,https://openrouter.ai/api/v1/models
+qwen3-235b-a22b-2507,alibaba,models_dev,kilo,qwen/qwen3-235b-a22b-2507,false,2026-12-28,2026-12-29,0.14,0.09,0.8,0.55,0.05,,https://models.dev/api.json
+qwen3-235b-a22b-2507,alibaba,models_dev,openrouter,qwen/qwen3-235b-a22b-2507,false,2026-12-28,2026-12-29,0.14,0.09,0.8,0.55,0.05,,https://models.dev/api.json
+qwen3-235b-a22b-2507,alibaba,openrouter,openrouter,qwen/qwen3-235b-a22b-2507,false,2026-12-28,2026-12-29,0.14,0.09,0.8,0.55,,,https://openrouter.ai/api/v1/models
 qwen3-235b-a22b-thinking-2507,alibaba,litellm_git,deepinfra,deepinfra/Qwen/Qwen3-235B-A22B-Thinking-2507,false,2025-10-03,2025-10-04,0.13,0.3,0.6,2.9,,,https://raw.githubusercontent.com/BerriAI/litellm/cb385e080f41af040e86ecf79006ec914c5d2304/model_prices_and_context_window.json
 qwen3-235b-a22b-thinking-2507,alibaba,litellm_git,novita,novita/qwen/qwen3-235b-a22b-thinking-2507,false,2026-01-12,2026-01-13,2400,0.3,24000,3,,,https://raw.githubusercontent.com/BerriAI/litellm/a445d8a4b491a189bc01cc62ccbbf9be70903769/model_prices_and_context_window.json
 qwen3-235b-a22b-thinking-2507,alibaba,litellm_git,openrouter,openrouter/qwen/qwen3-235b-a22b-thinking-2507,false,2026-09-04,2026-09-05,0.11,0.23,0.6,2.3,,,https://raw.githubusercontent.com/BerriAI/litellm/e56b26c255c1c059b62107be784fbe3c827db2a0/model_prices_and_context_window.json
@@ -5572,6 +5619,7 @@ qwen3-30b-a3b-instruct-2507,alibaba,models_dev,cortecs,qwen3-30b-a3b-instruct-25
 qwen3-30b-a3b-instruct-2507,alibaba,models_dev,kilo,qwen/qwen3-30b-a3b-instruct-2507,false,2026-12-24,2026-12-25,0.1,0.09,0.3,0.3,0.1,,https://models.dev/api.json
 qwen3-30b-a3b-instruct-2507,alibaba,models_dev,openrouter,qwen/qwen3-30b-a3b-instruct-2507,false,2026-12-24,2026-12-25,0.1,0.09,0.3,0.3,0.1,,https://models.dev/api.json
 qwen3-30b-a3b-instruct-2507,alibaba,openrouter,openrouter,qwen/qwen3-30b-a3b-instruct-2507,false,2026-12-25,2026-12-26,0.1,0.09,0.3,0.3,,,https://openrouter.ai/api/v1/models
+qwen3-30b-a3b-instruct-2507,alibaba,models_dev,cortecs,qwen3-30b-a3b-instruct-2507,false,2026-12-28,2026-12-29,0.102,0.103,0.306,0.307,0.102,0.103,https://models.dev/api.json
 qwen3-32b,alibaba,litellm_git,deepinfra,deepinfra/Qwen/Qwen3-32B,false,2025-10-03,2025-10-04,0.1,0.1,0.3,0.28,,,https://raw.githubusercontent.com/BerriAI/litellm/cb385e080f41af040e86ecf79006ec914c5d2304/model_prices_and_context_window.json
 qwen3-32b,alibaba,litellm_git,novita,novita/qwen/qwen3-32b-fp8,false,2026-01-12,2026-01-13,800,0.1,3600,0.45,,,https://raw.githubusercontent.com/BerriAI/litellm/a445d8a4b491a189bc01cc62ccbbf9be70903769/model_prices_and_context_window.json
 qwen3-32b,alibaba,litellm_git,deepinfra,deepinfra/Qwen/Qwen3-32B,false,2026-08-27,2026-08-28,0.1,0.08,0.28,0.28,,,https://raw.githubusercontent.com/BerriAI/litellm/e55dbaf34710783ce263a2d1a3039953c4a05148/model_prices_and_context_window.json
@@ -5975,6 +6023,7 @@ qwen3-6-plus,alibaba,models_dev,empiriolabs,qwen3-6-plus,false,2026-12-16,2026-1
 qwen3-6-plus,alibaba,models_dev,venice,qwen-3-6-plus,false,2026-12-22,2026-12-23,0.625,0.3125,3.75,1.875,0.0625,0.03125,https://models.dev/api.json
 qwen3-6-plus,alibaba,models_dev,openrouter,qwen/qwen3.6-plus,false,2026-12-25,2026-12-26,0.325,0.325,1.95,1.95,,0.0325,https://models.dev/api.json
 qwen3-6-plus,alibaba,models_dev,venice,qwen-3-6-plus,false,2026-12-27,2026-12-28,0.3125,0.625,1.875,3.75,0.03125,0.0625,https://models.dev/api.json
+qwen3-6-plus,alibaba,models_dev,venice,qwen-3-6-plus,false,2026-12-28,2026-12-29,0.625,0.3125,3.75,1.875,0.0625,0.03125,https://models.dev/api.json
 qwen3-7-flash,alibaba,models_dev,alibaba,qwen3.7-flash,true,2026-10-22,2026-10-23,0.03,0.03,0.13,0.13,0.003,0.006,https://models.dev/api.json
 qwen3-7-flash,alibaba,models_dev,alibaba-cn,qwen3.7-flash,true,2026-10-22,2026-10-23,0.02962,0.02962,0.1185,0.1185,0.002962,0.005924,https://models.dev/api.json
 qwen3-7-flash,alibaba,models_dev,kilo,qwen/qwen3.7-flash,false,2026-11-17,2026-11-18,0.03,0.2,0.13,0.8,0.006,0.04,https://models.dev/api.json
@@ -6139,6 +6188,9 @@ qwen3-8-27b,alibaba,models_dev,obscurify,qwen/qwen3.8-27b,false,2026-12-27,2026-
 qwen3-8-27b,alibaba,models_dev,openrouter,qwen/qwen3.8-27b,false,2026-12-27,2026-12-28,0.035,0.06,1.5,1.96,0.0175,0.059,https://models.dev/api.json
 qwen3-8-27b,alibaba,models_dev,venice,qwen-3-8-27b,false,2026-12-27,2026-12-28,0.225,0.45,1.6,3.2,,,https://models.dev/api.json
 qwen3-8-27b,alibaba,openrouter,openrouter,qwen/qwen3.8-27b,false,2026-12-27,2026-12-28,0.04,0.06,2.3,1.96,,,https://openrouter.ai/api/v1/models
+qwen3-8-27b,alibaba,models_dev,cortecs,qwen3.8-27b,false,2026-12-28,2026-12-29,0.102,0.161,0.408,0.696,0.041,0.08,https://models.dev/api.json
+qwen3-8-27b,alibaba,models_dev,obscurify,qwen/qwen3.8-27b,false,2026-12-28,2026-12-29,0.26,0.26,1.755,1.82,0.195,0.195,https://models.dev/api.json
+qwen3-8-27b,alibaba,models_dev,venice,qwen-3-8-27b,false,2026-12-28,2026-12-29,0.45,0.225,3.2,1.6,,,https://models.dev/api.json
 qwen3-8-flash,alibaba,litellm_git,together_ai,together_ai/Qwen/Qwen3.8-Flash,false,2026-09-20,2026-09-21,0.15,0.09,0.47,0.282,,,https://raw.githubusercontent.com/BerriAI/litellm/707c7493cfce501fa9da5f17fc3580e68310d947/model_prices_and_context_window.json
 qwen3-8-flash,alibaba,litellm,together_ai,together_ai/Qwen/Qwen3.8-Flash,false,2026-10-06,2026-10-07,0.09,0.15,0.282,0.47,,,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json
 qwen3-8-flash,alibaba,models_dev,302ai,qwen3.8-flash,false,2026-10-21,2026-10-22,0.18,0.15,0.564,0.47,,0.016,https://models.dev/api.json
@@ -6221,6 +6273,8 @@ qwen3-coder-30b-a3b-instruct,alibaba,models_dev,openrouter,qwen/qwen3-coder-30b-
 qwen3-coder-30b-a3b-instruct,alibaba,openrouter,openrouter,qwen/qwen3-coder-30b-a3b-instruct,false,2026-12-08,2026-12-09,0.07,0.15,0.28,0.6,,,https://openrouter.ai/api/v1/models
 qwen3-coder-30b-a3b-instruct,alibaba,models_dev,cortecs,qwen3-coder-30b-a3b-instruct,false,2026-12-16,2026-12-21,0.179,0.172,0.697,0.67,0.014,0.014,https://models.dev/api.json
 qwen3-coder-30b-a3b-instruct,alibaba,models_dev,kilo,qwen/qwen3-coder-30b-a3b-instruct,false,2026-12-16,2026-12-21,0.07,0.15,0.28,0.6,,,https://models.dev/api.json
+qwen3-coder-30b-a3b-instruct,alibaba,models_dev,openrouter,qwen/qwen3-coder-30b-a3b-instruct,false,2026-12-28,2026-12-29,0.15,0.07,0.6,0.28,,,https://models.dev/api.json
+qwen3-coder-30b-a3b-instruct,alibaba,openrouter,openrouter,qwen/qwen3-coder-30b-a3b-instruct,false,2026-12-28,2026-12-29,0.15,0.07,0.6,0.28,,,https://openrouter.ai/api/v1/models
 qwen3-coder-480b-a35b-instruct,alibaba,litellm_git,novita,novita/qwen/qwen3-coder-480b-a35b-instruct,false,2026-01-12,2026-01-13,2400,0.3,10400,1.3,,,https://raw.githubusercontent.com/BerriAI/litellm/a445d8a4b491a189bc01cc62ccbbf9be70903769/model_prices_and_context_window.json
 qwen3-coder-480b-a35b-instruct,alibaba,litellm_git,novita,novita/qwen/qwen3-coder-480b-a35b-instruct,false,2026-08-27,2026-08-28,0.3,0.38,1.3,1.55,,,https://raw.githubusercontent.com/BerriAI/litellm/e55dbaf34710783ce263a2d1a3039953c4a05148/model_prices_and_context_window.json
 qwen3-coder-480b-a35b-instruct,alibaba,litellm_git,wandb,wandb/Qwen/Qwen3-Coder-480B-A35B-Instruct,false,2026-08-27,2026-08-28,100000,1,150000,1.5,,,https://raw.githubusercontent.com/BerriAI/litellm/e55dbaf34710783ce263a2d1a3039953c4a05148/model_prices_and_context_window.json
@@ -6286,6 +6340,7 @@ qwen3-coder-next,alibaba,models_dev,edenai,qwen3-coder-next,false,2026-12-22,202
 qwen3-coder-next,alibaba,models_dev,edenai,qwen3-coder-next,false,2026-12-23,2026-12-24,0.16035,0.16017,0.8552,0.85424,,,https://models.dev/api.json
 qwen3-coder-next,alibaba,models_dev,edenai,qwen3-coder-next,false,2026-12-24,2026-12-25,0.16017,0.160425,0.85424,0.8556,,,https://models.dev/api.json
 qwen3-coder-next,alibaba,models_dev,trustedrouter,qwen/qwen3-coder-next,false,2026-12-26,2026-12-27,0.1266,0.11605,0.844,0.844,0.07385,0.052223,https://models.dev/api.json
+qwen3-coder-next,alibaba,models_dev,edenai,qwen3-coder-next,false,2026-12-28,2026-12-29,0.160425,0.160155,0.8556,0.85416,,,https://models.dev/api.json
 qwen3-coder-plus,alibaba,litellm_git,openrouter,openrouter/qwen/qwen3-coder-plus,false,2026-09-04,2026-09-05,1,0.65,5,3.25,,,https://raw.githubusercontent.com/BerriAI/litellm/e56b26c255c1c059b62107be784fbe3c827db2a0/model_prices_and_context_window.json
 qwen3-coder-plus,alibaba,litellm_git,openrouter,openrouter/qwen/qwen3-coder-plus,false,2026-09-17,2026-09-18,0.65,0.65,3.25,3.25,,0.13,https://raw.githubusercontent.com/BerriAI/litellm/ec05cd01282807ceed577f8b19165852bc10145e/model_prices_and_context_window.json
 qwen3-max,alibaba,litellm_git,novita,novita/qwen/qwen3-max,false,2026-01-12,2026-01-13,16880,2.11,67600,8.45,,,https://raw.githubusercontent.com/BerriAI/litellm/a445d8a4b491a189bc01cc62ccbbf9be70903769/model_prices_and_context_window.json
@@ -6396,6 +6451,7 @@ qwen4-35b-a3b,alibaba,models_dev,cortecs,qwen4-35b-a3b,false,2026-12-22,2026-12-
 qwen4-35b-a3b,alibaba,models_dev,cortecs,qwen4-35b-a3b,false,2026-12-24,2026-12-25,0.056,0.055,0.333,0.333,0.003,0.003,https://models.dev/api.json
 qwen4-35b-a3b,alibaba,models_dev,trustedrouter,qwen/qwen4-35b-a3b,false,2026-12-24,2026-12-25,0.03798,0.03165,0.2321,0.1899,0.01,0.01,https://models.dev/api.json
 qwen4-35b-a3b,alibaba,models_dev,keln,qwen/qwen4-35b-a3b,false,2026-12-26,2026-12-27,0.06,0.06,0.36,0.36,0.0036,0.0035,https://models.dev/api.json
+qwen4-35b-a3b,alibaba,models_dev,cortecs,qwen4-35b-a3b,false,2026-12-28,2026-12-29,0.055,0.056,0.333,0.333,0.003,0.003,https://models.dev/api.json
 qwen4-max,alibaba,models_dev,kilo,qwen/qwen4-max,false,2026-11-16,2026-11-17,1.5,1.425,4.5,4.275,0.075,0.07125,https://models.dev/api.json
 qwen4-max,alibaba,models_dev,openrouter,qwen/qwen4-max,false,2026-11-16,2026-11-17,1.5,1.425,4.5,4.275,0.075,0.07125,https://models.dev/api.json
 qwen4-max,alibaba,litellm,dashscope,dashscope/qwen4-max,false,2026-11-17,2026-11-18,1.5,1.5,4.5,4.5,,0.075,https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json
@@ -6539,6 +6595,7 @@ tencent-hy4,tencent,openrouter,openrouter,tencent/hy4,false,2026-12-10,2026-12-1
 tencent-hy4,tencent,models_dev,kilo,tencent/hy4,false,2026-12-16,2026-12-21,0.834,0.417,2.501,1.2505,0.042,0.021,https://models.dev/api.json
 tencent-hy4,tencent,models_dev,kilo,tencent/hy4,false,2026-12-22,2026-12-23,0.417,0.834,1.2505,2.501,0.021,0.042,https://models.dev/api.json
 tencent-hy4,tencent,models_dev,vercel,tencent/hy4,false,2026-12-22,2026-12-23,0.417,0.834,1.2505,2.501,0.021,0.042,https://models.dev/api.json
+tencent-hy4,tencent,models_dev,venice,hy4,false,2026-12-28,2026-12-29,1.0425,0.834,3.12625,2.501,0.0525,0.042,https://models.dev/api.json
 trinity-large-thinking,arcee,models_dev,vercel,arcee-ai/trinity-large-thinking,false,2026-10-05,2026-10-06,0.25,0.25,0.9,0.8,,,https://models.dev/api.json
 trinity-large-thinking,arcee,models_dev,vercel,arcee-ai/trinity-large-thinking,false,2026-10-21,2026-10-22,0.25,0.25,0.8,0.8,,0.06,https://models.dev/api.json
 ui-tars-1-5-7b,bytedance,litellm_git,openrouter,openrouter/bytedance/ui-tars-1.5-7b,false,2025-07-26,2025-07-27,100000,0.1,200000,0.2,,,https://raw.githubusercontent.com/BerriAI/litellm/e8a374fc47b922abd999affc49061c1a40c0c2ec/model_prices_and_context_window.json

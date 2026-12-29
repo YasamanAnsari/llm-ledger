@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2267; events: 3492
-- Models: curated 73, corroborated 761, single-source 1433
-- Event confidence: verified 1334, inferred 2152, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 527 of 1996
+- Models: 2268; events: 3493
+- Models: curated 73, corroborated 761, single-source 1434
+- Event confidence: verified 1334, inferred 2153, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 528 of 1997
 
 ## By organization
 
@@ -31,7 +31,7 @@ as settled.
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
 | Shanghai AI Lab | 58 | 58 | 0 | 13 | 45 | 22% |
-| NVIDIA | 53 | 75 | 0 | 16 | 37 | 23% |
+| NVIDIA | 54 | 76 | 0 | 16 | 38 | 22% |
 | IBM | 52 | 57 | 0 | 4 | 48 | 7% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | Tencent | 49 | 63 | 1 | 18 | 30 | 40% |
@@ -102,7 +102,7 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1978 | 461 | 1516 | 1 |
+| weights_released | 1979 | 461 | 1517 | 1 |
 | retired | 397 | 236 | 161 | 0 |
 | platform_availability | 396 | 386 | 8 | 2 |
 | announced | 285 | 61 | 223 | 1 |
@@ -123,9 +123,9 @@ as settled.
 - Events it wrote: 77 (verified 17, single-source inferred 60)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 13
 
-Declined in the 7 days to 2026-12-28, by reason:
+Declined in the 7 days to 2026-12-29, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 11 |
+| no_dated_event | 9 |
 | community_lead | 7 |

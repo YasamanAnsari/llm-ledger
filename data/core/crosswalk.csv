@@ -2530,6 +2530,8 @@ kimi-k3-1-pro,models_dev,302ai/kimi-k3.1-pro
 kimi-k3-1-pro,models_dev,cline-pass/cline-pass/kimi-k3.1-pro
 kimi-k3-1-pro,models_dev,edenai/moonshot/kimi-k3.1-pro
 kimi-k3-1-pro,openrouter,moonshotai/kimi-k3.1-pro
+kimi-k3-2-flash,epoch,Kimi K3.2 Flash
+kimi-k3-2-flash,models_dev,abacus/kimi-k3.2-flash
 kimi-k3-2-flash,models_dev,kilo/moonshotai/kimi-k3.2-flash
 kimi-k3-2-flash,openrouter,moonshotai/kimi-k3.2-flash
 kimi-linear-48b-a3b-base,huggingface,moonshotai/Kimi-Linear-48B-A3B-Base
@@ -3784,6 +3786,7 @@ nvidia-nemotron-3-super-120b-a12b,huggingface,nvidia/NVIDIA-Nemotron-3-Super-120
 nvidia-nemotron-3-super-120b-a12b,huggingface,nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8
 nvidia-nemotron-3-ultra-550b-a55b,huggingface,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
 nvidia-nemotron-labs-dory1-0-4b,huggingface,nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16
+nvidia-nemotron-labs-dory2-0-4b,huggingface,nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
 nvidia-nemotron-nano-12b-v2,epoch,NVIDIA-Nemotron-Nano-12B-v2
 nvidia-nemotron-nano-12b-v2,models_dev,amazon-bedrock/nvidia.nemotron-nano-12b-v2
 nvidia-nemotron-nano-12b-v2-vl,huggingface,nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16
@@ -4645,6 +4648,7 @@ qwen3-vl-8b-instruct,openrouter,qwen/qwen3-vl-8b-instruct
 qwen3-vl-8b-thinking,models_dev,kilo/qwen/qwen3-vl-8b-thinking
 qwen3-vl-8b-thinking,openrouter,qwen/qwen3-vl-8b-thinking
 qwen4-35b-a3b,epoch,Qwen4-35B-A3B
+qwen4-35b-a3b,models_dev,aihubmix/qwen4-35b-a3b
 qwen4-35b-a3b,models_dev,aixy/alibaba/qwen4-35b-a3b
 qwen4-35b-a3b,models_dev,alibaba/qwen4-35b-a3b
 qwen4-35b-a3b,models_dev,kilo/qwen/qwen4-35b-a3b
@@ -5097,6 +5101,7 @@ step-3-7-flash,huggingface,stepfun-ai/Step-3.7-Flash-FP8
 step-3-7-flash,models_dev,aihubmix/step-3.7-flash
 step-3-7-flash,models_dev,nvidia/stepfun-ai/step-3.7-flash
 step-3-7-flash,openrouter,stepfun/step-3.7-flash
+step-5,models_dev,aihubmix/step-5
 step-5,models_dev,alibaba-cn/stepfun/step-5
 step-5,models_dev,opencode-go/step-5
 step-5,openrouter,stepfun/step-5

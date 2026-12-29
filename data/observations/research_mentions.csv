@@ -3811,6 +3811,7 @@ gpt-3-5,GPT-3,2403.16204,v1,2024-03-24,GPT-3.5,model,abstract
 gpt-3-5,GPT-3,2403.16432,v3,2024-04-09,GPT-3.5,model,abstract
 gpt-3-5,GPT-3,2403.16792,v3,2024-06-11,GPT-3.5,model,abstract
 gpt-4,GPT-4,2403.16843,v5,2025-10-15,GPT-4,model,abstract
+gpt-4,GPT-4,2403.16843,v6,2026-12-28,GPT-4,model,abstract
 claude-3-5-haiku,Claude 3.5,2403.16851,v3,2025-09-25,Claude 3.5 Haiku,model,abstract
 gemini-2-0-flash-lite,Gemini 2.0,2403.16851,v3,2025-09-25,Gemini 2.0 Flash-Lite,model,abstract
 gpt-4o-mini,GPT-4o,2403.16851,v3,2025-09-25,GPT-4o mini,model,abstract
@@ -7735,6 +7736,9 @@ gpt-4,GPT-4,2410.12867,v1,2024-10-13,GPT-4,model,abstract
 ,Qwen2,2410.12869,v5,2026-01-01,Qwen2,family,abstract
 llama-3-8b-instruct,Llama 3,2410.12869,v5,2026-01-01,Llama3-8B,model,abstract
 mistral-7b,Mistral 7B,2410.12869,v5,2026-01-01,Mistral-7B,model,abstract
+,Qwen2,2410.12869,v6,2026-12-26,Qwen2,family,abstract
+llama-3-8b-instruct,Llama 3,2410.12869,v6,2026-12-26,Llama3-8B,model,abstract
+mistral-7b,Mistral 7B,2410.12869,v6,2026-12-26,Mistral-7B,model,abstract
 gpt-4,GPT-4,2410.12886,v1,2024-10-16,GPT-4,model,abstract
 gpt-4,GPT-4,2410.12893,v3,2025-03-25,GPT-4,model,abstract
 llama-2-70b,Llama 2,2410.12893,v3,2025-03-25,Llama2-70b,model,abstract
@@ -12134,6 +12138,8 @@ claude-3-5-sonnet,Claude 3.5,2504.06666,v1,2025-04-09,Claude-3.5-Sonnet,model,ab
 gpt-4o,GPT-4o,2504.06666,v1,2025-04-09,GPT-4o,model,abstract
 deepseek-r1,DeepSeek-R1,2504.06792,v2,2025-05-28,DeepSeek-R1,model,abstract
 deepseek-v3,DeepSeek-V3,2504.06792,v2,2025-05-28,DeepSeek-V3-0324,model,abstract
+deepseek-r1,DeepSeek-R1,2504.06792,v3,2026-12-28,DeepSeek-R1,model,abstract
+deepseek-v3,DeepSeek-V3,2504.06792,v3,2026-12-28,DeepSeek-V3-0324,model,abstract
 ,Phi-3.5,2504.06835,v1,2025-04-09,Phi-3.5,family,abstract
 ,Llama-2,2504.07022,v1,2025-04-09,LLaMA 2,family,abstract
 gpt-4o,GPT-4o,2504.07046,v1,2025-04-09,GPT-4o,model,abstract
@@ -13668,6 +13674,9 @@ deepseek-r1,DeepSeek-R1,2505.18536,v1,2025-05-24,DeepSeek-R1,model,abstract
 openai-o1,o1,2505.18536,v1,2025-05-24,OpenAI-o1,model,abstract
 gpt-4o,GPT-4o,2505.18556,v2,2025-08-25,GPT-4o,model,abstract
 gpt-4o,GPT-4o,2505.18596,v4,2025-08-26,GPT-4o,model,abstract
+claude-3-5-sonnet,Claude 3.5,2505.18673,v2,2026-12-28,Claude-3.5-Sonnet,model,abstract
+gpt-4o,GPT-4o,2505.18673,v2,2026-12-28,GPT-4o,model,abstract
+gpt-4o-mini,GPT-4o,2505.18673,v2,2026-12-28,GPT-4o-mini,model,abstract
 ,Llama-3.2,2505.18694,v1,2025-05-24,llama3.2,family,abstract
 ,gemma-2,2505.18694,v1,2025-05-24,gemma2,family,abstract
 mistral-7b,Mistral 7B,2505.18694,v1,2025-05-24,mistral-7B,model,abstract
@@ -15079,6 +15088,7 @@ deepseek-r1,DeepSeek-R1,2506.20471,v1,2025-06-25,DeepSeek R1,model,abstract
 gpt-4-turbo,GPT-4,2506.20471,v1,2025-06-25,GPT-4 Turbo,model,abstract
 ,Llama-2,2506.20480,v1,2025-06-25,Llama2,family,abstract
 qwen2-5-coder-7b-instruct,Qwen2.5,2506.20495,v5,2025-11-23,Qwen2.5-Coder-7B,model,abstract
+qwen2-5-coder-7b-instruct,Qwen2.5,2506.20495,v6,2026-12-28,Qwen2.5-Coder-7B,model,abstract
 gpt-4o,GPT-4o,2506.20737,v1,2025-06-25,GPT-4o,model,abstract
 gpt-4o,GPT-4o,2506.20832,v1,2025-06-25,GPT-4o,model,abstract
 ,Llama-3.1,2506.21031,v1,2025-06-26,LLAMA 3.1,family,abstract
@@ -15975,6 +15985,10 @@ gpt-4o-mini,GPT-4o,2507.22445,v1,2025-07-30,gpt-4o-mini,model,abstract
 llama-3-3-70b-instruct,Llama 3.3,2507.22448,v1,2025-07-30,Llama3.3-70B,model,abstract
 qwen2-5-72b-instruct,Qwen2.5,2507.22448,v1,2025-07-30,Qwen2.5-72B,model,abstract
 qwen3-32b,Qwen3,2507.22448,v1,2025-07-30,Qwen3-32B,model,abstract
+,Falcon-H1,2507.22448,v2,2026-12-28,Falcon-H1,family,abstract
+llama-3-3-70b-instruct,Llama 3.3,2507.22448,v2,2026-12-28,Llama3.3-70B,model,abstract
+qwen2-5-72b-instruct,Qwen2.5,2507.22448,v2,2026-12-28,Qwen2.5-72B,model,abstract
+qwen3-32b,Qwen3,2507.22448,v2,2026-12-28,Qwen3-32B,model,abstract
 mistral-7b,Mistral 7B,2507.22565,v1,2025-07-30,Mistral-7B,model,abstract
 ,Llama-3.1,2507.22608,v3,2025-11-03,Llama-3.1,family,abstract
 aya-expanse-8b,aya-expanse,2507.22608,v3,2025-11-03,Aya-Expanse-8B,model,abstract
@@ -17777,6 +17791,7 @@ gpt-4o,GPT-4o,2509.22338,v2,2025-11-30,GPT-4o,model,abstract
 gpt-4o,GPT-4o,2509.22377,v1,2025-09-26,GPT-4o,model,abstract
 gpt-4,GPT-4,2509.22383,v1,2025-09-26,GPT-4,model,abstract
 ,Qwen2,2509.22415,v5,2026-08-15,Qwen2,family,abstract
+gpt-6-luna,GPT-6 Luna,2509.22437,v2,2026-12-26,GPT-6 Luna,model,abstract
 ,Gemma 3,2509.22447,v1,2025-09-26,Gemma-3,family,abstract
 ,Qwen2.5-Omni,2509.22461,v3,2026-01-06,Qwen2.5-Omni,family,abstract
 gpt-4o,GPT-4o,2509.22461,v3,2026-01-06,GPT-4o,model,abstract
@@ -18151,6 +18166,8 @@ gpt-4-1-mini,GPT-4.1,2510.02391,v1,2025-09-30,GPT-4.1-mini,model,abstract
 gpt-4o,GPT-4o,2510.02410,v3,2026-02-14,GPT-4o,model,abstract
 deepseek-r1,DeepSeek-R1,2510.02418,v2,2025-10-07,DeepSeek-R1,model,abstract
 o4-mini,o4,2510.02418,v2,2025-10-07,o4-mini,model,abstract
+deepseek-r1,DeepSeek-R1,2510.02418,v3,2026-12-24,DeepSeek-R1,model,abstract
+o4-mini,o4,2510.02418,v3,2026-12-24,o4-mini,model,abstract
 gemini-3-pro,Gemini 3,2510.02453,v3,2026-05-15,Gemini 3 Pro,model,abstract
 gpt-5,GPT-5,2510.02453,v3,2026-05-15,GPT-5,model,abstract
 gpt-5-2,GPT-5,2510.02453,v3,2026-05-15,GPT-5.2,model,abstract
@@ -18550,6 +18567,8 @@ gpt-5,GPT-5,2510.11300,v2,2026-02-05,GPT-5,model,abstract
 gpt-4,GPT-4,2510.11302,v2,2025-10-20,GPT-4,model,abstract
 ,Llama-3.1,2510.11358,v4,2026-08-27,Llama 3.1,family,abstract
 qwen3-8b,Qwen3,2510.11358,v4,2026-08-27,Qwen3-8B,model,abstract
+,Llama-3.1,2510.11358,v5,2026-12-25,Llama 3.1,family,abstract
+qwen3-8b,Qwen3,2510.11358,v5,2026-12-25,Qwen3-8B,model,abstract
 ,Llama 3,2510.11372,v1,2025-10-13,Llama3,family,abstract
 gemma-3-27b-it,Gemma 3,2510.11390,v2,2026-02-21,Gemma3-27B,model,abstract
 llama-3-3-70b-instruct,Llama 3.3,2510.11390,v2,2026-02-21,Llama3.3-70B,model,abstract
@@ -19506,6 +19525,7 @@ gpt-4-1,GPT-4.1,2511.04205,v1,2025-11-06,GPT-4.1,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2511.04256,v2,2026-04-10,Qwen2.5-7B,model,abstract
 ,Florence-2,2511.04384,v1,2025-11-06,Florence-2,family,abstract
 gpt-4o-mini,GPT-4o,2511.04393,v2,2026-05-29,GPT-4o mini,model,abstract
+gpt-4o-mini,GPT-4o,2511.04393,v3,2026-12-28,GPT-4o mini,model,abstract
 ,Gemma 3,2511.04432,v1,2025-11-06,Gemma3,family,abstract
 ,Llama-3.1,2511.04432,v1,2025-11-06,Llama3.1,family,abstract
 ,Qwen3,2511.04432,v1,2025-11-06,Qwen3,family,abstract
@@ -20827,6 +20847,9 @@ mixtral-8x7b-instruct,Mixtral,2512.15226,v1,2025-12-17,Mixtral 8x7b,model,abstra
 gemini-2-5-flash,Gemini 2.5,2512.15298,v1,2025-12-17,Gemini 2.5 Flash,model,abstract
 gemini-2-5-pro,Gemini 2.5,2512.15298,v1,2025-12-17,Gemini 2.5 Pro,model,abstract
 gpt-4o,GPT-4o,2512.15298,v1,2025-12-17,GPT-4o,model,abstract
+gemini-2-5-flash,Gemini 2.5,2512.15298,v2,2026-12-28,Gemini 2.5 Flash,model,abstract
+gemini-2-5-pro,Gemini 2.5,2512.15298,v2,2026-12-28,Gemini 2.5 Pro,model,abstract
+gpt-4o,GPT-4o,2512.15298,v2,2026-12-28,GPT-4o,model,abstract
 gemma-3-12b-it,Gemma 3,2512.15312,v1,2025-12-17,Gemma-3-12b-it,model,abstract
 gpt-5-mini,GPT-5,2512.15312,v1,2025-12-17,GPT-5-mini,model,abstract
 o4-mini,o4,2512.15312,v1,2025-12-17,O4-mini,model,abstract
@@ -21391,6 +21414,7 @@ mixtral-8x7b-instruct,Mixtral,2601.03034,v2,2026-01-08,Mixtral-8x7B-Instruct,mod
 gpt-4,GPT-4,2601.03137,v1,2026-01-06,GPT-4,model,abstract
 qwen2-5-14b-instruct,Qwen2.5,2601.03137,v1,2026-01-06,Qwen2.5-14B,model,abstract
 gpt-5-2,GPT-5,2601.03232,v1,2026-01-06,GPT-5.2,model,abstract
+gpt-5-2,GPT-5,2601.03232,v2,2026-12-26,GPT-5.2,model,abstract
 ,Claude 3.5,2601.03265,v1,2025-12-18,Claude 3.5,family,abstract
 ,Gemma 4,2601.03266,v2,2026-04-27,Gemma 4,family,abstract
 ,Qwen3.5,2601.03266,v2,2026-04-27,Qwen3.5,family,abstract
@@ -21748,6 +21772,8 @@ gpt-4-1,GPT-4.1,2601.09635,v3,2026-01-31,GPT-4.1,model,abstract
 gpt-oss-20b,gpt-oss,2601.09635,v3,2026-01-31,gpt-oss-20B,model,abstract
 ,Qwen3,2601.09636,v2,2026-05-13,Qwen3,family,abstract
 gpt-5,GPT-5,2601.09636,v2,2026-05-13,GPT-5,model,abstract
+,Qwen3,2601.09636,v3,2026-12-27,Qwen3,family,abstract
+gpt-5,GPT-5,2601.09636,v3,2026-12-27,GPT-5,model,abstract
 ,Qwen3,2601.09668,v2,2026-01-15,Qwen3,family,abstract
 gemini-2-5-pro,Gemini 2.5,2601.09668,v2,2026-01-15,Gemini 2.5 Pro,model,abstract
 glm-4-6v,glm-4.6v,2601.09668,v2,2026-01-15,GLM-4.6V,model,abstract
@@ -23165,6 +23191,7 @@ gpt-4o,GPT-4o,2602.16444,v3,2026-10-26,GPT-4o,model,abstract
 gemini-2-0-flash,Gemini 2.0,2602.16467,v1,2026-02-18,Gemini 2.0 Flash,model,abstract
 gpt-4,GPT-4,2602.16467,v1,2026-02-18,GPT-4,model,abstract
 llama-3-70b-instruct,Llama 3,2602.16467,v1,2026-02-18,LLaMA 3-70B,model,abstract
+gpt-4o,GPT-4o,2602.16578,v2,2026-12-28,GPT-4o,model,abstract
 gemini-3-flash,Gemini 3,2602.16682,v2,2026-05-28,Gemini 3 Flash,model,abstract
 gemini-3-pro,Gemini 3,2602.16729,v3,2026-04-23,Gemini 3 Pro,model,abstract
 llama-3-8b-instruct,Llama 3,2602.16802,v1,2026-02-18,Llama-3-8B,model,abstract
@@ -23297,6 +23324,8 @@ qwen2-5-7b-instruct,Qwen2.5,2602.20117,v1,2026-02-23,Qwen2.5-7B-Instruct,model,a
 qwen2-5-7b-instruct,Qwen2.5,2602.20130,v1,2026-02-23,Qwen-2.5-7B,model,abstract
 gemma-3-4b-it,Gemma 3,2602.20137,v1,2026-02-23,Gemma 3 4B,model,abstract
 gpt-oss-20b,gpt-oss,2602.20137,v1,2026-02-23,GPT-oss 20B,model,abstract
+gemini-3-flash,Gemini 3,2602.20156,v4,2026-12-26,Gemini 3 Flash,model,abstract
+gpt-5-1-codex-mini,GPT-5.1-Codex,2602.20156,v4,2026-12-26,GPT-5.1-Codex-Mini,model,abstract
 claude-3-5-sonnet,Claude 3.5,2602.20206,v2,2026-03-31,Claude 3.5 Sonnet,model,abstract
 ,Llama 3,2602.20217,v2,2026-06-02,Llama3,family,abstract
 ,Qwen3,2602.20217,v2,2026-06-02,Qwen3,family,abstract
@@ -23630,6 +23659,9 @@ grok-4,Grok 4,2603.03320,v2,2026-08-03,Grok-4,model,abstract
 gemini-2-5-flash,Gemini 2.5,2603.03329,v1,2026-02-10,Gemini-2.5-Flash,model,abstract
 gemini-2-5-pro,Gemini 2.5,2603.03329,v1,2026-02-10,Gemini-2.5-Pro,model,abstract
 gpt-5-2,GPT-5,2603.03329,v1,2026-02-10,GPT-5.2,model,abstract
+,Llama-3.2,2603.03339,v13,2026-12-28,Llama 3.2,family,abstract
+gemma-4-e2b,Gemma 4 E2B,2603.03339,v13,2026-12-28,Gemma 4 E2B,model,abstract
+qwen3-5-4b,Qwen3.5,2603.03339,v13,2026-12-28,Qwen3.5 4B,model,abstract
 gemini-3-1-pro-preview,gemini-3-1,2603.03352,v1,2026-02-26,Gemini 3.1 Pro Preview,model,abstract
 claude-sonnet-4-5,Claude 4,2603.03378,v4,2026-10-16,Claude Sonnet 4.5,model,abstract
 gpt-5-mini,GPT-5,2603.03456,v2,2026-04-24,GPT-5 mini,model,abstract
@@ -24534,6 +24566,7 @@ qwen2-5-7b-instruct,Qwen2.5,2603.22293,v1,2026-03-11,Qwen-2.5 7B Instruct,model,
 gemma-2-9b-it,gemma-2,2603.22295,v1,2026-03-15,Gemma-2-9B,model,abstract
 llama-3-8b-instruct,Llama 3,2603.22295,v1,2026-03-15,Llama-3-8B,model,abstract
 ,Qwen3,2603.22300,v2,2026-03-30,Qwen3,family,abstract
+,Qwen3,2603.22300,v3,2026-12-28,Qwen3,family,abstract
 ,Claude 4.5,2603.22332,v1,2026-03-20,Claude 4.5,family,abstract
 ,Llama 3,2603.22339,v3,2026-03-28,Llama 3,family,abstract
 ,Qwen3.5,2603.22341,v2,2026-08-31,Qwen3.5,family,abstract
@@ -24766,6 +24799,7 @@ qwen3-4b,Qwen3,2603.26859,v1,2026-03-27,Qwen3-4B,model,abstract
 gpt-4-1,GPT-4.1,2603.27006,v1,2026-03-27,GPT-4.1,model,abstract
 deepseek-r1,DeepSeek-R1,2603.27008,v1,2026-03-27,DeepSeek R1,model,abstract
 openai-o1,o1,2603.27008,v1,2026-03-27,OpenAI o1,model,abstract
+,Eagle2,2603.27027,v2,2026-12-26,EAGLE-2,family,abstract
 gemini-2-5-pro,Gemini 2.5,2603.27033,v1,2026-03-27,Gemini-2.5 Pro,model,abstract
 gpt-5,GPT-5,2603.27033,v1,2026-03-27,GPT-5,model,abstract
 ,Llama 3,2603.27057,v1,2026-03-28,Llama3,family,abstract
@@ -24887,6 +24921,7 @@ llama-4-scout,Llama 4,2604.00008,v1,2026-03-09,Llama 4 Scout,model,abstract
 qwen3-32b,Qwen3,2604.00008,v1,2026-03-09,Qwen 3-32B,model,abstract
 gpt-5,GPT-5,2604.00010,v1,2026-03-09,GPT-5,model,abstract
 deepseek-r1,DeepSeek-R1,2604.00012,v1,2026-03-10,DeepSeek-R1,model,abstract
+deepseek-r1,DeepSeek-R1,2604.00012,v2,2026-12-26,DeepSeek-R1,model,abstract
 ,Llama 3.3,2604.00014,v1,2026-03-10,Llama 3.3,family,abstract
 gpt-4o-mini,GPT-4o,2604.00015,v1,2026-03-10,GPT-4o-mini,model,abstract
 qwen3-235b-a22b,Qwen3,2604.00015,v1,2026-03-10,Qwen3-235B-A22B,model,abstract
@@ -25445,6 +25480,7 @@ gemini-3-1-pro,Gemini 3.1,2604.08294,v1,2026-04-09,Gemini 3.1 Pro,model,abstract
 llada2-0-mini,LLaDA2.0,2604.08302,v3,2026-05-15,LLaDA-2.0-mini,model,abstract
 ,Qwen2.5,2604.08322,v2,2026-10-19,Qwen2.5,family,abstract
 ,Qwen2.5,2604.08322,v3,2026-11-07,Qwen2.5,family,abstract
+,Qwen2.5,2604.08322,v4,2026-12-25,Qwen2.5,family,abstract
 qwen3-8b,Qwen3,2604.08326,v1,2026-04-09,Qwen3-8B,model,abstract
 ,Llama-3.2,2604.08335,v2,2026-09-11,Llama-3.2,family,abstract
 ,Phi-3,2604.08335,v2,2026-09-11,Phi-3,family,abstract
@@ -26892,6 +26928,8 @@ gemma-4-e4b-it,Gemma 4 E4B,2605.03351,v1,2026-05-05,Gemma 4-E4B,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2605.03351,v1,2026-05-05,Qwen2.5-VL-7B-Instruct,model,abstract
 ,Gemma 3,2605.03354,v3,2026-09-27,Gemma-3,family,abstract
 ,Qwen3,2605.03354,v3,2026-09-27,Qwen-3,family,abstract
+,Qwen3,2605.03354,v4,2026-12-25,Qwen-3,family,abstract
+,gemma-3,2605.03354,v4,2026-12-25,Gemma-3,family,abstract
 qwen2-5-omni-7b,Qwen2.5-Omni,2605.03361,v3,2026-09-25,Qwen2.5-Omni-7B,model,abstract
 gpt-4o,GPT-4o,2605.03387,v2,2026-10-21,GPT-4o,model,abstract
 gpt-5,GPT-5,2605.03441,v1,2026-05-05,GPT-5,model,abstract
@@ -27492,6 +27530,7 @@ gpt-4,GPT-4,2605.10772,v1,2026-05-11,GPT-4,model,abstract
 claude-sonnet-4-6,Claude 4.6,2605.10779,v1,2026-05-11,Claude Sonnet 4.6,model,abstract
 claude-sonnet-4-6,Claude 4.6,2605.10779,v2,2026-11-04,Claude Sonnet 4.6,model,abstract
 ,Qwen3,2605.10781,v1,2026-05-11,Qwen3,family,abstract
+,Qwen3,2605.10781,v2,2026-12-27,Qwen3,family,abstract
 ,Llama 3,2605.10793,v2,2026-09-30,Llama-3,family,abstract
 ,Llama-2,2605.10793,v2,2026-09-30,Llama-2,family,abstract
 ,Llama 3,2605.10793,v3,2026-12-05,Llama-3,family,abstract
@@ -27742,6 +27781,7 @@ claude-sonnet-4-6,Claude 4.6,2605.14186,v1,2026-05-13,Claude Sonnet-4.6,model,ab
 ,Llama 3,2605.14249,v1,2026-05-14,Llama3,family,abstract
 ,Qwen3,2605.14249,v1,2026-05-14,Qwen3,family,abstract
 deepseek-r1,DeepSeek-R1,2605.14292,v2,2026-05-17,DeepSeek-R1,model,abstract
+deepseek-r1-distill-qwen-7b,DeepSeek-R1-Distill-Qwen,2605.14292,v3,2026-12-26,DeepSeek-R1-Distill Qwen-7B,model,abstract
 ,Llama-3.1,2605.14347,v3,2026-09-17,Llama-3.1,family,abstract
 ,gemma-2,2605.14347,v3,2026-09-17,Gemma-2,family,abstract
 gemma-2-2b-it,Gemma 2,2605.14347,v3,2026-09-17,Gemma-2-2B-it,model,abstract
@@ -27892,6 +27932,7 @@ qwen2-5-7b-instruct,Qwen2.5,2605.16360,v1,2026-05-09,Qwen-2.5-7B,model,abstract
 ,Qwen3,2605.16360,v2,2026-12-24,Qwen-3,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2605.16360,v2,2026-12-24,Qwen-2.5-7B,model,abstract
 ,Qwen3,2605.16371,v1,2026-05-10,Qwen3,family,abstract
+qwen3-vl-8b-instruct,Qwen3,2605.16371,v2,2026-12-28,Qwen3-VL-8B,model,abstract
 gemini-2-5-pro,Gemini 2.5,2605.16385,v3,2026-06-16,Gemini-2.5-pro,model,abstract
 gpt-5,GPT-5,2605.16385,v3,2026-06-16,GPT-5,model,abstract
 gpt-5,GPT-5,2605.16386,v1,2026-05-11,GPT-5,model,abstract
@@ -27934,6 +27975,7 @@ gemini-2-5-pro,Gemini 2.5,2605.17062,v3,2026-08-09,Gemini 2.5 Pro,model,abstract
 gpt-5-4-mini,GPT-5.4,2605.17062,v3,2026-08-09,GPT-5.4-mini,model,abstract
 claude-opus-4-8,Claude 4.8,2605.17064,v2,2026-06-28,Claude Opus 4.8,model,abstract
 gpt-5-5,GPT-5.5,2605.17064,v2,2026-06-28,GPT-5.5,model,abstract
+gpt-4o,GPT-4o,2605.17076,v3,2026-12-25,GPT-4o,model,abstract
 ,Claude 4.6,2605.17079,v1,2026-05-16,Claude-4.6,family,abstract
 gemini-3-1-pro,Gemini 3.1,2605.17079,v1,2026-05-16,Gemini-3.1-Pro,model,abstract
 gpt-5-2,GPT-5,2605.17079,v1,2026-05-16,GPT-5.2,model,abstract
@@ -27949,6 +27991,8 @@ gpt-5-4-mini,GPT-5.4,2605.17106,v2,2026-06-12,GPT-5.4-mini,model,abstract
 qwen3-vl-32b-instruct,Qwen3,2605.17170,v2,2026-11-19,Qwen3-VL-32B,model,abstract
 claude-opus-4-6,Claude 4.6,2605.17172,v1,2026-05-16,Claude Opus 4.6,model,abstract
 qwen3-5-9b,Qwen3.5,2605.17172,v1,2026-05-16,Qwen3.5-9B,model,abstract
+claude-opus-4-6,Claude 4.6,2605.17172,v2,2026-12-25,Claude Opus 4.6,model,abstract
+qwen3-5-9b,Qwen3.5,2605.17172,v2,2026-12-25,Qwen3.5-9B,model,abstract
 gpt-5-2,GPT-5,2605.17187,v1,2026-05-16,GPT-5.2,model,abstract
 llama-3-8b-instruct,Llama 3,2605.17231,v2,2026-08-18,Llama-3-8B,model,abstract
 qwen3-8b,Qwen3,2605.17231,v2,2026-08-18,Qwen3-8B,model,abstract
@@ -28067,6 +28111,8 @@ glm-4-7-flash,GLM 4.7,2605.18643,v2,2026-06-08,GLM-4.7-Flash,model,abstract
 qwen3-30b-a3b,Qwen3,2605.18643,v2,2026-06-08,Qwen3-30B-A3B,model,abstract
 ,Qwen3,2605.18703,v1,2026-05-18,Qwen3,family,abstract
 llama-3-8b-instruct,Llama 3,2605.18721,v3,2026-05-21,Llama-3-8B,model,abstract
+gemma-2-9b-it,Gemma 2,2605.18721,v4,2026-12-26,Gemma-2-9B-it,model,abstract
+llama-3-8b-instruct,Llama 3,2605.18721,v4,2026-12-26,Llama-3-8B,model,abstract
 pythia-160m,pythia,2605.18789,v1,2026-05-07,Pythia-160M,model,abstract
 mixtral-8x7b-instruct,Mixtral,2605.18795,v1,2026-05-11,Mixtral-8x7B,model,abstract
 qwen3-5-4b,Qwen3.5,2605.18799,v1,2026-05-11,Qwen3.5-4B,model,abstract
@@ -28392,6 +28438,7 @@ gpt-5-4,GPT-5.4,2605.23243,v5,2026-06-26,GPT-5.4,model,abstract
 ,Llama-3.1,2605.23244,v1,2026-05-22,Llama-3.1,family,abstract
 gpt-oss-120b,gpt-oss,2605.23384,v1,2026-05-22,GPT-OSS-120B,model,abstract
 qwen3-5-9b,Qwen3.5,2605.23384,v1,2026-05-22,Qwen3.5-9B,model,abstract
+qwen3-4b-base,Qwen3,2605.23454,v3,2026-12-28,Qwen3-4B-Base,model,abstract
 ,Llama-3.2,2605.23464,v1,2026-05-22,Llama-3.2,family,abstract
 qwen2-5-0-5b,Qwen2.5,2605.23464,v1,2026-05-22,Qwen-2.5-0.5B,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2605.23491,v2,2026-05-25,Qwen2.5-7B-Instruct,model,abstract
@@ -29522,6 +29569,8 @@ deepseek-v4-flash,DeepSeek V4,2606.06468,v1,2026-06-04,DeepSeek-V4-Flash,model,a
 gemini-3-flash,Gemini 3,2606.06476,v1,2026-06-04,Gemini-3-Flash,model,abstract
 ,OLMo-2,2606.06586,v2,2026-08-06,OLMo-2,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2606.06586,v2,2026-08-06,Qwen-2.5-7B,model,abstract
+,OLMo-2,2606.06586,v3,2026-12-25,OLMo-2,family,abstract
+qwen2-5-7b-instruct,Qwen2.5,2606.06586,v3,2026-12-25,Qwen-2.5-7B,model,abstract
 ,Llama-3.1,2606.06667,v3,2026-10-01,Llama-3.1,family,abstract
 gpt-4o-mini,GPT-4o,2606.06715,v2,2026-07-14,GPT-4o-mini,model,abstract
 llama-3-3-70b-instruct,Llama 3.3,2606.06715,v2,2026-07-14,Llama-3.3-70b,model,abstract
@@ -29787,6 +29836,7 @@ qwen2-5-vl-7b-instruct,Qwen2.5,2606.10142,v2,2026-10-06,Qwen-2.5-VL-7B,model,abs
 ,Qwen2.5-Omni,2606.10147,v1,2026-06-08,Qwen2.5-Omni,family,abstract
 ,Qwen2.5-Omni,2606.10147,v2,2026-11-02,Qwen2.5-Omni,family,abstract
 ,Qwen2.5-Omni,2606.10147,v3,2026-11-05,Qwen2.5-Omni,family,abstract
+,Qwen2.5-Omni,2606.10147,v4,2026-12-25,Qwen2.5-Omni,family,abstract
 claude-sonnet-4,Claude 4,2606.10154,v1,2026-06-08,Claude Sonnet 4,model,abstract
 gemma-3-12b-it,Gemma 3,2606.10154,v1,2026-06-08,gemma3:12b,model,abstract
 claude-sonnet-4-6,Claude 4.6,2606.10156,v3,2026-07-24,Claude Sonnet 4.6,model,abstract
@@ -29898,6 +29948,8 @@ gpt-4o,GPT-4o,2606.11642,v1,2026-06-10,GPT-4o,model,abstract
 olmo-3-7b-think,Olmo-3,2606.11709,v2,2026-09-14,Olmo-3-7B-Think,model,abstract
 llama-3-1-8b-instruct,Llama 3.1,2606.11712,v1,2026-06-10,Llama-3.1-8B-Instruct,model,abstract
 ,Qwen3,2606.11719,v2,2026-07-29,Qwen3,family,abstract
+,Qwen3,2606.11719,v3,2026-12-28,Qwen3,family,abstract
+qwen3-vl-8b-instruct,Qwen3,2606.11719,v3,2026-12-28,Qwen3-VL-8B,model,abstract
 ,gemma-2,2606.11722,v2,2026-10-19,Gemma 2,family,abstract
 qwen3-5-9b,Qwen3.5,2606.11722,v2,2026-10-19,Qwen 3.5 9B,model,abstract
 ,gemma-2,2606.11722,v3,2026-11-17,Gemma 2,family,abstract
@@ -29969,6 +30021,7 @@ gpt-5-5,GPT-5.5,2606.13108,v1,2026-06-11,GPT-5.5,model,abstract
 ,Qwen2.5,2606.13125,v1,2026-06-11,Qwen-2.5,family,abstract
 ,Llama-3.2,2606.13142,v1,2026-06-11,LLaMA-3.2,family,abstract
 ,Qwen2.5,2606.13142,v1,2026-06-11,Qwen2.5,family,abstract
+qwen3-5-35b-a3b,Qwen3.5,2606.13148,v3,2026-12-25,Qwen3.5-35B-A3B,model,abstract
 ,Qwen3,2606.13168,v1,2026-06-11,Qwen3,family,abstract
 deepseek-v3,DeepSeek-V3,2606.13189,v2,2026-06-23,DeepSeek-V3,model,abstract
 gpt-3-5,GPT-3,2606.13189,v2,2026-06-23,GPT-3.5,model,abstract
@@ -30096,6 +30149,8 @@ qwen3-8b,Qwen3,2606.15576,v1,2026-06-14,Qwen3-8B,model,abstract
 ,Llama 3,2606.15652,v1,2026-06-14,LLaMA3,family,abstract
 ,Qwen3,2606.15652,v1,2026-06-14,Qwen3,family,abstract
 ,Qwen2.5,2606.15678,v2,2026-06-21,Qwen2.5,family,abstract
+,Qwen2.5,2606.15678,v3,2026-12-25,Qwen2.5,family,abstract
+qwen2-5-0-5b,Qwen2.5,2606.15678,v3,2026-12-25,Qwen2.5-0.5B,model,abstract
 ,Gemini 3,2606.15693,v1,2026-04-09,Gemini-3,family,abstract
 qwen3-vl-30b-a3b-instruct,Qwen3,2606.15693,v1,2026-04-09,Qwen3-vl-30b-a3b-Instruct,model,abstract
 ,Llama-3.1,2606.15696,v1,2026-04-10,Llama-3.1,family,abstract
@@ -30893,6 +30948,8 @@ gemini-3-flash,Gemini 3,2606.29472,v1,2026-06-28,Gemini 3 Flash,model,abstract
 qwen3-14b,Qwen3,2606.29495,v2,2026-07-31,Qwen3-14B,model,abstract
 ,Molmo2,2606.29531,v1,2026-06-28,Molmo2,family,abstract
 ,Qwen3,2606.29531,v1,2026-06-28,Qwen3,family,abstract
+,Molmo2,2606.29531,v2,2026-12-28,Molmo2,family,abstract
+,Qwen3,2606.29531,v2,2026-12-28,Qwen3,family,abstract
 claude-opus-4-7,Claude 4.7,2606.29537,v2,2026-07-13,Claude Opus 4.7,model,abstract
 claude-opus-4-8,Claude 4.8,2606.29537,v2,2026-07-13,Claude Opus 4.8,model,abstract
 gpt-5-5,GPT-5.5,2606.29537,v2,2026-07-13,GPT-5.5,model,abstract
@@ -31365,6 +31422,7 @@ glm-4-5-air,GLM-4.5-Air,2607.05378,v2,2026-10-01,GLM-4.5-Air,model,abstract
 glm-4-7-flash,GLM 4.7,2607.05378,v2,2026-10-01,GLM-4.7-Flash,model,abstract
 glm-5-2,GLM-5,2607.05378,v2,2026-10-01,GLM-5.2,model,abstract
 qwen3-1-7b,Qwen3,2607.05394,v2,2026-07-08,Qwen3-1.7B,model,abstract
+qwen3-1-7b,Qwen3,2607.05394,v3,2026-12-27,Qwen3-1.7B,model,abstract
 ,Ministral-3,2607.05398,v1,2026-05-03,Ministral 3,family,abstract
 gemma-3-12b-it,Gemma 3,2607.05398,v1,2026-05-03,Gemma3:12b,model,abstract
 gemma-4-e4b-it,Gemma 4 E4B,2607.05398,v1,2026-05-03,Gemma4:e4b,model,abstract
@@ -32038,6 +32096,8 @@ qwen3-1-7b-base,Qwen3,2607.18293,v1,2026-06-30,Qwen3-1.7B-Base,model,abstract
 ,Llama-Guard-3,2607.18295,v3,2026-12-20,Llama Guard 3,family,abstract
 ,Llama-3.1,2607.18295,v4,2026-12-23,Llama-3.1,family,abstract
 ,Llama-Guard-3,2607.18295,v4,2026-12-23,Llama Guard 3,family,abstract
+,Llama-3.1,2607.18295,v5,2026-12-28,Llama-3.1,family,abstract
+,Llama-Guard-3,2607.18295,v5,2026-12-28,Llama Guard 3,family,abstract
 claude-opus-4-5,Claude 4.5,2607.18316,v1,2026-07-17,Claude Opus 4.5,model,abstract
 ,Qwen3,2607.18413,v1,2026-07-20,Qwen3,family,abstract
 gpt-5-5,GPT-5.5,2607.18438,v1,2026-07-20,GPT-5.5,model,abstract
@@ -32217,6 +32277,8 @@ qwen3-5-35b-a3b,Qwen3.5,2607.20981,v2,2026-12-02,Qwen3.5-35B-A3B,model,abstract
 qwen3-6-flash,qwen3.6,2607.20999,v1,2026-07-23,Qwen3.6-Flash,model,abstract
 ,Gemma 4,2607.21063,v2,2026-11-28,Gemma-4,family,abstract
 qwen3-6-27b,qwen3.6,2607.21063,v2,2026-11-28,Qwen3.6-27B,model,abstract
+,Gemma 4,2607.21063,v3,2026-12-25,Gemma-4,family,abstract
+qwen3-6-27b,qwen3.6,2607.21063,v3,2026-12-25,Qwen3.6-27B,model,abstract
 gemini-3-pro,Gemini 3,2607.21065,v1,2026-07-23,Gemini-3-Pro,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2607.21065,v1,2026-07-23,Qwen2.5-VL-7B,model,abstract
 qwen2-5-coder-7b-instruct,Qwen2.5,2607.21069,v1,2026-07-23,Qwen2.5-Coder-7B,model,abstract
@@ -32422,6 +32484,8 @@ claude-opus-4-8,Claude 4.8,2607.24573,v2,2026-12-14,Claude Opus 4.8,model,abstra
 gpt-5-5,GPT-5.5,2607.24573,v2,2026-12-14,GPT-5.5,model,abstract
 deepseek-v3-2,DeepSeek-V3.2,2607.24593,v1,2026-07-27,DeepSeek-V3.2,model,abstract
 glm-5-1,GLM-5.1,2607.24593,v1,2026-07-27,GLM-5.1,model,abstract
+deepseek-v3-2,DeepSeek-V3.2,2607.24593,v2,2026-12-28,DeepSeek-V3.2,model,abstract
+glm-5-1,GLM-5.1,2607.24593,v2,2026-12-28,GLM-5.1,model,abstract
 claude-fable-5,Claude Fable 5,2607.24653,v2,2026-08-07,Claude Fable 5,model,abstract
 gpt-5-6-sol,GPT-5.6 Sol,2607.24653,v2,2026-08-07,GPT-5.6 Sol,model,abstract
 kimi-k2,Kimi K2,2607.24653,v2,2026-08-07,Kimi K2,model,abstract
@@ -32481,6 +32545,7 @@ gpt-4o,GPT-4o,2607.25218,v1,2026-07-28,GPT-4o,model,abstract
 ,Llama-3.2,2607.25227,v2,2026-10-19,Llama-3.2,family,abstract
 mistral-7b,Mistral 7B,2607.25227,v2,2026-10-19,Mistral-7B,model,abstract
 qwen2-5-14b-instruct,Qwen2.5,2607.25227,v2,2026-10-19,Qwen2.5-14B,model,abstract
+,Qwen3.5,2607.25236,v3,2026-12-25,Qwen3.5,family,abstract
 qwen3-5-plus,Qwen3.5,2607.25294,v1,2026-07-28,Qwen3.5-Plus,model,abstract
 gemma-2-27b-it,Gemma 2,2607.25375,v1,2026-07-28,Gemma 2 27B,model,abstract
 qwen3-5-0-8b,Qwen3.5,2607.25487,v1,2026-07-28,Qwen3.5-0.8B,model,abstract
@@ -32816,6 +32881,7 @@ sarvam-1,sarvam-1,2608.01153,v1,2026-08-02,Sarvam-1,model,abstract
 ,Qwen3,2608.01238,v1,2026-08-02,Qwen3,family,abstract
 qwen3-4b,Qwen3,2608.01247,v1,2026-08-02,Qwen3-4B,model,abstract
 qwen3-30b-a3b-thinking-2507,Qwen3,2608.01324,v3,2026-08-19,Qwen3-30B-A3B-Thinking-2507,model,abstract
+gpt-5-mini,GPT-5,2608.01361,v2,2026-12-25,GPT-5-mini,model,abstract
 qwen3-5-9b,Qwen3.5,2608.01377,v1,2026-08-02,Qwen3.5-9B,model,abstract
 ,Qwen2.5,2608.01522,v1,2026-08-02,Qwen2.5,family,abstract
 qwen2-5-3b-instruct,Qwen2.5,2608.01597,v1,2026-08-03,Qwen2.5-3B-Instruct,model,abstract
@@ -33006,6 +33072,7 @@ qwq-32b,QwQ,2608.03745,v1,2026-08-04,QwQ-32B,model,abstract
 deepseek-r1,DeepSeek-R1,2608.03745,v2,2026-11-24,DeepSeek-R1,model,abstract
 qwq-32b,QwQ,2608.03745,v2,2026-11-24,QwQ-32B,model,abstract
 qwen2-5-omni-7b,Qwen2.5-Omni,2608.03812,v1,2026-08-04,Qwen2.5-Omni-7B,model,abstract
+qwen2-5-omni-7b,Qwen2.5-Omni,2608.03812,v2,2026-12-27,Qwen2.5-Omni-7B,model,abstract
 ,Llama 3,2608.03842,v1,2026-08-04,Llama-3,family,abstract
 ,Phi-3.5,2608.03842,v1,2026-08-04,Phi-3.5,family,abstract
 ,Qwen2.5,2608.03842,v1,2026-08-04,Qwen2.5,family,abstract
@@ -33323,6 +33390,7 @@ qwen3-8b,Qwen3,2608.08514,v1,2026-08-09,Qwen3-8B,model,abstract
 phi-4,Phi-4,2608.08542,v1,2026-08-09,Phi-4,model,abstract
 ,Qwen3-Omni,2608.08569,v1,2026-08-09,Qwen3-Omni,family,abstract
 qwen3-5-4b,Qwen3.5,2608.08570,v1,2026-08-09,Qwen3.5-4B,model,abstract
+qwen3-5-4b,Qwen3.5,2608.08570,v2,2026-12-25,Qwen3.5-4B,model,abstract
 ,Mistral 3,2608.08634,v1,2026-08-09,Mistral 3,family,abstract
 claude-opus-4-6,Claude 4.6,2608.08634,v1,2026-08-09,Claude Opus 4.6,model,abstract
 deepseek-v3-2,DeepSeek-V3.2,2608.08634,v1,2026-08-09,DeepSeek V3.2,model,abstract
@@ -34085,6 +34153,7 @@ gemini-2-5-flash,Gemini 2.5,2608.20563,v1,2026-08-20,Gemini 2.5 Flash,model,abst
 gemini-3-7-flash,Gemini 3.7,2608.20563,v1,2026-08-20,Gemini 3.7 Flash,model,abstract
 ,Qwen3,2608.20569,v2,2026-12-09,Qwen3,family,abstract
 ,Qwen3,2608.20569,v3,2026-12-14,Qwen3,family,abstract
+,Qwen3,2608.20569,v4,2026-12-25,Qwen3,family,abstract
 grok-4-6,Grok 4.6,2608.20574,v3,2026-09-02,Grok 4.6,model,abstract
 qwen3-0-6b,Qwen3,2608.20574,v3,2026-09-02,Qwen3-0.6B,model,abstract
 claude-haiku-4-5,Claude 4.5,2608.20627,v1,2026-08-20,Claude Haiku 4.5,model,abstract
@@ -34122,6 +34191,7 @@ gpt-5-4-mini,GPT-5.4,2608.21021,v1,2026-08-21,GPT-5.4-Mini,model,abstract
 ,Qwen2,2608.21024,v1,2026-08-21,Qwen2,family,abstract
 qwen3-5-9b,Qwen3.5,2608.21024,v1,2026-08-21,Qwen3.5-9B,model,abstract
 ,Qwen3,2608.21030,v1,2026-08-21,Qwen3,family,abstract
+qwen3-vl-8b-instruct,Qwen3,2608.21030,v2,2026-12-28,Qwen3-VL-8B,model,abstract
 ,Llama-2,2608.21049,v2,2026-12-04,Llama 2,family,abstract
 ,Llama-3.1,2608.21057,v2,2026-09-09,Llama 3.1,family,abstract
 claude-opus-4-7,Claude 4.7,2608.21057,v2,2026-09-09,Claude Opus 4.7,model,abstract
@@ -34399,6 +34469,11 @@ qwen3-vl-8b-instruct,Qwen3,2608.25580,v1,2026-08-26,Qwen3-VL-8B-Instruct,model,a
 deepseek-v4-flash,DeepSeek V4,2608.25593,v2,2026-09-03,DeepSeek-V4-Flash,model,abstract
 glm-5-2,GLM-5,2608.25593,v2,2026-09-03,GLM-5.2,model,abstract
 mimo-v2-5,MiMo-V2.5,2608.25593,v2,2026-09-03,Mimo-V2.5,model,abstract
+,DeepSeek V4,2608.25593,v3,2026-12-26,DeepSeek V4,family,abstract
+,qwen3.6,2608.25593,v3,2026-12-26,Qwen3.6,family,abstract
+deepseek-v4-flash,DeepSeek V4,2608.25593,v3,2026-12-26,DeepSeek-V4-Flash,model,abstract
+glm-5-2,GLM-5,2608.25593,v3,2026-12-26,GLM-5.2,model,abstract
+mimo-v2-5,MiMo-V2.5,2608.25593,v3,2026-12-26,Mimo-V2.5,model,abstract
 ,Qwen3,2608.25605,v1,2026-08-26,Qwen3,family,abstract
 ,Llama-3.1,2608.25622,v1,2026-08-26,Llama-3.1,family,abstract
 glm-4-9b,GLM-4,2608.25622,v1,2026-08-26,GLM-4-9B,model,abstract
@@ -34414,6 +34489,7 @@ deepseek-v4-pro,DeepSeek-V4,2608.25776,v1,2026-08-26,DeepSeek-V4-Pro,model,abstr
 gpt-5,GPT-5,2608.25777,v2,2026-09-25,GPT-5,model,abstract
 qwen3-5-9b,Qwen3.5,2608.25777,v2,2026-09-25,Qwen3.5-9B,model,abstract
 qwen3-8-27b,qwen3.8,2608.25777,v2,2026-09-25,Qwen3.8-27B,model,abstract
+qwen2-5-7b-instruct,Qwen2.5,2608.25826,v3,2026-12-27,Qwen2.5-7B,model,abstract
 qwen3-8b,Qwen3,2608.26019,v2,2026-10-13,Qwen3-8B,model,abstract
 qwen2-5-vl-72b-instruct,Qwen2.5,2608.26091,v1,2026-08-26,Qwen2.5-VL-72B,model,abstract
 qwen2-5-vl-72b-instruct,Qwen2.5,2608.26091,v2,2026-12-16,Qwen2.5-VL-72B,model,abstract
@@ -34647,6 +34723,7 @@ gpt-5-5,GPT-5.5,2608.29804,v1,2026-08-30,GPT-5.5,model,abstract
 qwen3-7-plus,Qwen3.7,2608.29804,v1,2026-08-30,Qwen3.7-plus,model,abstract
 gpt-5,GPT-5,2608.29887,v1,2026-08-30,GPT-5,model,abstract
 qwen3-vl-8b-instruct,Qwen3,2608.29924,v1,2026-08-30,Qwen3-VL-8B-Instruct,model,abstract
+qwen3-vl-8b-instruct,Qwen3,2608.29924,v2,2026-12-25,Qwen3-VL-8B-Instruct,model,abstract
 ,DeepSeek-V4,2608.29930,v1,2026-08-30,DeepSeek V4,family,abstract
 ,qwen3.8,2608.29930,v1,2026-08-30,Qwen 3.8,family,abstract
 ,Qwen3,2608.29937,v1,2026-08-30,Qwen3,family,abstract
@@ -34961,6 +35038,9 @@ gpt-5-6-sol,GPT-5.6 Sol,2609.02707,v2,2026-12-04,GPT-5.6 sol,model,abstract
 ,Llama-3.1,2609.02734,v1,2026-09-02,Llama-3.1,family,abstract
 ,Llama-3.2,2609.02734,v1,2026-09-02,Llama-3.2,family,abstract
 qwen3-32b,Qwen3,2609.02734,v1,2026-09-02,Qwen3-32B,model,abstract
+,Llama-3.1,2609.02734,v2,2026-12-26,Llama-3.1,family,abstract
+,Llama-3.2,2609.02734,v2,2026-12-26,Llama-3.2,family,abstract
+qwen3-32b,Qwen3,2609.02734,v2,2026-12-26,Qwen3-32B,model,abstract
 ,Qwen3,2609.02735,v1,2026-09-02,Qwen3,family,abstract
 ,Gemma 4,2609.02737,v2,2026-10-14,Gemma-4,family,abstract
 qwen3-6-27b,qwen3.6,2609.02737,v2,2026-10-14,Qwen-3.6-27B,model,abstract
@@ -35004,6 +35084,8 @@ qwen3-5-9b,Qwen3.5,2609.03254,v1,2026-09-03,qwen3.5-9b,model,abstract
 ,Qwen2.5,2609.03322,v2,2026-10-05,Qwen2.5,family,abstract
 qwen3-4b,Qwen3,2609.03342,v1,2026-09-03,Qwen3-4B,model,abstract
 qwen3-8b,Qwen3,2609.03342,v1,2026-09-03,Qwen3-8B,model,abstract
+qwen3-4b,Qwen3,2609.03342,v2,2026-12-25,Qwen3-4B,model,abstract
+qwen3-8b,Qwen3,2609.03342,v2,2026-12-25,Qwen3-8B,model,abstract
 gemma-4-e4b-it,Gemma 4 E4B,2609.03350,v1,2026-09-03,Gemma-4-E4B,model,abstract
 gemini-2-5-flash,Gemini 2.5,2609.03410,v1,2026-09-03,Gemini-2.5-flash,model,abstract
 kimi-k2,Kimi K2,2609.03410,v1,2026-09-03,Kimi-K2,model,abstract
@@ -35298,6 +35380,7 @@ gpt-4-1,GPT-4.1,2609.08832,v1,2026-09-08,GPT-4.1,model,abstract
 gpt-5-4,GPT-5.4,2609.08861,v3,2026-10-08,GPT 5.4,model,abstract
 ,Qwen3,2609.08867,v1,2026-09-08,Qwen3,family,abstract
 ,Qwen3,2609.08867,v3,2026-12-21,Qwen3,family,abstract
+,Qwen3,2609.08867,v4,2026-12-28,Qwen3,family,abstract
 ,qwen3.6,2609.08965,v1,2026-09-08,Qwen3.6,family,abstract
 claude-opus-5,Claude 5,2609.09070,v1,2026-09-08,Claude Opus 5,model,abstract
 kimi-k3,Kimi K3,2609.09070,v1,2026-09-08,Kimi K3,model,abstract
@@ -35789,6 +35872,9 @@ qwen2-5-7b-instruct,Qwen2.5,2609.17863,v1,2026-09-15,Qwen2.5-7B-Instruct,model,a
 claude-opus-4-8,Claude 4.8,2609.17865,v1,2026-09-15,Claude Opus 4.8,model,abstract
 claude-sonnet-4-6,Claude 4.6,2609.17865,v1,2026-09-15,Claude Sonnet 4.6,model,abstract
 gpt-5-5,GPT-5.5,2609.17865,v1,2026-09-15,GPT-5.5,model,abstract
+claude-opus-4-8,Claude 4.8,2609.17865,v2,2026-12-28,Claude Opus 4.8,model,abstract
+claude-sonnet-4-6,Claude 4.6,2609.17865,v2,2026-12-28,Claude Sonnet 4.6,model,abstract
+gpt-5-5,GPT-5.5,2609.17865,v2,2026-12-28,GPT-5.5,model,abstract
 deepseek-r1-distill-qwen-1-5b,DeepSeek-R1-Distill-Qwen,2609.17890,v1,2026-09-15,DeepSeek-R1-Distill-Qwen 1.5B,model,abstract
 gpt-4o-mini,GPT-4o,2609.17977,v1,2026-09-16,GPT-4o-mini,model,abstract
 smollm2-135m,SmolLM2,2609.18041,v1,2026-09-16,SmolLM2-135M,model,abstract
@@ -36043,6 +36129,7 @@ gpt-5-6-sol,GPT-5.6 Sol,2609.22272,v1,2026-09-11,GPT-5.6 Sol,model,abstract
 gpt-4-1,GPT-4.1,2609.22285,v1,2026-09-13,GPT-4.1,model,abstract
 claude-opus-4-8,Claude 4.8,2609.22308,v1,2026-09-15,Claude Opus 4.8,model,abstract
 claude-opus-4-8,Claude 4.8,2609.22308,v2,2026-11-16,Claude Opus 4.8,model,abstract
+claude-opus-4-8,Claude 4.8,2609.22308,v3,2026-12-25,Claude Opus 4.8,model,abstract
 ,Qwen3,2609.22327,v1,2026-09-16,Qwen3,family,abstract
 ,Llama-3.1,2609.22359,v1,2026-07-26,Llama-3.1,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2609.22359,v1,2026-07-26,Qwen2.5-7B-Instruct,model,abstract
@@ -36354,6 +36441,7 @@ claude-sonnet-4-5,Claude 4,2609.28479,v1,2026-08-01,Claude Sonnet 4.5,model,abst
 ,Qwen3.5,2609.28554,v1,2026-09-23,Qwen3.5,family,abstract
 ,qwen3.6,2609.28554,v1,2026-09-23,Qwen3.6,family,abstract
 qwen3-vl-8b-instruct,Qwen3,2609.28564,v2,2026-12-22,Qwen3-VL-8B,model,abstract
+qwen3-vl-8b-instruct,Qwen3,2609.28564,v3,2026-12-26,Qwen3-VL-8B,model,abstract
 mistral-small-4,Mistral 4,2609.28585,v1,2026-09-23,Mistral Small 4,model,abstract
 qwen3-5-9b,Qwen3.5,2609.28605,v1,2026-09-23,Qwen3.5-9B,model,abstract
 granite-4-1-3b,granite-4.1,2609.28653,v1,2026-09-23,Granite 4.1 3B,model,abstract
@@ -36554,6 +36642,7 @@ qwen2-5-coder-7b-instruct,Qwen2.5,2609.32228,v1,2026-09-26,Qwen2.5-Coder-7B,mode
 deepseek-v3-1,DeepSeek-V3.1,2609.32235,v1,2026-09-26,DeepSeek-V3.1,model,abstract
 ,Llama-3.1,2609.32259,v2,2026-09-29,Llama-3.1,family,abstract
 ,Ministral-3,2609.32259,v2,2026-09-29,Ministral-3,family,abstract
+qwen2-5-14b-instruct,Qwen2.5,2609.32269,v2,2026-12-26,Qwen2.5-14B-Instruct,model,abstract
 phi-4,Phi-4,2609.32279,v1,2026-09-26,Phi4,model,abstract
 qwen3-5-9b,Qwen3.5,2609.32303,v3,2026-10-22,Qwen3.5-9B,model,abstract
 ,RWKV7,2609.32312,v1,2026-09-26,RWKV-7,family,abstract
@@ -36850,6 +36939,7 @@ qwen2-5-7b-instruct,Qwen2.5,2609.34605,v1,2026-09-28,Qwen2.5-7B,model,abstract
 gpt-5-5,GPT-5.5,2609.34636,v1,2026-09-28,GPT-5.5,model,abstract
 gpt-5-5,GPT-5.5,2609.34636,v2,2026-12-10,GPT-5.5,model,abstract
 qwen3-32b,Qwen3,2609.34680,v3,2026-12-03,Qwen3-32B,model,abstract
+,Llama-3.1,2609.34680,v4,2026-12-27,Llama-3.1,family,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2609.34712,v1,2026-09-28,DeepSeek-V4.1-Flash,model,abstract
 qwen3-5-9b,Qwen3.5,2609.34712,v1,2026-09-28,Qwen3.5-9B,model,abstract
 qwen2-5-0-5b-instruct,Qwen2.5,2609.34754,v2,2026-10-11,Qwen2.5-0.5B-Instruct,model,abstract
@@ -36884,6 +36974,7 @@ qwen3-1-7b,Qwen3,2609.34975,v1,2026-09-28,Qwen3-1.7B,model,abstract
 qwen3-8b,Qwen3,2609.34975,v1,2026-09-28,Qwen3-8B,model,abstract
 llama-3-1-8b-instruct,Llama 3.1,2609.34994,v1,2026-09-28,Llama 3.1 8B Instruct,model,abstract
 qwen2-5-1-5b-instruct,Qwen2.5,2609.35082,v1,2026-09-28,Qwen2.5-1.5B-Instruct,model,abstract
+qwen2-5-1-5b-instruct,Qwen2.5,2609.35082,v2,2026-12-27,Qwen2.5-1.5B-Instruct,model,abstract
 gpt-6-astra,GPT-6 Astra,2609.35143,v1,2026-09-28,GPT-6 Astra,model,abstract
 qwen3-30b-a3b,Qwen3,2609.35158,v1,2026-09-28,Qwen3-30B-A3B,model,abstract
 qwen3-8b,Qwen3,2609.35158,v1,2026-09-28,Qwen3-8B,model,abstract
@@ -37010,6 +37101,7 @@ gemma-3-4b-it,Gemma 3,2609.36388,v1,2026-09-28,Gemma-3-4B,model,abstract
 qwen3-8b,Qwen3,2609.36388,v1,2026-09-28,Qwen3-8B,model,abstract
 qwen3-5-4b,Qwen3.5,2609.36393,v1,2026-09-28,Qwen3.5-4B,model,abstract
 qwen3-5-4b,Qwen3.5,2609.36393,v2,2026-12-09,Qwen3.5-4B,model,abstract
+qwen3-5-4b,Qwen3.5,2609.36393,v3,2026-12-26,Qwen3.5-4B,model,abstract
 qwen2-5-14b-instruct,Qwen2.5,2609.36437,v1,2026-09-29,Qwen2.5-14B,model,abstract
 qwen3-30b-a3b,Qwen3,2609.36437,v1,2026-09-29,Qwen3-30B-A3B,model,abstract
 gemini-3-flash,Gemini 3,2609.36457,v2,2026-11-11,Gemini 3 Flash,model,abstract
@@ -37568,6 +37660,8 @@ qwen3-0-6b,Qwen3,2610.02076,v3,2026-10-13,Qwen3-0.6B,model,abstract
 qwen3-5-4b,Qwen3.5,2610.02076,v3,2026-10-13,Qwen3.5-4B,model,abstract
 qwen3-1-7b,Qwen3,2610.02179,v1,2026-10-01,Qwen3-1.7B,model,abstract
 smollm3-3b,SmolLM3,2610.02179,v1,2026-10-01,SmolLM3-3B,model,abstract
+qwen3-1-7b,Qwen3,2610.02179,v2,2026-12-27,Qwen3-1.7B,model,abstract
+smollm3-3b,SmolLM3,2610.02179,v2,2026-12-27,SmolLM3-3B,model,abstract
 ouro-2-6b-thinking,Ouro,2610.02185,v1,2026-10-01,Ouro-2.6B-Thinking,model,abstract
 opt-13b,opt,2610.02199,v3,2026-11-30,OPT-13B,model,abstract
 claude-fable-5-1,claude-fable-5-1,2610.02202,v1,2026-10-01,Claude Fable 5.1,model,abstract
@@ -38263,6 +38357,9 @@ qwen3-vl-8b-instruct,Qwen3,2610.13111,v1,2026-10-09,Qwen3-VL-8B-Instruct,model,a
 deepseek-v4-flash,DeepSeek V4,2610.13128,v1,2026-10-09,DeepSeek-V4-Flash,model,abstract
 gpt-4o,GPT-4o,2610.13128,v1,2026-10-09,GPT-4o,model,abstract
 qwen3-6-35b-a3b,qwen3.6,2610.13128,v1,2026-10-09,Qwen3.6-35B-A3B,model,abstract
+deepseek-v4-flash,DeepSeek V4,2610.13128,v2,2026-12-25,DeepSeek-V4-Flash,model,abstract
+gpt-4o,GPT-4o,2610.13128,v2,2026-12-25,GPT-4o,model,abstract
+qwen3-6-35b-a3b,qwen3.6,2610.13128,v2,2026-12-25,Qwen3.6-35B-A3B,model,abstract
 qwen3-5-27b,Qwen3.5,2610.13166,v2,2026-10-20,Qwen3.5-27B,model,abstract
 qwen3-5-27b,Qwen3.5,2610.13166,v3,2026-12-09,Qwen3.5-27B,model,abstract
 qwen3-5-9b,Qwen3.5,2610.13171,v1,2026-10-09,Qwen3.5-9B,model,abstract
@@ -38331,6 +38428,7 @@ qwen3-4b-base,Qwen3,2610.13995,v1,2026-09-26,Qwen3-4B-Base,model,abstract
 ,Qwen2.5,2610.14000,v2,2026-12-19,Qwen2.5,family,abstract
 qwen3-1-7b,Qwen3,2610.14001,v1,2026-09-27,Qwen3-1.7B,model,abstract
 qwen3-1-7b,Qwen3,2610.14001,v2,2026-12-23,Qwen3-1.7B,model,abstract
+qwen3-1-7b,Qwen3,2610.14001,v3,2026-12-26,Qwen3-1.7B,model,abstract
 qwen3-8-flash-next,Qwen3.8-Next,2610.14018,v2,2026-10-16,Qwen3.8-Flash-Next,model,abstract
 ,Llama-3.1,2610.14071,v1,2026-10-07,Llama 3.1,family,abstract
 ,Qwen3,2610.14071,v1,2026-10-07,Qwen3,family,abstract
@@ -38454,6 +38552,7 @@ gpt-6-astra,GPT-6 Astra,2610.15634,v1,2026-10-11,GPT-6 Astra,model,abstract
 kimi-k3,Kimi K3,2610.15634,v1,2026-10-11,Kimi K3,model,abstract
 ,Claude 4.5,2610.15708,v1,2026-10-11,Claude-4.5,family,abstract
 qwen3-5-9b,Qwen3.5,2610.15715,v1,2026-10-11,Qwen3.5-9B,model,abstract
+qwen3-5-9b,Qwen3.5,2610.15715,v2,2026-12-26,Qwen3.5-9B,model,abstract
 claude-sonnet-4-6,Claude 4.6,2610.15722,v1,2026-10-11,Claude Sonnet 4.6,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2610.15728,v1,2026-10-11,Qwen2.5-VL-7B,model,abstract
 ,Qwen2.5,2610.15728,v2,2026-11-16,Qwen2.5,family,abstract
@@ -38713,6 +38812,8 @@ qwen2-5-7b-instruct,Qwen2.5,2610.18727,v5,2026-12-03,Qwen2.5-7B,model,abstract
 ,Sa2VA,2610.18729,v1,2026-10-13,Sa2VA,family,abstract
 mistral-7b,Mistral 7B,2610.18735,v3,2026-10-19,Mistral-7B,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2610.18735,v3,2026-10-19,Qwen2.5-VL-7B-Instruct,model,abstract
+mistral-7b,Mistral 7B,2610.18735,v4,2026-12-27,Mistral-7B,model,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2610.18735,v4,2026-12-27,Qwen2.5-VL-7B-Instruct,model,abstract
 qwen3-1-7b,Qwen3,2610.18738,v1,2026-10-13,Qwen3-1.7B,model,abstract
 qwen3-4b,Qwen3,2610.18738,v1,2026-10-13,Qwen3-4B,model,abstract
 qwen3-1-7b,Qwen3,2610.18738,v2,2026-12-22,Qwen3-1.7B,model,abstract
@@ -38962,6 +39063,9 @@ gpt-6-astra,GPT-6 Astra,2610.21498,v1,2026-10-15,GPT6-Astra,model,abstract
 glm-5-3,GLM-5.3,2610.21500,v1,2026-10-15,GLM-5.3,model,abstract
 gpt-5-6-sol,GPT-5.6 Sol,2610.21502,v1,2026-10-15,GPT-5.6 Sol,model,abstract
 ,Llama-2,2610.21508,v1,2026-10-15,LLaMA2,family,abstract
+claude-sonnet-5,Claude 5,2610.21514,v2,2026-12-26,Claude Sonnet 5,model,abstract
+gpt-5-6-luna,GPT-5.6 Luna,2610.21514,v2,2026-12-26,GPT-5.6 Luna,model,abstract
+gpt-5-6-sol,GPT-5.6 Sol,2610.21514,v2,2026-12-26,GPT-5.6 Sol,model,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2610.21553,v1,2026-10-15,DeepSeek-V4.1-Flash,model,abstract
 qwen3-8-flash-next,Qwen3.8-Next,2610.21553,v1,2026-10-15,Qwen3.8-Flash-Next,model,abstract
 gpt-4o,GPT-4o,2610.21573,v1,2026-10-15,GPT-4o,model,abstract
@@ -39370,6 +39474,8 @@ qwen3-vl-8b-instruct,Qwen3,2610.26503,v1,2026-10-19,Qwen3-VL-8B,model,abstract
 gemma-4-12b-it,Gemma 4,2610.26531,v1,2026-10-19,Gemma 4-12B,model,abstract
 gemini-3-8-flash,Gemini 3.8,2610.26538,v2,2026-10-20,Gemini 3.8 Flash,model,abstract
 gpt-6-luna,gpt-6-luna,2610.26538,v2,2026-10-20,GPT-6 luna,model,abstract
+gemini-3-8-flash,Gemini 3.8,2610.26538,v3,2026-12-28,Gemini 3.8 Flash,model,abstract
+gpt-6-luna,GPT-6 Luna,2610.26538,v3,2026-12-28,GPT-6 luna,model,abstract
 kimi-k2-6,Kimi K2.6,2610.26551,v1,2026-10-19,Kimi K2.6,model,abstract
 kimi-k2-6,Kimi K2.6,2610.26551,v2,2026-10-27,Kimi K2.6,model,abstract
 qwen3-5-9b,Qwen3.5,2610.26554,v1,2026-10-19,Qwen3.5-9B,model,abstract
@@ -39591,6 +39697,7 @@ qwen3-8-flash-next,Qwen3.8-Next,2610.28998,v1,2026-10-20,Qwen3.8-Flash-Next,mode
 glm-5-2,GLM-5,2610.29005,v1,2026-10-21,GLM-5.2,model,abstract
 qwen3-14b,Qwen3,2610.29010,v1,2026-10-21,Qwen3-14B,model,abstract
 gemini-3-1-flash-lite,Gemini 3.1,2610.29023,v1,2026-10-21,gemini-3.1-flash-lite,model,abstract
+gemini-3-1-flash-lite,Gemini 3.1,2610.29023,v2,2026-12-24,gemini-3.1-flash-lite,model,abstract
 qwen3-vl-32b-instruct,Qwen3,2610.29025,v1,2026-10-21,Qwen3-VL-32B,model,abstract
 qwen2-5-32b-instruct,Qwen2.5,2610.29054,v1,2026-10-21,Qwen2.5-32B,model,abstract
 ,granite-3.3,2610.29073,v1,2026-10-21,Granite3.3,family,abstract
@@ -40288,6 +40395,7 @@ claude-opus-5-5,claude-5-5,2610.37611,v3,2026-11-30,Claude Opus 5.5,model,abstra
 ,Llama-3.1,2610.37624,v1,2026-10-27,Llama-3.1,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2610.37624,v1,2026-10-27,Qwen2.5-7B,model,abstract
 gpt-6-astra,GPT-6 Astra,2610.37649,v1,2026-10-27,GPT-6-Astra,model,abstract
+gpt-6-astra,GPT-6 Astra,2610.37649,v2,2026-12-26,GPT-6-Astra,model,abstract
 claude-opus-5,Claude 5,2610.37651,v1,2026-10-27,Claude Opus 5,model,abstract
 gemini-3-1-pro,Gemini 3.1,2610.37651,v1,2026-10-27,Gemini 3.1 Pro,model,abstract
 claude-opus-5,Claude 5,2610.37651,v2,2026-11-24,Claude Opus 5,model,abstract
@@ -40319,6 +40427,7 @@ qwen3-5-4b,Qwen3.5,2610.37732,v1,2026-10-27,Qwen3.5-4B,model,abstract
 ,Qwen3,2610.37741,v1,2026-10-27,Qwen3,family,abstract
 ,Qwen3,2610.37741,v2,2026-12-22,Qwen3,family,abstract
 ,Qwen3.5,2610.37779,v1,2026-10-27,Qwen3.5,family,abstract
+,Qwen3.5,2610.37779,v2,2026-12-27,Qwen3.5,family,abstract
 qwen3-5-9b,Qwen3.5,2610.37786,v1,2026-10-27,Qwen3.5-9B,model,abstract
 ,qwen3.6,2610.37826,v1,2026-10-27,Qwen3.6,family,abstract
 gpt-4o-mini,GPT-4o,2610.37826,v1,2026-10-27,gpt-4o-mini,model,abstract
@@ -40372,6 +40481,7 @@ qwen3-vl-8b-instruct,Qwen3,2610.38318,v3,2026-12-06,Qwen3-VL-8B,model,abstract
 qwen3-4b,Qwen3,2610.38326,v1,2026-10-28,Qwen3-4B,model,abstract
 qwen3-8b,Qwen3,2610.38326,v1,2026-10-28,Qwen3-8B,model,abstract
 gemma-4-12b-it,Gemma 4,2610.38329,v1,2026-10-28,Gemma-4-12B,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2610.38332,v2,2026-12-27,DeepSeek-V4.1-Flash,model,abstract
 ,Qwen3,2610.38336,v1,2026-10-28,Qwen3,family,abstract
 claude-opus-5-5,claude-5-5,2610.38342,v1,2026-10-28,Claude Opus 5.5,model,abstract
 gpt-6-astra,GPT-6 Astra,2610.38342,v1,2026-10-28,GPT-6 Astra,model,abstract
@@ -40410,6 +40520,8 @@ gemini-3-1-pro,Gemini 3.1,2610.38720,v1,2026-10-28,Gemini-3.1-Pro,model,abstract
 ,Llama-3.1,2610.38809,v3,2026-11-23,Llama-3.1,family,abstract
 gemma-4-31b-it,Gemma 4,2610.38833,v1,2026-10-28,gemma-4-31b-it,model,abstract
 gpt-oss-120b,gpt-oss,2610.38833,v1,2026-10-28,gpt-oss-120b,model,abstract
+gemma-4-31b-it,Gemma 4,2610.38833,v2,2026-12-26,gemma-4-31b-it,model,abstract
+gpt-oss-120b,gpt-oss,2610.38833,v2,2026-12-26,gpt-oss-120b,model,abstract
 gpt-5-4,GPT-5.4,2610.38867,v1,2026-10-28,GPT-5.4,model,abstract
 gpt-4o-mini,GPT-4o,2610.38902,v1,2026-10-28,GPT-4o-mini,model,abstract
 gpt-4o-mini,GPT-4o,2610.38902,v2,2026-11-18,GPT-4o-mini,model,abstract
@@ -40522,6 +40634,7 @@ olmo-3-7b-instruct,Olmo-3,2610.41104,v1,2026-10-30,Olmo-3-7B-Instruct,model,abst
 qwen2-5-7b-instruct,Qwen2.5,2610.41104,v1,2026-10-30,Qwen2.5-7B-Instruct,model,abstract
 gpt-4o,GPT-4o,2610.41114,v1,2026-10-30,GPT-4o,model,abstract
 gpt-4o,GPT-4o,2610.41114,v2,2026-11-27,GPT-4o,model,abstract
+gpt-4o,GPT-4o,2610.41114,v3,2026-12-27,GPT-4o,model,abstract
 gpt-5-mini,GPT-5,2610.41124,v1,2026-10-30,GPT-5 mini,model,abstract
 grok-4-fast,Grok 4 Fast,2610.41124,v1,2026-10-30,Grok 4 Fast,model,abstract
 cosmos3-nano,Cosmos3,2610.41130,v1,2026-10-30,Cosmos 3 Nano,model,abstract
@@ -40539,6 +40652,7 @@ minimax-m3,MiniMax-M3,2610.41172,v1,2026-10-30,MiniMax M3,model,abstract
 qwen3-4b,Qwen3,2610.41177,v1,2026-10-30,Qwen3-4B,model,abstract
 qwen3-4b,Qwen3,2610.41177,v2,2026-11-06,Qwen3-4B,model,abstract
 deepseek-v3-2,DeepSeek-V3.2,2610.41225,v1,2026-10-30,DeepSeek-V3.2,model,abstract
+deepseek-v3-2,DeepSeek-V3.2,2610.41225,v2,2026-12-26,DeepSeek-V3.2,model,abstract
 deepseek-v2-lite,DeepSeek-V2,2610.41236,v1,2026-10-30,DeepSeek-V2-Lite,model,abstract
 qwen3-30b-a3b,Qwen3,2610.41236,v1,2026-10-30,Qwen3-30B-A3B,model,abstract
 qwen3-1-7b,Qwen3,2610.41296,v1,2026-10-30,Qwen3-1.7B,model,abstract
@@ -41074,6 +41188,7 @@ qwen3-8-27b,qwen3.8,2611.05954,v1,2026-11-04,Qwen3.8-27B,model,abstract
 ,Gemma 4,2611.05954,v2,2026-12-04,Gemma4,family,abstract
 qwen3-8-27b,qwen3.8,2611.05954,v2,2026-12-04,Qwen3.8-27B,model,abstract
 opt-125m,opt,2611.06022,v2,2026-11-13,OPT-125m,model,abstract
+opt-125m,opt,2611.06022,v3,2026-12-27,OPT-125m,model,abstract
 qwen3-4b,Qwen3,2611.06025,v1,2026-11-04,Qwen3-4B,model,abstract
 qwen3-vl-8b-instruct,Qwen3,2611.06040,v1,2026-11-04,Qwen3-VL-8B-Instruct,model,abstract
 ,Qwen3,2611.06043,v1,2026-11-04,Qwen3,family,abstract
@@ -41222,6 +41337,7 @@ deepseek-v3,DeepSeek-V3,2611.07825,v1,2026-11-05,DeepSeek-V3,model,abstract
 qwen2-5-72b-instruct,Qwen2.5,2611.07825,v1,2026-11-05,Qwen2.5-72B,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2611.07825,v1,2026-11-05,Qwen2.5-7B,model,abstract
 ,Qwen3,2611.07836,v1,2026-11-05,Qwen3,family,abstract
+,Qwen3,2611.07836,v2,2026-12-28,Qwen3,family,abstract
 gpt-6-astra,GPT-6 Astra,2611.07847,v2,2026-11-06,GPT-6 Astra,model,abstract
 claude-opus-5-5,claude-5-5,2611.07854,v1,2026-11-05,Claude Opus 5.5,model,abstract
 gpt-6-sol,gpt-6-sol,2611.07854,v1,2026-11-05,GPT-6 Sol,model,abstract
@@ -41392,6 +41508,7 @@ qwen3-32b,Qwen3,2611.10096,v1,2026-11-06,Qwen3-32B,model,abstract
 qwen2-5-32b-instruct,Qwen2.5,2611.10123,v1,2026-11-06,Qwen2.5-32B,model,abstract
 qwen2-5-32b-instruct,Qwen2.5,2611.10123,v2,2026-11-12,Qwen2.5-32B,model,abstract
 qwen2-5-32b-instruct,Qwen2.5,2611.10123,v3,2026-11-22,Qwen2.5-32B,model,abstract
+qwen2-5-32b-instruct,Qwen2.5,2611.10123,v4,2026-12-25,Qwen2.5-32B,model,abstract
 ,Llama-3.1,2611.10141,v1,2026-11-06,Llama-3.1,family,abstract
 mistral-7b,Mistral 7B,2611.10141,v1,2026-11-06,Mistral-7B,model,abstract
 qwen3-5-27b,Qwen3.5,2611.10145,v1,2026-11-06,Qwen3.5-27B,model,abstract
@@ -41916,6 +42033,9 @@ intern-decision-4b,Intern-Decision,2611.16565,v1,2026-11-12,Intern-Decision-4B,m
 ,Qwen3,2611.16581,v1,2026-11-12,Qwen3,family,abstract
 qwen3-5-4b,Qwen3.5,2611.16581,v1,2026-11-12,Qwen3.5 4B,model,abstract
 qwen3-5-9b,Qwen3.5,2611.16581,v1,2026-11-12,Qwen3.5 9B,model,abstract
+,Qwen3,2611.16581,v2,2026-12-26,Qwen3,family,abstract
+qwen3-5-4b,Qwen3.5,2611.16581,v2,2026-12-26,Qwen3.5 4B,model,abstract
+qwen3-5-9b,Qwen3.5,2611.16581,v2,2026-12-26,Qwen3.5 9B,model,abstract
 ,Llama-3.1,2611.16586,v1,2026-11-12,Llama 3.1,family,abstract
 gpt-4,GPT-4,2611.16586,v1,2026-11-12,GPT-4,model,abstract
 deepseek-v4-pro,DeepSeek-V4,2611.16627,v1,2026-11-12,DeepSeek-V4-Pro,model,abstract
@@ -42190,6 +42310,7 @@ mistral-7b,Mistral 7B,2611.20524,v1,2026-11-16,Mistral-7B,model,abstract
 claude-opus-5-5,claude-5-5,2611.20566,v1,2026-11-16,Claude Opus 5.5,model,abstract
 qwen3-5-0-8b,Qwen3.5,2611.20566,v1,2026-11-16,Qwen3.5-0.8B,model,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2611.20579,v1,2026-11-16,DeepSeek V4.1 Flash,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2611.20579,v2,2026-12-28,DeepSeek V4.1 Flash,model,abstract
 claude-opus-4-6,Claude 4.6,2611.20608,v1,2026-11-16,Claude Opus 4.6,model,abstract
 claude-opus-5-5,claude-5-5,2611.20608,v1,2026-11-16,Claude Opus 5.5,model,abstract
 claude-opus-4-6,Claude 4.6,2611.20608,v2,2026-12-23,Claude Opus 4.6,model,abstract
@@ -42843,6 +42964,7 @@ gemma-3-1b-it,gemma-3,2611.28483,v1,2026-11-21,Gemma-3-1B-it,model,abstract
 qwen2-5-1-5b-instruct,Qwen2.5,2611.28483,v1,2026-11-21,Qwen2.5-1.5B-Instruct,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2611.28483,v1,2026-11-21,Qwen2.5-7B-Instruct,model,abstract
 qwen2-5-1-5b-instruct,Qwen2.5,2611.28483,v2,2026-12-09,Qwen2.5-1.5B-Instruct,model,abstract
+qwen2-5-1-5b-instruct,Qwen2.5,2611.28483,v3,2026-12-26,Qwen2.5-1.5B-Instruct,model,abstract
 ,Qwen3,2611.28525,v1,2026-11-21,Qwen3,family,abstract
 gemini-2-5-flash,Gemini 2.5,2611.28525,v1,2026-11-21,Gemini 2.5 Flash,model,abstract
 gpt-4-1,GPT-4.1,2611.28525,v1,2026-11-21,GPT-4.1,model,abstract
@@ -42957,6 +43079,7 @@ claude-opus-5-5,claude-5-5,2611.29824,v1,2026-11-22,Claude Opus 5.5,model,abstra
 gpt-6-1-sol,GPT-6.1 Sol,2611.29824,v1,2026-11-22,GPT-6.1 Sol,model,abstract
 qwen3-5-4b,Qwen3.5,2611.29843,v1,2026-11-23,Qwen3.5-4B,model,abstract
 qwen3-5-4b,Qwen3.5,2611.29843,v2,2026-12-22,Qwen3.5-4B,model,abstract
+qwen3-5-4b,Qwen3.5,2611.29843,v3,2026-12-25,Qwen3.5-4B,model,abstract
 gemini-3-8-flash,Gemini 3.8,2611.29847,v1,2026-11-23,Gemini 3.8 Flash,model,abstract
 qwen3-5-2b,Qwen3.5,2611.29847,v1,2026-11-23,Qwen3.5-2B,model,abstract
 qwen3-8-27b,qwen3.8,2611.29847,v1,2026-11-23,Qwen3.8-27B,model,abstract
@@ -43308,6 +43431,7 @@ qwen3-4b,Qwen3,2611.33741,v1,2026-11-25,Qwen3-4B,model,abstract
 gpt-oss-20b,gpt-oss,2611.33741,v2,2026-12-05,gpt-oss-20b,model,abstract
 qwen3-30b-a3b,Qwen3,2611.33741,v2,2026-12-05,Qwen3-30B-A3B,model,abstract
 qwen3-4b,Qwen3,2611.33741,v2,2026-12-05,Qwen3-4B,model,abstract
+deepseek-r1-distill-llama-8b,DeepSeek-R1-Distill-Llama,2611.33741,v3,2026-12-28,DeepSeek-R1-Distill-Llama-8B,model,abstract
 gpt-6-astra,GPT-6 Astra,2611.33757,v1,2026-11-25,GPT-6 Astra,model,abstract
 gpt-6-astra,GPT-6 Astra,2611.33757,v2,2026-11-28,GPT-6 Astra,model,abstract
 gpt-6-astra,GPT-6 Astra,2611.33757,v3,2026-12-14,GPT-6 Astra,model,abstract
@@ -43473,6 +43597,10 @@ gpt-6-2-astra,GPT-6.2 Astra,2611.35868,v3,2026-12-09,GPT-6.2 Astra,model,abstrac
 gpt-6-2-sol,GPT-6.2 Sol,2611.35868,v3,2026-12-09,GPT-6.2 Sol,model,abstract
 kimi-k3-1-pro,Kimi K3.1,2611.35868,v3,2026-12-09,Kimi K3.1 Pro,model,abstract
 qwen4-max,Qwen4,2611.35868,v3,2026-12-09,Qwen4-Max,model,abstract
+gpt-6-2-astra,GPT-6.2 Astra,2611.35868,v4,2026-12-28,GPT-6.2 Astra,model,abstract
+gpt-6-2-sol,GPT-6.2 Sol,2611.35868,v4,2026-12-28,GPT-6.2 Sol,model,abstract
+kimi-k3-1-pro,Kimi K3.1,2611.35868,v4,2026-12-28,Kimi K3.1 Pro,model,abstract
+qwen4-max,Qwen4,2611.35868,v4,2026-12-28,Qwen4-Max,model,abstract
 ,Qwen3,2611.35875,v1,2026-11-26,Qwen3,family,abstract
 llama-3-8b-instruct,Llama 3,2611.35882,v1,2026-11-26,Llama-3-8B,model,abstract
 qwen2-5-1-5b-instruct,Qwen2.5,2611.35882,v1,2026-11-26,Qwen2.5-1.5B-Instruct,model,abstract
@@ -43916,6 +44044,7 @@ gpt-6-1-sol,GPT-6.1 Sol,2611.41434,v1,2026-11-30,GPT-6.1-Sol,model,abstract
 gemini-3-1-pro,Gemini 3.1,2611.41440,v1,2026-11-30,Gemini 3.1 Pro,model,abstract
 gemini-4-argon,Gemini 4 Argon,2611.41440,v1,2026-11-30,Gemini 4 Argon,model,abstract
 ,Qwen3,2611.41501,v1,2026-11-30,Qwen3,family,abstract
+,Qwen3,2611.41501,v2,2026-12-28,Qwen3,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2611.41522,v1,2026-11-30,Qwen-2.5-7B-Instruct,model,abstract
 claude-haiku-5-5,anthropic.claude-5-5,2611.41572,v1,2026-11-30,Claude-Haiku-5.5,model,abstract
 deepseek-v4-flash,DeepSeek V4,2611.41572,v1,2026-11-30,DeepSeek-V4-Flash,model,abstract
@@ -44423,6 +44552,8 @@ qwen3-8-27b,qwen3.8,2612.05874,v2,2026-12-09,Qwen3.8-27B,model,abstract
 gpt-6-astra,GPT-6 Astra,2612.05882,v1,2026-12-03,GPT-6 Astra,model,abstract
 gpt-6-astra,GPT-6 Astra,2612.05890,v1,2026-12-03,GPT-6 Astra,model,abstract
 qwen3-5-0-8b,Qwen3.5,2612.05890,v1,2026-12-03,Qwen3.5-0.8B,model,abstract
+gpt-6-astra,GPT-6 Astra,2612.05890,v2,2026-12-24,GPT-6 Astra,model,abstract
+qwen3-5-0-8b,Qwen3.5,2612.05890,v2,2026-12-24,Qwen3.5-0.8B,model,abstract
 claude-opus-5-5,claude-5-5,2612.05953,v1,2026-12-03,Claude Opus 5.5,model,abstract
 gemini-4-carbon,Gemini 4 Carbon,2612.05953,v1,2026-12-03,Gemini 4 Carbon,model,abstract
 gpt-6-1-sol,GPT-6.1 Sol,2612.05953,v1,2026-12-03,GPT-6.1 Sol,model,abstract
@@ -44783,6 +44914,7 @@ qwen3-0-6b,Qwen3,2612.09572,v1,2026-12-06,Qwen3-0.6B,model,abstract
 smollm2-360m,SmolLM2,2612.09572,v1,2026-12-06,SmolLM2-360M,model,abstract
 minimax-m4,MiniMax M4,2612.09588,v1,2026-12-06,MiniMax-M4,model,abstract
 gpt-6-1-sol,GPT-6.1 Sol,2612.09594,v1,2026-12-06,GPT-6.1 Sol,model,abstract
+gpt-6-1-sol,GPT-6.1 Sol,2612.09594,v2,2026-12-26,GPT-6.1 Sol,model,abstract
 gemma-3-12b-it,Gemma 3,2612.09615,v1,2026-12-06,Gemma-3-12B,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.09615,v1,2026-12-06,Qwen2.5-7B,model,abstract
 glm-5-3,GLM-5.3,2612.09625,v1,2026-12-06,GLM-5.3,model,abstract
@@ -44821,6 +44953,7 @@ qwen3-4b,Qwen3,2612.09800,v1,2026-12-06,Qwen3-4B,model,abstract
 ,Gemma 2,2612.09835,v1,2026-12-06,Gemma-2,family,abstract
 ,Llama-3.1,2612.09835,v1,2026-12-06,Llama-3.1,family,abstract
 ,Olmo-3,2612.09840,v1,2026-12-06,OLMo 3,family,abstract
+,Olmo-3,2612.09840,v2,2026-12-26,OLMo 3,family,abstract
 mistral-7b-instruct-v0-3,Mistral-v0.3,2612.09855,v1,2026-12-06,Mistral-7B-Instruct-v0.3,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.09855,v1,2026-12-06,Qwen2.5-7B-Instruct,model,abstract
 mistral-7b-instruct-v0-3,Mistral-v0.3,2612.09855,v2,2026-12-08,Mistral-7B-Instruct-v0.3,model,abstract
@@ -44979,6 +45112,10 @@ qwen3-8b,Qwen3,2612.11620,v1,2026-12-07,Qwen3-8B,model,abstract
 qwen3-0-6b,Qwen3,2612.11620,v2,2026-12-16,Qwen3-0.6B,model,abstract
 qwen3-14b,Qwen3,2612.11620,v2,2026-12-16,Qwen3-14B,model,abstract
 qwen3-8b,Qwen3,2612.11620,v2,2026-12-16,Qwen3-8B,model,abstract
+,Llama-3.1,2612.11620,v3,2026-12-27,Llama-3.1,family,abstract
+,Llama-3.2,2612.11620,v3,2026-12-27,Llama-3.2,family,abstract
+qwen3-0-6b,Qwen3,2612.11620,v3,2026-12-27,Qwen3-0.6B,model,abstract
+qwen3-8b,Qwen3,2612.11620,v3,2026-12-27,Qwen3-8B,model,abstract
 ,Llama-3.2,2612.11646,v1,2026-12-07,Llama-3.2,family,abstract
 ,Qwen2.5,2612.11646,v1,2026-12-07,Qwen2.5,family,abstract
 claude-sonnet-5-5,Claude 5.5,2612.11688,v1,2026-12-07,Claude Sonnet 5.5,model,abstract
@@ -45102,6 +45239,7 @@ qwen3-1-7b,Qwen3,2612.13306,v1,2026-12-08,Qwen3-1.7B,model,abstract
 ,Kimi K3.1,2612.13308,v1,2026-12-08,Kimi K3.1,family,abstract
 gemini-4-argon,Gemini 4 Argon,2612.13308,v1,2026-12-08,Gemini 4 Argon,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2612.13312,v1,2026-12-08,Qwen2.5-VL-7B,model,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.13312,v2,2026-12-27,Qwen2.5-VL-7B,model,abstract
 ,gemma-3,2612.13325,v1,2026-12-08,Gemma-3,family,abstract
 qwen3-8-27b,qwen3.8,2612.13404,v1,2026-12-08,Qwen3.8-27B,model,abstract
 ,Qwen3,2612.13444,v1,2026-12-08,Qwen3,family,abstract
@@ -45163,6 +45301,7 @@ qwen4-35b-a3b,Qwen4,2612.14209,v1,2026-12-09,Qwen4-35B-A3B,model,abstract
 ,Llama-3.1,2612.14213,v1,2026-12-09,Llama-3.1,family,abstract
 ,Qwen3,2612.14213,v1,2026-12-09,Qwen3,family,abstract
 deepseek-r1,DeepSeek-R1,2612.14213,v1,2026-12-09,DeepSeek R1,model,abstract
+,Qwen4,2612.14224,v3,2026-12-27,Qwen4,family,abstract
 ,Qwen3,2612.14239,v1,2026-12-09,Qwen3,family,abstract
 glm-5-3-flash,z-ai-glm-5-3,2612.14239,v1,2026-12-09,GLM-5.3-Flash,model,abstract
 qwen3-5-0-8b,Qwen3.5,2612.14239,v1,2026-12-09,Qwen3.5-0.8B,model,abstract
@@ -45429,6 +45568,9 @@ qwen3-1-7b,Qwen3,2612.17860,v1,2026-12-11,Qwen3-1.7B,model,abstract
 ,Llama-3.1,2612.17909,v1,2026-12-11,Llama-3.1,family,abstract
 ,Phi-3.5,2612.17909,v1,2026-12-11,Phi-3.5,family,abstract
 ,Qwen2.5,2612.17909,v1,2026-12-11,Qwen2.5,family,abstract
+,Llama-3.1,2612.17909,v2,2026-12-27,Llama-3.1,family,abstract
+,Phi-3.5,2612.17909,v2,2026-12-27,Phi-3.5,family,abstract
+,Qwen2.5,2612.17909,v2,2026-12-27,Qwen2.5,family,abstract
 qwen3-4b,Qwen3,2612.17933,v1,2026-12-11,Qwen3-4B,model,abstract
 qwen3-8b,Qwen3,2612.17933,v1,2026-12-11,Qwen3-8B,model,abstract
 qwen3-4b,Qwen3,2612.17933,v2,2026-12-20,Qwen3-4B,model,abstract
@@ -45542,6 +45684,8 @@ glm-5-3-flash,z-ai-glm-5-3,2612.19213,v2,2026-12-17,GLM-5.3-Flash,model,abstract
 gpt-6-astra,GPT-6 Astra,2612.19213,v2,2026-12-17,GPT-6 Astra,model,abstract
 gpt-6-luna,GPT-6 Luna,2612.19215,v1,2026-12-11,GPT-6 Luna,model,abstract
 qwen3-8-27b,qwen3.8,2612.19215,v1,2026-12-11,Qwen3.8:27B,model,abstract
+gpt-6-luna,GPT-6 Luna,2612.19215,v2,2026-12-24,GPT-6 Luna,model,abstract
+qwen3-8-27b,qwen3.8,2612.19215,v2,2026-12-24,Qwen3.8:27B,model,abstract
 ,Qwen3,2612.19218,v1,2026-12-11,Qwen3,family,abstract
 lfm2-700m,LFM2,2612.19228,v1,2026-12-11,LFM2-700M,model,abstract
 lfm2-700m,LFM2,2612.19228,v2,2026-12-15,LFM2-700M,model,abstract
@@ -45614,6 +45758,8 @@ qwen4-35b-a3b,Qwen4,2612.20085,v1,2026-12-12,qwen4-35b-a3b,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2612.20204,v1,2026-12-12,Qwen2.5-VL-7B,model,abstract
 claude-opus-5-5,claude-5-5,2612.20284,v1,2026-12-12,Claude Opus 5.5,model,abstract
 claude-sonnet-5-5,Claude 5.5,2612.20284,v1,2026-12-12,Claude Sonnet 5.5,model,abstract
+claude-opus-5-5,claude-5-5,2612.20284,v2,2026-12-26,Claude Opus 5.5,model,abstract
+claude-sonnet-5-5,Claude 5.5,2612.20284,v2,2026-12-26,Claude Sonnet 5.5,model,abstract
 muse-glimmer-30b,Muse-Glimmer,2612.20286,v1,2026-12-12,Muse-Glimmer-30B,model,abstract
 qwen3-8b,Qwen3,2612.20295,v1,2026-12-12,Qwen3-8B,model,abstract
 kimi-k3-1-pro,Kimi K3.1,2612.20313,v1,2026-12-12,Kimi-K3.1-Pro,model,abstract
@@ -45637,6 +45783,7 @@ qwen3-5-35b-a3b,Qwen3.5,2612.20436,v1,2026-12-13,Qwen3.5-35B-A3B,model,abstract
 ouro-1-4b,Ouro,2612.20448,v1,2026-12-13,Ouro-1.4B,model,abstract
 qwen3-4b,Qwen3,2612.20448,v1,2026-12-13,Qwen3-4B,model,abstract
 ,Qwen2.5,2612.20453,v1,2026-12-13,Qwen2.5,family,abstract
+,Qwen2.5,2612.20453,v2,2026-12-25,Qwen2.5,family,abstract
 ,gemma-3,2612.20458,v1,2026-12-13,Gemma-3,family,abstract
 qwen2-5-0-5b,Qwen2.5,2612.20458,v1,2026-12-13,Qwen2.5-0.5B,model,abstract
 ,Qwen2.5,2612.20468,v1,2026-12-13,Qwen2.5,family,abstract
@@ -45806,6 +45953,9 @@ smollm2-1-7b,SmolLM2,2612.23087,v2,2026-12-19,SmolLM2-1.7B,model,abstract
 ,Qwen2.5,2612.23087,v3,2026-12-24,Qwen2.5,family,abstract
 qwen2-5-0-5b,Qwen2.5,2612.23087,v3,2026-12-24,Qwen2.5-0.5B,model,abstract
 smollm2-1-7b,SmolLM2,2612.23087,v3,2026-12-24,SmolLM2-1.7B,model,abstract
+,Qwen2.5,2612.23087,v4,2026-12-27,Qwen2.5,family,abstract
+qwen2-5-0-5b,Qwen2.5,2612.23087,v4,2026-12-27,Qwen2.5-0.5B,model,abstract
+smollm2-1-7b,SmolLM2,2612.23087,v4,2026-12-27,SmolLM2-1.7B,model,abstract
 ,Llama-3.1,2612.23123,v1,2026-12-14,Llama-3.1,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.23123,v1,2026-12-14,Qwen2.5-7B,model,abstract
 qwen3-vl-8b-instruct,Qwen3,2612.23209,v1,2026-12-14,Qwen3-VL-8B,model,abstract
@@ -45975,6 +46125,7 @@ claude-opus-4-8,Claude 4.8,2612.25718,v1,2026-12-16,Claude Opus 4.8,model,abstra
 ,Qwen3,2612.25729,v1,2026-12-16,Qwen3,family,abstract
 ,Qwen2.5,2612.25732,v1,2026-12-16,Qwen2.5,family,abstract
 deepseek-v3,DeepSeek-V3,2612.25762,v1,2026-12-16,DeepSeek-V3,model,abstract
+deepseek-v3,DeepSeek-V3,2612.25762,v2,2026-12-26,DeepSeek-V3,model,abstract
 ,Qwen2.5,2612.25768,v1,2026-12-16,Qwen2.5,family,abstract
 gpt-6-astra,GPT-6 Astra,2612.25768,v1,2026-12-16,GPT-6 Astra,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.25777,v1,2026-12-16,Qwen2.5-7B,model,abstract
@@ -46026,6 +46177,9 @@ gpt-6-astra,GPT-6 Astra,2612.26417,v1,2026-12-16,GPT-6-Astra,model,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2612.26417,v2,2026-12-19,DeepSeek-V4.1-Flash-1214,model,abstract
 gpt-6-3-astra,GPT-6.3 Astra,2612.26417,v2,2026-12-19,GPT-6.3-Astra,model,abstract
 gpt-6-astra,GPT-6 Astra,2612.26417,v2,2026-12-19,GPT-6-Astra,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.26417,v3,2026-12-26,DeepSeek-V4.1-Flash-1214,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.26417,v3,2026-12-26,GPT-6.3-Astra,model,abstract
+gpt-6-astra,GPT-6 Astra,2612.26417,v3,2026-12-26,GPT-6-Astra,model,abstract
 claude-sonnet-5-5,Claude 5.5,2612.26491,v1,2026-12-16,Claude Sonnet 5.5,model,abstract
 gemini-3-5-flash,Gemini 3.5,2612.26491,v1,2026-12-16,Gemini 3.5 Flash,model,abstract
 gemini-3-8-flash,Gemini 3.8,2612.26491,v1,2026-12-16,Gemini 3.8 Flash,model,abstract
@@ -46207,6 +46361,7 @@ qwen3-0-6b,Qwen3,2612.28996,v1,2026-10-02,Qwen3-0.6B,model,abstract
 ,Gemma 4,2612.29041,v1,2026-12-17,Gemma 4,family,abstract
 ,Qwen3,2612.29110,v1,2026-12-17,Qwen3,family,abstract
 qwen3-8b,Qwen3,2612.29131,v1,2026-12-17,Qwen3-8B,model,abstract
+qwen3-8b,Qwen3,2612.29131,v2,2026-12-27,Qwen3-8B,model,abstract
 qwen3-8-27b,qwen3.8,2612.29305,v1,2026-12-17,Qwen3.8-27B,model,abstract
 qwen3-8-27b,qwen3.8,2612.29305,v2,2026-12-21,Qwen3.8-27B,model,abstract
 ,Qwen3,2612.29323,v1,2026-12-17,Qwen3,family,abstract
@@ -46295,6 +46450,8 @@ qwen3-8b,Qwen3,2612.30389,v1,2026-12-18,Qwen3-8B,model,abstract
 gpt-6-1-sol,GPT-6.1 Sol,2612.30445,v1,2026-12-18,GPT-6.1 Sol,model,abstract
 ,OLMo-2,2612.30467,v1,2026-12-18,OLMo-2,family,abstract
 llama-3-8b-instruct,Llama 3,2612.30467,v1,2026-12-18,Llama-3-8B,model,abstract
+,OLMo-2,2612.30467,v2,2026-12-27,OLMo-2,family,abstract
+llama-3-8b-instruct,Llama 3,2612.30467,v2,2026-12-27,Llama-3-8B,model,abstract
 qwen3-1-7b,Qwen3,2612.30544,v1,2026-12-18,Qwen3-1.7B,model,abstract
 ,Qwen3.5,2612.30604,v1,2026-12-18,Qwen3.5,family,abstract
 qwen3-8-max,qwen3.8,2612.30616,v1,2026-12-18,Qwen3.8-Max,model,abstract
@@ -46333,6 +46490,7 @@ step3,Step3,2612.30833,v1,2026-12-18,Step 3,model,abstract
 ,Llama-3.1,2612.30841,v1,2026-12-18,Llama-3.1,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.30841,v1,2026-12-18,Qwen2.5-7B,model,abstract
 ,Llama-3.1,2612.30866,v1,2026-12-18,Llama-3.1,family,abstract
+,Llama-3.1,2612.30866,v2,2026-12-25,Llama-3.1,family,abstract
 gpt-6-astra,GPT-6 Astra,2612.30876,v1,2026-12-18,GPT-6-Astra,model,abstract
 ,Qwen2,2612.30902,v1,2026-12-18,Qwen2,family,abstract
 deepseek-r1-distill-llama-8b,DeepSeek-R1-Distill-Llama,2612.30902,v1,2026-12-18,DeepSeek-R1-Distill-Llama-8B,model,abstract
@@ -46435,6 +46593,7 @@ gpt-6-1-sol,GPT-6.1 Sol,2612.32243,v1,2026-12-19,GPT-6.1 Sol,model,abstract
 qwen3-5-9b,Qwen3.5,2612.32243,v1,2026-12-19,Qwen3.5-9B,model,abstract
 qwen3-8-27b,qwen3.8,2612.32252,v1,2026-12-19,Qwen3.8-27B,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2612.32278,v1,2026-12-19,Qwen2.5-VL-7B,model,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.32278,v2,2026-12-27,Qwen2.5-VL-7B,model,abstract
 kimi-k3,Kimi K3,2612.32326,v1,2026-12-19,Kimi K3,model,abstract
 qwen3-8-flash,qwen3.8,2612.32326,v1,2026-12-19,Qwen3.8-Flash,model,abstract
 qwen3-8-max,qwen3.8,2612.32326,v1,2026-12-19,Qwen3.8-Max,model,abstract
@@ -46480,6 +46639,10 @@ qwen3-5-2b,Qwen3.5,2612.32829,v1,2026-12-20,Qwen3.5-2B,model,abstract
 ,Qwen2.5,2612.32866,v1,2026-12-20,Qwen2.5,family,abstract
 gemma-4-e2b,Gemma 4 E2B,2612.32866,v2,2026-12-22,Gemma-4-E2B,model,abstract
 qwen3-5-4b,Qwen3.5,2612.32866,v2,2026-12-22,Qwen3.5-4B,model,abstract
+,Qwen2.5,2612.32866,v3,2026-12-27,Qwen2.5,family,abstract
+gemma-4-e2b,Gemma 4 E2B,2612.32866,v3,2026-12-27,Gemma-4-E2B,model,abstract
+qwen3-5-0-8b,Qwen3.5,2612.32866,v3,2026-12-27,Qwen3.5-0.8B,model,abstract
+qwen3-5-4b,Qwen3.5,2612.32866,v3,2026-12-27,Qwen3.5-4B,model,abstract
 qwen3-5-9b,Qwen3.5,2612.32883,v1,2026-12-20,Qwen3.5-9B,model,abstract
 ,Qwen3,2612.32885,v1,2026-12-20,Qwen3,family,abstract
 gpt-5-6-terra,GPT-5.6 Terra,2612.32926,v1,2026-12-20,GPT-5.6-Terra,model,abstract
@@ -46507,6 +46670,9 @@ opt-1-3b,opt,2612.33048,v1,2026-12-20,OPT-1.3B,model,abstract
 claude-fable-5-2,Claude Fable 5.2,2612.33094,v1,2026-12-20,Claude Fable 5.2,model,abstract
 gemini-4-neon,Gemini 4 Neon,2612.33094,v1,2026-12-20,Gemini 4 Neon,model,abstract
 gpt-6-2-astra,GPT-6.2 Astra,2612.33094,v1,2026-12-20,GPT-6.2 Astra,model,abstract
+claude-fable-5-2,Claude Fable 5.2,2612.33094,v2,2026-12-27,Claude Fable 5.2,model,abstract
+gemini-4-neon,Gemini 4 Neon,2612.33094,v2,2026-12-27,Gemini 4 Neon,model,abstract
+gpt-6-2-astra,GPT-6.2 Astra,2612.33094,v2,2026-12-27,GPT-6.2 Astra,model,abstract
 ,Qwen3,2612.33140,v1,2026-12-20,Qwen3,family,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2612.33157,v1,2026-12-10,DeepSeek V4.1 Flash,model,abstract
 gpt-6-1-terra,GPT-6.1 Terra,2612.33157,v1,2026-12-10,GPT-6.1 Terra,model,abstract
@@ -46539,6 +46705,8 @@ qwen3-5-35b-a3b,Qwen3.5,2612.33476,v1,2026-12-20,Qwen3.5-35B-A3B,model,abstract
 qwen3-8b,Qwen3,2612.33476,v1,2026-12-20,Qwen3-8B,model,abstract
 ,Llama-3.1,2612.33628,v1,2026-12-20,Llama-3.1,family,abstract
 qwen3-8b,Qwen3,2612.33628,v1,2026-12-20,Qwen3-8B,model,abstract
+,Llama-3.1,2612.33628,v2,2026-12-25,Llama-3.1,family,abstract
+qwen3-8b,Qwen3,2612.33628,v2,2026-12-25,Qwen3-8B,model,abstract
 ,Llama-3.1,2612.33654,v1,2026-12-20,Llama 3.1,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.33654,v1,2026-12-20,Qwen2.5 7B,model,abstract
 ,Llama-3.1,2612.33654,v2,2026-12-23,Llama 3.1,family,abstract
@@ -46560,6 +46728,8 @@ qwen3-8-27b,qwen3.8,2612.33910,v1,2026-12-21,Qwen3.8-27B,model,abstract
 qwen3-8b,Qwen3,2612.33934,v1,2026-12-21,Qwen3-8B,model,abstract
 gemini-3-1-pro,Gemini 3.1,2612.33940,v1,2026-12-21,Gemini 3.1 Pro,model,abstract
 qwen3-6-27b,qwen3.6,2612.33940,v1,2026-12-21,Qwen3.6-27B,model,abstract
+gemini-3-1-pro,Gemini 3.1,2612.33940,v2,2026-12-27,Gemini 3.1 Pro,model,abstract
+qwen3-6-27b,qwen3.6,2612.33940,v2,2026-12-27,Qwen3.6-27B,model,abstract
 kimi-k3,Kimi K3,2612.33941,v1,2026-12-21,Kimi-K3,model,abstract
 gpt-4o,GPT-4o,2612.33962,v1,2026-12-21,GPT-4o,model,abstract
 gpt-5-2,GPT-5,2612.33962,v1,2026-12-21,GPT-5.2,model,abstract
@@ -46591,11 +46761,16 @@ qwen3-14b,Qwen3,2612.34279,v1,2026-12-21,Qwen3-14B,model,abstract
 ,Llama 3,2612.34280,v1,2026-12-21,Llama 3,family,abstract
 mistral-small-3-2,Mistral 3.2,2612.34280,v1,2026-12-21,Mistral Small 3.2,model,abstract
 qwen3-6-27b,qwen3.6,2612.34280,v1,2026-12-21,Qwen3.6-27B,model,abstract
+,Gemma 4,2612.34280,v2,2026-12-25,Gemma-4,family,abstract
+,Llama 3,2612.34280,v2,2026-12-25,Llama 3,family,abstract
+mistral-small-3-2,Mistral 3.2,2612.34280,v2,2026-12-25,Mistral Small 3.2,model,abstract
+qwen3-6-27b,qwen3.6,2612.34280,v2,2026-12-25,Qwen3.6-27B,model,abstract
 gpt-5-5,GPT-5.5,2612.34281,v1,2026-12-21,GPT-5.5,model,abstract
 qwen3-5-4b,Qwen3.5,2612.34281,v1,2026-12-21,Qwen3.5-4B,model,abstract
 ,Llama-3.2,2612.34288,v1,2026-12-21,Llama-3.2,family,abstract
 ,Qwen2.5,2612.34288,v1,2026-12-21,Qwen2.5,family,abstract
 qwen3-8-flash-next,Qwen3.8-Next,2612.34290,v1,2026-12-21,Qwen3.8-Flash-Next,model,abstract
+qwen3-8b,Qwen3,2612.34295,v2,2026-12-25,Qwen3-8B,model,abstract
 claude-fable-5,Claude Fable 5,2612.34327,v1,2026-12-21,Claude Fable 5,model,abstract
 gpt-6-astra,GPT-6 Astra,2612.34327,v1,2026-12-21,GPT-6-Astra,model,abstract
 qwen3-8b-base,Qwen3,2612.34340,v1,2026-12-21,Qwen3-8B-Base,model,abstract
@@ -46633,6 +46808,7 @@ qwen3-8b,Qwen3,2612.34617,v1,2026-12-21,Qwen3-8B,model,abstract
 gpt-6-1-sol,GPT-6.1 Sol,2612.34655,v1,2026-12-21,GPT-6.1 Sol,model,abstract
 gpt-6-3-astra,GPT-6.3 Astra,2612.34691,v1,2026-12-21,GPT-6.3-Astra,model,abstract
 gpt-6-3-astra,GPT-6.3 Astra,2612.34691,v2,2026-12-23,GPT-6.3-Astra,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.34691,v3,2026-12-28,GPT-6.3-Astra,model,abstract
 ,Qwen3,2612.34714,v1,2026-12-21,Qwen3,family,abstract
 ,Qwen3,2612.34715,v1,2026-12-21,Qwen3,family,abstract
 glm-5-3,GLM-5.3,2612.34721,v1,2026-12-21,GLM-5.3,model,abstract
@@ -46679,6 +46855,8 @@ claude-haiku-4-5,Claude 4.5,2612.35246,v1,2026-12-21,Claude Haiku 4.5,model,abst
 gpt-4o-mini,GPT-4o,2612.35246,v1,2026-12-21,GPT-4o-mini,model,abstract
 ,LLaDA2.0,2612.35248,v1,2026-12-21,LLaDA2.0,family,abstract
 ,LLaDA2.0,2612.35248,v2,2026-12-23,LLaDA2.0,family,abstract
+gpt-5-3-codex,GPT-5.3 Codex,2612.35255,v3,2026-12-26,GPT-5.3-Codex,model,abstract
+qwen3-6-27b,qwen3.6,2612.35255,v3,2026-12-26,Qwen3.6-27B,model,abstract
 ,OLMo-2,2612.35267,v1,2026-12-21,OLMo-2,family,abstract
 gpt-4-1,GPT-4.1,2612.35267,v1,2026-12-21,gpt-4.1,model,abstract
 gpt-5-5,GPT-5.5,2612.35267,v1,2026-12-21,gpt-5.5,model,abstract
@@ -46736,6 +46914,9 @@ gpt-6-astra,GPT-6 Astra,2612.35831,v1,2026-12-21,GPT-6-Astra,model,abstract
 gpt-oss-120b,gpt-oss,2612.35873,v1,2026-12-21,gpt-oss-120b,model,abstract
 gpt-oss-20b,gpt-oss,2612.35873,v1,2026-12-21,gpt-oss-20b,model,abstract
 kimi-k3,Kimi K3,2612.35873,v1,2026-12-21,Kimi K3,model,abstract
+gpt-oss-120b,gpt-oss,2612.35873,v2,2026-12-25,gpt-oss-120b,model,abstract
+gpt-oss-20b,gpt-oss,2612.35873,v2,2026-12-25,gpt-oss-20b,model,abstract
+kimi-k3,Kimi K3,2612.35873,v2,2026-12-25,Kimi K3,model,abstract
 apertus-v1-5-70b,Apertus-v1.5,2612.35911,v1,2026-12-21,Apertus-v1.5-70B,model,abstract
 kolibri-1,Kolibri-1,2612.35911,v1,2026-12-21,Kolibri-1,model,abstract
 qwen3-5-2b,Qwen3.5,2612.35911,v1,2026-12-21,Qwen3.5-2B,model,abstract
@@ -46750,6 +46931,7 @@ llama-3-8b-instruct,Llama 3,2612.36110,v1,2026-12-22,Llama-3-8B,model,abstract
 qwen3-8b,Qwen3,2612.36110,v1,2026-12-22,Qwen3-8B,model,abstract
 gpt-4,GPT-4,2612.36112,v1,2026-12-22,GPT-4,model,abstract
 qwen3-32b,Qwen3,2612.36120,v1,2026-12-22,Qwen3-32B,model,abstract
+qwen3-32b,Qwen3,2612.36120,v2,2026-12-26,Qwen3-32B,model,abstract
 gpt-4-1-mini,GPT-4.1,2612.36145,v1,2026-12-22,GPT-4.1-mini,model,abstract
 gpt-5-6-luna,GPT-5.6 Luna,2612.36177,v1,2026-12-22,gpt-5.6-luna,model,abstract
 deepseek-r1-distill-qwen-32b,DeepSeek-R1-Distill-Qwen,2612.36184,v1,2026-12-22,DeepSeek-R1-Distill-Qwen-32B,model,abstract
@@ -46784,6 +46966,8 @@ pythia-410m,pythia,2612.36575,v2,2026-12-23,Pythia-410M,model,abstract
 qwen3-1-7b,Qwen3,2612.36593,v1,2026-12-22,Qwen3-1.7B,model,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2612.36606,v1,2026-12-22,DeepSeek-V4.1-Flash,model,abstract
 qwen3-5-9b,Qwen3.5,2612.36606,v1,2026-12-22,Qwen3.5-9B,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.36606,v2,2026-12-26,DeepSeek-V4.1-Flash,model,abstract
+qwen3-5-9b,Qwen3.5,2612.36606,v2,2026-12-26,Qwen3.5-9B,model,abstract
 ,Qwen3,2612.36722,v1,2026-12-21,Qwen3,family,abstract
 ,Qwen3,2612.36725,v1,2026-12-22,Qwen3,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.36733,v1,2026-12-22,Qwen2.5-7B,model,abstract
@@ -46800,6 +46984,7 @@ mistral-7b,Mistral 7B,2612.37213,v1,2026-12-22,Mistral-7B,model,abstract
 ,Qwen3,2612.37216,v1,2026-12-22,Qwen3,family,abstract
 qwen3-6-35b-a3b,qwen3.6,2612.37216,v1,2026-12-22,Qwen3.6-35B-A3B,model,abstract
 qwen3-vl-8b-thinking,Qwen3,2612.37216,v1,2026-12-22,Qwen3-VL-8B-Thinking,model,abstract
+gemma-4-e4b-it,Gemma 4 E4B,2612.37241,v1,2026-12-22,Gemma 4 E4B,model,abstract
 qwen3-4b,Qwen3,2612.37318,v1,2026-12-22,Qwen3-4B,model,abstract
 gpt-4-1-mini,GPT-4.1,2612.37322,v1,2026-12-22,GPT-4.1-mini,model,abstract
 qwen3-8b,Qwen3,2612.37322,v1,2026-12-22,Qwen3-8B,model,abstract
@@ -46813,6 +46998,7 @@ gemini-3-7-flash,Gemini 3.7,2612.37493,v1,2026-12-22,Gemini 3.7 Flash,model,abst
 gpt-5-6-sol,GPT-5.6 Sol,2612.37493,v1,2026-12-22,GPT-5.6 Sol,model,abstract
 qwen3-8-27b,qwen3.8,2612.37493,v1,2026-12-22,Qwen3.8-27B,model,abstract
 qwen3-5-9b,Qwen3.5,2612.37536,v1,2026-12-22,Qwen3.5-9B,model,abstract
+qwen3-5-9b,Qwen3.5,2612.37536,v2,2026-12-25,Qwen3.5-9B,model,abstract
 deepseek-v4-flash,DeepSeek V4,2612.37542,v1,2026-12-22,DeepSeek-V4-Flash,model,abstract
 qwen3-5-9b,Qwen3.5,2612.37570,v1,2026-12-22,Qwen3.5-9B,model,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2612.37602,v1,2026-12-22,DeepSeek-V4.1-Flash-1214,model,abstract
@@ -46890,6 +47076,8 @@ qwen2-5-vl-7b-instruct,Qwen2.5,2612.38659,v2,2026-12-24,Qwen2.5-VL-7B,model,abst
 gpt-6-1-sol,GPT-6.1 Sol,2612.38661,v1,2026-12-23,GPT-6.1 Sol,model,abstract
 deepseek-v3-2,DeepSeek-V3.2,2612.38694,v1,2026-12-23,DeepSeek-V3.2,model,abstract
 deepseek-v4-flash,DeepSeek V4,2612.38694,v1,2026-12-23,DeepSeek-V4-Flash,model,abstract
+deepseek-v3-2,DeepSeek-V3.2,2612.38694,v2,2026-12-28,DeepSeek-V3.2,model,abstract
+deepseek-v4-flash,DeepSeek V4,2612.38694,v2,2026-12-28,DeepSeek-V4-Flash,model,abstract
 gpt-5-5,GPT-5.5,2612.38711,v1,2026-12-23,GPT-5.5,model,abstract
 gpt-5-6-sol,GPT-5.6 Sol,2612.38711,v1,2026-12-23,GPT-5.6 Sol,model,abstract
 qwen3-14b,Qwen3,2612.38761,v1,2026-12-23,Qwen3-14B,model,abstract
@@ -46915,6 +47103,7 @@ o4-mini,o4,2612.38902,v2,2026-12-24,o4-mini,model,abstract
 qwen3-30b-a3b,Qwen3,2612.38937,v1,2026-12-23,Qwen3-30B-A3B,model,abstract
 ,DeepSeek-R1-Distill-Qwen,2612.38979,v1,2026-12-23,DeepSeek-R1-Distill-Qwen,family,abstract
 glm-5-3,GLM-5.3,2612.38990,v1,2026-12-23,GLM-5.3,model,abstract
+glm-5-3,GLM-5.3,2612.38990,v2,2026-12-27,GLM-5.3,model,abstract
 gpt-6-3-astra,GPT-6.3 Astra,2612.39025,v1,2026-12-23,GPT-6.3 Astra,model,abstract
 ,Olmo-3,2612.39056,v1,2026-12-23,Olmo-3,family,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.39056,v1,2026-12-23,Qwen2.5-7B-Instruct,model,abstract
@@ -46930,12 +47119,14 @@ gpt-4o-mini,GPT-4o,2612.39217,v1,2026-12-23,GPT-4o mini,model,abstract
 ,Gemma 4,2612.39218,v1,2026-12-23,Gemma-4,family,abstract
 ,Qwen3.5,2612.39218,v1,2026-12-23,Qwen3.5,family,abstract
 qwen3-8b,Qwen3,2612.39343,v1,2026-12-23,Qwen3-8B,model,abstract
+qwen3-8b,Qwen3,2612.39343,v2,2026-12-27,Qwen3-8B,model,abstract
 ,Gemma 4,2612.39351,v1,2026-12-23,Gemma-4,family,abstract
 gemini-2-5-flash,Gemini 2.5,2612.39351,v1,2026-12-23,Gemini-2.5-Flash,model,abstract
 qwen2-5-1-5b-instruct,Qwen2.5,2612.39410,v1,2026-12-23,Qwen2.5-1.5B-Instruct,model,abstract
 ouro-1-4b,Ouro,2612.39444,v1,2026-12-23,Ouro-1.4B,model,abstract
 qwen3-vl-32b-instruct,Qwen3,2612.39449,v1,2026-12-23,Qwen3-VL-32B-Instruct,model,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2612.39507,v1,2026-12-23,DeepSeek V4.1 Flash,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.39507,v2,2026-12-27,DeepSeek V4.1 Flash,model,abstract
 ,Qwen3,2612.39586,v1,2026-12-23,Qwen3,family,abstract
 qwen3-30b-a3b,Qwen3,2612.39594,v1,2026-12-23,Qwen3-30B-A3B,model,abstract
 qwen3-4b,Qwen3,2612.39594,v1,2026-12-23,Qwen3-4B,model,abstract
@@ -46954,6 +47145,7 @@ claude-fable-5-2,Claude Fable 5.2,2612.39780,v1,2026-12-23,Fable 5.2,model,abstr
 qwen3-14b,Qwen3,2612.39824,v1,2026-12-23,Qwen3-14B,model,abstract
 ,Qwen3,2612.39830,v1,2026-11-16,Qwen3,family,abstract
 gpt-5-6-luna,GPT-5.6 Luna,2612.39844,v1,2026-12-23,GPT-5.6 Luna,model,abstract
+gpt-5-6-luna,GPT-5.6 Luna,2612.39844,v2,2026-12-28,GPT-5.6 Luna,model,abstract
 gpt-6-3-astra,GPT-6.3 Astra,2612.39846,v1,2026-12-23,GPT-6.3 Astra,model,abstract
 claude-sonnet-5,Claude 5,2612.39856,v1,2026-11-16,claude-sonnet-5,model,abstract
 gpt-4o-mini,GPT-4o,2612.39856,v1,2026-11-16,gpt-4o-mini,model,abstract
@@ -46984,6 +47176,8 @@ gpt-6-2-sol,GPT-6.2 Sol,2612.40264,v1,2026-12-24,GPT-6.2-Sol,model,abstract
 gpt-6-3-astra,GPT-6.3 Astra,2612.40264,v1,2026-12-24,GPT-6.3-Astra,model,abstract
 qwen3-4b,Qwen3,2612.40269,v1,2026-12-24,Qwen3-4B,model,abstract
 qwen3-8b,Qwen3,2612.40269,v1,2026-12-24,Qwen3-8B,model,abstract
+qwen3-4b,Qwen3,2612.40269,v2,2026-12-28,Qwen3-4B,model,abstract
+qwen3-8b,Qwen3,2612.40269,v2,2026-12-28,Qwen3-8B,model,abstract
 gemini-2-5-pro,Gemini 2.5,2612.40277,v1,2026-12-24,Gemini-2.5-Pro,model,abstract
 gpt-4o,GPT-4o,2612.40277,v1,2026-12-24,GPT-4o,model,abstract
 gpt-6-luna,GPT-6 Luna,2612.40277,v1,2026-12-24,GPT-6-Luna,model,abstract
@@ -47002,6 +47196,10 @@ qwen3-5-9b,Qwen3.5,2612.40487,v1,2026-12-24,Qwen3.5-9B,model,abstract
 ,Llama-3.1,2612.40502,v1,2026-12-24,Llama-3.1,family,abstract
 llama-3-1-8b-instruct,Llama 3.1,2612.40502,v1,2026-12-24,Llama-3.1-8B-Instruct,model,abstract
 qwen3-4b,Qwen3,2612.40502,v1,2026-12-24,Qwen3-4B,model,abstract
+,Llama-3.1,2612.40502,v2,2026-12-27,Llama-3.1,family,abstract
+llama-3-1-8b-instruct,Llama 3.1,2612.40502,v2,2026-12-27,Llama-3.1-8B-Instruct,model,abstract
+qwen3-32b,Qwen3,2612.40502,v2,2026-12-27,Qwen3-32B,model,abstract
+qwen3-4b,Qwen3,2612.40502,v2,2026-12-27,Qwen3-4B,model,abstract
 gpt-4o,GPT-4o,2612.40512,v1,2026-09-07,GPT-4o,model,abstract
 llama-3-1-8b-instruct,Llama 3.1,2612.40512,v1,2026-09-07,LLaMA-3.1-8B-Instruct,model,abstract
 qwen2-5-7b-instruct,Qwen2.5,2612.40512,v1,2026-09-07,Qwen2.5-7B-Instruct,model,abstract
@@ -47018,20 +47216,28 @@ qwen3-5-2b,Qwen3.5,2612.40634,v1,2026-11-11,Qwen3.5-2B,model,abstract
 kimi-k3,Kimi K3,2612.40677,v1,2026-12-24,Kimi-K3,model,abstract
 glm-4-5-air,GLM-4.5-Air,2612.40728,v1,2026-12-24,GLM-4.5-Air,model,abstract
 qwen3-32b,Qwen3,2612.40728,v1,2026-12-24,Qwen3-32B,model,abstract
+glm-4-5-air,GLM-4.5-Air,2612.40728,v2,2026-12-27,GLM-4.5-Air,model,abstract
+qwen3-32b,Qwen3,2612.40728,v2,2026-12-27,Qwen3-32B,model,abstract
 ,Qwen3,2612.40731,v1,2026-12-24,Qwen3,family,abstract
 gemma-4-12b-it,Gemma 4,2612.40738,v1,2026-12-24,Gemma-4-12B,model,abstract
 qwen3-5-35b-a3b,Qwen3.5,2612.40738,v1,2026-12-24,Qwen3.5-35B-A3B,model,abstract
 qwen3-8b,Qwen3,2612.40738,v1,2026-12-24,Qwen3-8B,model,abstract
+gemma-4-12b-it,Gemma 4,2612.40738,v2,2026-12-25,Gemma-4-12B,model,abstract
+qwen3-5-35b-a3b,Qwen3.5,2612.40738,v2,2026-12-25,Qwen3.5-35B-A3B,model,abstract
+qwen3-8b,Qwen3,2612.40738,v2,2026-12-25,Qwen3-8B,model,abstract
 ,Qwen3,2612.40754,v1,2026-12-24,Qwen3,family,abstract
 deepseek-r1,DeepSeek-R1,2612.40754,v1,2026-12-24,DeepSeek-R1,model,abstract
 gpt-6-2-astra,GPT-6.2 Astra,2612.40781,v1,2026-12-22,GPT-6.2-Astra,model,abstract
+gpt-6-2-astra,GPT-6.2 Astra,2612.40781,v2,2026-12-28,GPT-6.2-Astra,model,abstract
 ,Qwen3.5,2612.40812,v1,2026-12-24,Qwen3.5,family,abstract
 deepseek-v4-1-flash,deepseek-v4.1,2612.40812,v1,2026-12-24,DeepSeek-V4.1-Flash,model,abstract
 qwen2-5-vl-7b-instruct,Qwen2.5,2612.40812,v1,2026-12-24,Qwen2.5-VL-7B-Instruct,model,abstract
 gemini-4-live,Gemini 4 Live,2612.40869,v1,2026-12-24,Gemini 4 Live,model,abstract
+gemini-4-live,Gemini 4 Live,2612.40869,v2,2026-12-26,Gemini 4 Live,model,abstract
 claude-opus-5-5,claude-5-5,2612.40874,v1,2026-12-24,Claude Opus 5.5,model,abstract
 glm-5-3-flash,z-ai-glm-5-3,2612.40874,v1,2026-12-24,GLM-5.3-Flash,model,abstract
 qwen3-8b,Qwen3,2612.40897,v1,2026-12-24,Qwen3-8B,model,abstract
+qwen3-8b,Qwen3,2612.40897,v2,2026-12-25,Qwen3-8B,model,abstract
 qwen3-4b,Qwen3,2612.40903,v1,2026-12-23,Qwen3-4B,model,abstract
 ,Qwen4,2612.40932,v1,2026-12-24,Qwen4,family,abstract
 qwen4-35b-a3b,Qwen4,2612.40932,v1,2026-12-24,Qwen4-35B-A3B,model,abstract
@@ -47050,6 +47256,8 @@ mistral-7b,Mistral 7B,2612.41241,v1,2026-12-24,Mistral-7B,model,abstract
 ,Qwen4,2612.41301,v1,2026-12-24,Qwen4,family,abstract
 ,qwen3.8,2612.41301,v1,2026-12-24,Qwen3.8,family,abstract
 glm-5-3,GLM-5.3,2612.41318,v1,2026-12-24,GLM-5.3,model,abstract
+deepseek-v3-2,DeepSeek-V3.2,2612.41318,v2,2026-12-28,DeepSeek-V3.2,model,abstract
+glm-5-3,GLM-5.3,2612.41318,v2,2026-12-28,GLM-5.3,model,abstract
 deepseek-v4-1-flash-1017,DeepSeek V4.1,2612.41368,v1,2026-12-24,DeepSeek-V4.1-Flash-1017,model,abstract
 qwen3-6-27b,qwen3.6,2612.41368,v1,2026-12-24,Qwen3.6-27B,model,abstract
 ,Qwen2.5,2612.41406,v1,2026-12-24,Qwen2.5,family,abstract
@@ -47058,6 +47266,295 @@ gemini-omni-1-2-flash,gemini-omni-1.2,2612.41416,v1,2026-12-24,Gemini Omni 1.2 F
 gpt-6-3-astra,GPT-6.3 Astra,2612.41423,v1,2026-12-24,GPT-6.3 Astra,model,abstract
 gpt-6-astra,GPT-6 Astra,2612.41437,v1,2026-12-24,GPT-6 Astra,model,abstract
 qwen3-8-27b,qwen3.8,2612.41437,v1,2026-12-24,Qwen3.8-27B,model,abstract
+gpt-6-astra,GPT-6 Astra,2612.41437,v2,2026-12-28,GPT-6 Astra,model,abstract
+qwen3-8-27b,qwen3.8,2612.41437,v2,2026-12-28,Qwen3.8-27B,model,abstract
 claude-opus-5,Claude 5,2612.41450,v1,2026-12-24,Claude Opus 5,model,abstract
 gpt-5-5,GPT-5.5,2612.41450,v1,2026-12-24,GPT-5.5,model,abstract
 qwen3-vl-8b-instruct,Qwen3,2612.41454,v1,2026-12-24,Qwen3-VL-8B,model,abstract
+gemma-4-12b-it,Gemma 4,2612.41495,v1,2026-12-24,Gemma 4 12B,model,abstract
+llama-3-1-8b-instruct,Llama 3.1,2612.41522,v1,2026-12-23,Llama-3.1-8B-Instruct,model,abstract
+pythia-1b,pythia,2612.41523,v1,2026-12-24,Pythia-1B,model,abstract
+gpt-4-1-mini,GPT-4.1,2612.41528,v1,2026-12-23,GPT-4.1-mini,model,abstract
+qwen2-5-0-5b-instruct,Qwen2.5,2612.41533,v1,2026-12-24,Qwen2.5-0.5B-Instruct,model,abstract
+qwen2-5-1-5b-instruct,Qwen2.5,2612.41533,v1,2026-12-24,Qwen2.5-1.5B-Instruct,model,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.41540,v1,2026-12-24,Qwen2.5-VL-7B,model,abstract
+,Qwen2.5,2612.41567,v1,2026-12-24,Qwen2.5,family,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.41569,v1,2026-12-24,Qwen2.5-VL-7B,model,abstract
+qwen3-vl-8b-instruct,Qwen3,2612.41569,v1,2026-12-24,Qwen3-VL-8B,model,abstract
+llama-3-2-3b-instruct,Llama 3.2,2612.41589,v1,2026-12-24,Llama-3.2-3B-Instruct,model,abstract
+qwen2-5-coder-7b-instruct,Qwen2.5,2612.41589,v1,2026-12-24,Qwen2.5-Coder-7B-Instruct,model,abstract
+,Qwen4,2612.41615,v1,2026-12-25,Qwen4,family,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.41615,v1,2026-12-25,DeepSeek-V4.1-Flash,model,abstract
+qwen4-35b-a3b,Qwen4,2612.41615,v1,2026-12-25,Qwen4-35B-A3B,model,abstract
+,Llama-3.1,2612.41630,v1,2026-12-25,Llama-3.1,family,abstract
+qwen3-8b,Qwen3,2612.41639,v1,2026-12-25,Qwen3-8B,model,abstract
+,Qwen3,2612.41668,v1,2026-12-25,Qwen3,family,abstract
+claude-haiku-5-5,anthropic.claude-5-5,2612.41689,v1,2026-12-25,Claude Haiku 5.5,model,abstract
+gpt-6-1-sol,GPT-6.1 Sol,2612.41689,v1,2026-12-25,GPT-6.1 Sol,model,abstract
+qwen3-8-flash,qwen3.8,2612.41689,v1,2026-12-25,Qwen3.8-Flash,model,abstract
+claude-opus-5-5,claude-5-5,2612.41691,v1,2026-12-25,Claude Opus 5.5,model,abstract
+gpt-5-4,GPT-5.4,2612.41691,v1,2026-12-25,GPT-5.4,model,abstract
+gpt-6-1-sol,GPT-6.1 Sol,2612.41708,v1,2026-12-25,GPT-6.1 Sol,model,abstract
+qwen3-5-2b,Qwen3.5,2612.41708,v1,2026-12-25,Qwen3.5-2B,model,abstract
+claude-opus-5-5,claude-5-5,2612.41716,v1,2026-12-25,Claude Opus 5.5,model,abstract
+gpt-5-nano,GPT-5,2612.41719,v1,2026-12-25,GPT-5 nano,model,abstract
+,Llama-3.2,2612.41726,v1,2026-12-25,Llama-3.2,family,abstract
+qwen3-0-6b,Qwen3,2612.41726,v1,2026-12-25,Qwen3-0.6B,model,abstract
+qwen3-1-7b,Qwen3,2612.41726,v1,2026-12-25,Qwen3-1.7B,model,abstract
+llama-3-1-8b-instruct,Llama 3.1,2612.41743,v1,2026-12-25,Llama-3.1-8B-Instruct,model,abstract
+gpt-6-astra,GPT-6 Astra,2612.41830,v1,2026-12-25,GPT-6 Astra,model,abstract
+qwen3-4b,Qwen3,2612.41847,v1,2026-12-25,Qwen3-4B,model,abstract
+deepseek-v4-flash,DeepSeek V4,2612.41867,v1,2026-12-25,DeepSeek V4 Flash,model,abstract
+,Qwen2.5,2612.41870,v1,2026-12-25,Qwen2.5,family,abstract
+pythia-1-4b,pythia,2612.41870,v1,2026-12-25,Pythia-1.4B,model,abstract
+smollm2-1-7b,SmolLM2,2612.41870,v1,2026-12-25,SmolLM2-1.7B,model,abstract
+qwen4-35b-a3b,Qwen4,2612.41873,v1,2026-12-25,Qwen4-35B-A3B,model,abstract
+gpt-6-astra,GPT-6 Astra,2612.41875,v1,2026-12-25,GPT-6-Astra,model,abstract
+qwen3-4b,Qwen3,2612.41895,v1,2026-12-25,Qwen3-4B,model,abstract
+,Qwen3-Omni,2612.41898,v1,2026-12-25,Qwen3-Omni,family,abstract
+gemini-3-8-flash,Gemini 3.8,2612.41898,v1,2026-12-25,Gemini 3.8 Flash,model,abstract
+gpt-5-4,GPT-5.4,2612.41898,v1,2026-12-25,GPT-5.4,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.41919,v1,2026-12-25,GPT-6.3 Astra,model,abstract
+,Qwen2.5,2612.41930,v1,2026-12-25,Qwen2.5,family,abstract
+,Qwen3,2612.41930,v1,2026-12-25,Qwen3,family,abstract
+glm-4-6v,glm-4.6v,2612.41930,v1,2026-12-25,GLM-4.6V,model,abstract
+gpt-6-astra,GPT-6 Astra,2612.41945,v1,2026-12-25,GPT-6 Astra,model,abstract
+gpt-6-sol,GPT-6 Sol,2612.41945,v1,2026-12-25,GPT-6 Sol,model,abstract
+qwen3-235b-a22b,Qwen3,2612.41967,v1,2026-12-25,Qwen3-235B-A22B,model,abstract
+qwen2-5-0-5b,Qwen2.5,2612.41978,v1,2026-12-25,Qwen2.5-0.5B,model,abstract
+hy4-flash,Hy4,2612.42002,v1,2026-12-25,Hy4-Flash,model,abstract
+gemma-4-e4b-it,Gemma 4 E4B,2612.42031,v1,2026-12-25,Gemma 4 E4B,model,abstract
+gemini-2-5-flash,Gemini 2.5,2612.42033,v1,2026-12-25,Gemini 2.5 Flash,model,abstract
+gemini-2-5-pro,Gemini 2.5,2612.42033,v1,2026-12-25,Gemini 2.5 Pro,model,abstract
+gemini-3-1-pro,Gemini 3.1,2612.42033,v1,2026-12-25,Gemini 3.1 Pro,model,abstract
+gemini-4-neon,Gemini 4 Neon,2612.42073,v1,2026-12-25,Gemini 4 Neon,model,abstract
+gpt-6-2-astra,GPT-6.2 Astra,2612.42073,v1,2026-12-25,GPT-6.2 Astra,model,abstract
+gpt-6-astra,GPT-6 Astra,2612.42073,v1,2026-12-25,GPT-6 Astra,model,abstract
+,Gemma 4,2612.42077,v1,2026-12-25,Gemma 4,family,abstract
+,Nemotron 3,2612.42077,v1,2026-12-25,Nemotron-3,family,abstract
+,qwen3.8,2612.42077,v1,2026-12-25,Qwen3.8,family,abstract
+,Llama-3.2,2612.42150,v1,2026-12-25,Llama 3.2,family,abstract
+,Olmo-3,2612.42150,v1,2026-12-25,OLMo 3,family,abstract
+qwen3-14b,Qwen3,2612.42162,v1,2026-12-25,Qwen3-14B,model,abstract
+deepseek-v4-pro,DeepSeek-V4,2612.42193,v1,2026-12-25,DeepSeek V4 Pro,model,abstract
+deepseek-v4-pro,DeepSeek-V4,2612.42199,v1,2026-12-25,DeepSeek V4 Pro,model,abstract
+pythia-1b,pythia,2612.42266,v1,2026-12-25,Pythia-1B,model,abstract
+olmo-2-0425-1b,OLMo-2,2612.42271,v1,2026-12-25,OLMo-2-0425-1B,model,abstract
+qwen3-0-6b,Qwen3,2612.42271,v1,2026-12-25,Qwen3-0.6B,model,abstract
+qwen3-4b-base,Qwen3,2612.42271,v1,2026-12-25,Qwen3-4B-Base,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.42290,v1,2026-12-25,DeepSeek-V4.1-Flash,model,abstract
+glm-5-3-flash,z-ai-glm-5-3,2612.42290,v1,2026-12-25,GLM-5.3-Flash,model,abstract
+qwen3-5-9b,Qwen3.5,2612.42290,v1,2026-12-25,Qwen3.5-9B,model,abstract
+qwen4-35b-a3b,Qwen4,2612.42290,v1,2026-12-25,Qwen4-35B-A3B,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.42300,v1,2026-12-25,GPT-6.3 Astra,model,abstract
+glm-5-3,GLM-5.3,2612.42393,v1,2026-12-25,GLM-5.3,model,abstract
+,Gemma 4,2612.42406,v1,2026-12-25,Gemma-4,family,abstract
+,Qwen2,2612.42431,v1,2026-12-25,Qwen2,family,abstract
+,SmolVLM2,2612.42431,v1,2026-12-25,SmolVLM2,family,abstract
+glm-5-2,GLM-5,2612.42491,v1,2026-12-26,GLM-5.2,model,abstract
+gemini-4-neon,Gemini 4 Neon,2612.42529,v1,2026-12-26,Gemini 4 Neon,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.42529,v1,2026-12-26,GPT-6.3 Astra,model,abstract
+pythia-2-8b,pythia,2612.42536,v1,2026-12-26,Pythia-2.8B,model,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.42548,v1,2026-12-26,Qwen2.5-VL-7B,model,abstract
+,Qwen2.5,2612.42559,v1,2026-12-26,Qwen2.5,family,abstract
+qwen3-4b-base,Qwen3,2612.42559,v1,2026-12-26,Qwen3-4B-Base,model,abstract
+qwen3-8b-base,Qwen3,2612.42559,v1,2026-12-26,Qwen3-8B-Base,model,abstract
+qwen3-1-7b,Qwen3,2612.42562,v1,2026-12-26,Qwen3-1.7B,model,abstract
+claude-opus-5-6,Claude 5.6,2612.42575,v1,2026-12-26,Claude Opus 5.6,model,abstract
+gpt-6-2-sol,GPT-6.2 Sol,2612.42575,v1,2026-12-26,GPT-6.2 Sol,model,abstract
+qwen2-5-7b-instruct,Qwen2.5,2612.42585,v1,2026-12-26,Qwen2.5-7B-Instruct,model,abstract
+qwen3-8-27b,qwen3.8,2612.42596,v1,2026-12-26,Qwen3.8-27B,model,abstract
+claude-fable-5-2,Claude Fable 5.2,2612.42608,v1,2026-12-26,Claude Fable 5.2,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.42608,v1,2026-12-26,GPT-6.3 Astra,model,abstract
+,Qwen2.5,2612.42664,v1,2026-12-26,Qwen2.5,family,abstract
+,Qwen3,2612.42664,v1,2026-12-26,Qwen3,family,abstract
+gpt-5-2,GPT-5,2612.42665,v1,2026-12-26,GPT-5.2,model,abstract
+qwen3-8-27b,qwen3.8,2612.42665,v1,2026-12-26,Qwen3.8-27B,model,abstract
+qwen3-4b,Qwen3,2612.42666,v1,2026-12-26,Qwen3-4B,model,abstract
+qwen3-8b,Qwen3,2612.42666,v1,2026-12-26,Qwen3-8B,model,abstract
+,Llama 3,2612.42694,v1,2026-12-26,LLaMA-3,family,abstract
+,Llama-2,2612.42694,v1,2026-12-26,LLaMA-2,family,abstract
+,Qwen2.5,2612.42694,v1,2026-12-26,Qwen-2.5,family,abstract
+llama-3-8b-instruct,Llama 3,2612.42694,v1,2026-12-26,LLaMA-3 8B,model,abstract
+,Qwen2.5,2612.42709,v1,2026-12-26,Qwen2.5,family,abstract
+grok-4-3,grok-4.3,2612.42750,v1,2026-12-26,Grok-4.3,model,abstract
+muse-spark-1-3,muse-spark-1.3,2612.42750,v1,2026-12-26,muse-spark-1.3,model,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.42791,v1,2026-12-26,Qwen2.5-VL-7B,model,abstract
+qwen2-5-7b-instruct,Qwen2.5,2612.42805,v1,2026-12-26,Qwen2.5-7B-Instruct,model,abstract
+,Gemma 4,2612.42833,v1,2026-12-26,Gemma-4,family,abstract
+,Qwen2.5,2612.42842,v1,2026-12-26,Qwen2.5,family,abstract
+qwen2-5-7b-instruct,Qwen2.5,2612.42842,v1,2026-12-26,Qwen2.5-7B-Instruct,model,abstract
+qwen3-5-4b,Qwen3.5,2612.42876,v1,2026-12-26,Qwen3.5 4B,model,abstract
+deepseek-r1,DeepSeek-R1,2612.42882,v1,2026-12-26,DeepSeek-R1,model,abstract
+llama-3-8b-instruct,Llama 3,2612.42882,v1,2026-12-26,LLaMA 3 8B,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.42888,v1,2026-12-26,DeepSeek-V4.1-Flash,model,abstract
+gpt-6-1-sol,GPT-6.1 Sol,2612.42888,v1,2026-12-26,GPT-6.1-Sol,model,abstract
+claude-opus-4-8,Claude 4.8,2612.42942,v1,2026-12-26,Claude Opus 4.8,model,abstract
+claude-fable-5-1,claude-fable-5-1,2612.42955,v1,2026-12-26,Claude Fable 5.1,model,abstract
+,Gemma 2,2612.43057,v1,2026-12-26,Gemma-2,family,abstract
+,RWKV7,2612.43057,v1,2026-12-26,RWKV-7,family,abstract
+qwen2-5-7b-instruct,Qwen2.5,2612.43098,v1,2026-12-27,Qwen2.5-7B,model,abstract
+,Qwen3,2612.43116,v1,2026-12-27,Qwen3,family,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.43168,v1,2026-12-24,Qwen2.5-VL-7B,model,abstract
+gpt-5,GPT-5,2612.43169,v1,2026-12-24,GPT-5,model,abstract
+,Qwen3,2612.43188,v1,2026-12-21,Qwen3,family,abstract
+,Qwen3,2612.43198,v1,2026-12-22,Qwen3,family,abstract
+deepseek-r1-distill-qwen-1-5b,DeepSeek-R1-Distill-Qwen,2612.43236,v1,2026-12-27,DeepSeek-R1-Distill-Qwen-1.5B,model,abstract
+qwen3-32b,Qwen3,2612.43270,v1,2026-12-27,Qwen3-32B,model,abstract
+gpt-6-2-sol,GPT-6.2 Sol,2612.43281,v1,2026-12-27,GPT-6.2 Sol,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.43281,v1,2026-12-27,GPT-6.3 Astra,model,abstract
+gemini-3-flash,Gemini 3,2612.43296,v1,2026-12-27,Gemini 3 Flash,model,abstract
+gpt-5-1,GPT-5,2612.43296,v1,2026-12-27,GPT 5.1,model,abstract
+gemma-4-e4b-it,Gemma 4 E4B,2612.43401,v1,2026-12-27,Gemma-4-E4B,model,abstract
+gpt-5-6-luna,GPT-5.6 Luna,2612.43410,v1,2026-12-27,GPT-5.6 Luna,model,abstract
+,Llama-3.1,2612.43420,v1,2026-12-27,Llama-3.1,family,abstract
+gemma-3-4b-it,Gemma 3,2612.43420,v1,2026-12-27,Gemma-3-4B,model,abstract
+qwen3-8b,Qwen3,2612.43420,v1,2026-12-27,Qwen3-8B,model,abstract
+,Qwen2.5,2612.43436,v1,2026-12-27,Qwen2.5,family,abstract
+qwen2-5-vl-7b-instruct,Qwen2.5,2612.43436,v1,2026-12-27,Qwen2.5-VL-7B,model,abstract
+gpt-5-4,GPT-5.4,2612.43463,v1,2026-12-27,GPT-5.4,model,abstract
+,Qwen3,2612.43485,v1,2026-12-27,Qwen3,family,abstract
+,Qwen2,2612.43503,v1,2026-12-27,Qwen2,family,abstract
+,Qwen3,2612.43522,v1,2026-12-27,Qwen3,family,abstract
+qwen3-4b-base,Qwen3,2612.43563,v1,2026-12-24,Qwen3-4B-Base,model,abstract
+qwen3-5-4b,Qwen3.5,2612.43564,v1,2026-12-27,Qwen3.5-4B,model,abstract
+qwen3-5-9b,Qwen3.5,2612.43564,v1,2026-12-27,Qwen3.5-9B,model,abstract
+inkling-2-mini,Inkling 2,2612.43567,v1,2026-12-23,Inkling-2-Mini,model,abstract
+qwen3-5-4b,Qwen3.5,2612.43573,v1,2026-12-27,Qwen3.5-4B,model,abstract
+claude-opus-5-5,claude-5-5,2612.43629,v1,2026-12-27,Claude Opus 5.5,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.43629,v1,2026-12-27,GPT-6.3 Astra,model,abstract
+claude-opus-4-7,Claude 4.7,2612.43650,v1,2026-12-27,Claude Opus 4.7,model,abstract
+claude-opus-4-6,Claude 4.6,2612.43663,v1,2026-12-27,Claude Opus 4.6,model,abstract
+claude-sonnet-5,Claude 5,2612.43663,v1,2026-12-27,Claude Sonnet 5,model,abstract
+gpt-4o,GPT-4o,2612.43663,v1,2026-12-27,GPT-4o,model,abstract
+gpt-5-4,GPT-5.4,2612.43663,v1,2026-12-27,GPT-5.4,model,abstract
+gpt-6-1-terra,GPT-6.1 Terra,2612.43663,v1,2026-12-27,GPT-6.1 Terra,model,abstract
+qwen3-vl-8b-instruct,Qwen3,2612.43678,v1,2026-12-27,Qwen3-VL-8B-Instruct,model,abstract
+,Qwen3.5,2612.43744,v1,2026-12-27,Qwen-3.5,family,abstract
+gpt-5-5,GPT-5.5,2612.43758,v1,2026-12-24,GPT-5.5,model,abstract
+gpt-6-2-astra,GPT-6.2 Astra,2612.43759,v1,2026-12-24,GPT-6.2 Astra,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.43759,v1,2026-12-24,GPT-6.3 Astra,model,abstract
+qwen3-8-27b,qwen3.8,2612.43759,v1,2026-12-24,Qwen 3.8 27B,model,abstract
+qwen3-1-7b,Qwen3,2612.43771,v1,2026-12-27,Qwen3-1.7B,model,abstract
+,Qwen4,2612.43779,v1,2026-12-23,Qwen4,family,abstract
+,qwen3.6,2612.43779,v1,2026-12-23,Qwen3.6,family,abstract
+qwen3-6-35b-a3b,qwen3.6,2612.43779,v1,2026-12-23,Qwen3.6-35B-A3B,model,abstract
+qwen4-35b-a3b,Qwen4,2612.43779,v1,2026-12-23,Qwen4-35B-A3B,model,abstract
+qwen3-5-4b,Qwen3.5,2612.43805,v1,2026-12-27,Qwen3.5-4B,model,abstract
+gpt-6-1-sol,GPT-6.1 Sol,2612.43824,v1,2026-12-27,GPT-6.1 Sol,model,abstract
+gpt-6-2-sol,GPT-6.2 Sol,2612.43824,v1,2026-12-27,GPT-6.2 Sol,model,abstract
+kimi-k3-1-pro,Kimi K3.1,2612.43824,v1,2026-12-27,Kimi K3.1 Pro,model,abstract
+gpt-oss-120b,gpt-oss,2612.43851,v1,2026-12-27,GPT-OSS-120B,model,abstract
+qwen3-4b,Qwen3,2612.43851,v1,2026-12-27,Qwen3-4B,model,abstract
+deepseek-v4-flash,DeepSeek V4,2612.43875,v1,2026-12-01,DeepSeek-V4-Flash,model,abstract
+gemma-3-27b-it,Gemma 3,2612.43875,v1,2026-12-01,Gemma-3-27B,model,abstract
+qwen3-5-9b,Qwen3.5,2612.43875,v1,2026-12-01,Qwen3.5-9B,model,abstract
+claude-fable-5-2,Claude Fable 5.2,2612.44003,v1,2026-12-27,Fable 5.2,model,abstract
+claude-opus-5-6,Claude 5.6,2612.44011,v1,2026-12-27,Claude Opus 5.6,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.44011,v1,2026-12-27,GPT 6.3 Astra,model,abstract
+,Qwen3.5,2612.44020,v1,2026-12-27,Qwen3.5,family,abstract
+llama-3-2-1b-instruct,Llama 3.2,2612.44069,v1,2026-12-28,Llama-3.2-1B-Instruct,model,abstract
+qwen2-5-7b-instruct,Qwen2.5,2612.44069,v1,2026-12-28,Qwen2.5-7B-Instruct,model,abstract
+cellgemma-e4b,cellgemma-e4b,2612.44078,v1,2026-12-08,CellGemma-E4B,model,abstract
+qwen3-5-4b,Qwen3.5,2612.44094,v1,2026-12-28,Qwen3.5-4B,model,abstract
+phi-2,phi-2,2612.44163,v1,2026-12-28,Phi-2,model,abstract
+pythia-410m,pythia,2612.44163,v1,2026-12-28,Pythia-410M,model,abstract
+smollm2-360m,SmolLM2,2612.44163,v1,2026-12-28,SmolLM2-360M,model,abstract
+,Qwen2.5,2612.44164,v1,2026-12-28,Qwen2.5,family,abstract
+glm-5-3-flash,z-ai-glm-5-3,2612.44169,v1,2026-12-28,GLM-5.3-Flash,model,abstract
+qwen2-5-14b-instruct,Qwen2.5,2612.44169,v1,2026-12-28,Qwen2.5-14B,model,abstract
+claude-sonnet-4-6,Claude 4.6,2612.44205,v1,2026-12-28,Claude Sonnet 4.6,model,abstract
+gemini-2-5-flash-lite,Gemini 2.5,2612.44205,v1,2026-12-28,Gemini 2.5 Flash-Lite,model,abstract
+,Qwen3.5,2612.44208,v1,2026-12-28,Qwen3.5,family,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.44233,v1,2026-12-28,GPT-6.3 Astra,model,abstract
+,Qwen4,2612.44239,v1,2026-12-28,Qwen4,family,abstract
+gemma-4-e4b-it,Gemma 4 E4B,2612.44239,v1,2026-12-28,Gemma-4-E4B,model,abstract
+,Gemma 4,2612.44250,v1,2026-12-28,Gemma 4,family,abstract
+,Olmo-3,2612.44250,v1,2026-12-28,OLMo 3,family,abstract
+,Qwen3.5,2612.44250,v1,2026-12-28,Qwen3.5,family,abstract
+,granite-4.1,2612.44250,v1,2026-12-28,Granite 4.1,family,abstract
+,qwen3.8,2612.44250,v1,2026-12-28,Qwen3.8,family,abstract
+qwen3-5-4b,Qwen3.5,2612.44250,v1,2026-12-28,Qwen3.5-4B,model,abstract
+qwen3-8-27b,qwen3.8,2612.44250,v1,2026-12-28,Qwen3.8-27B,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.44278,v1,2026-12-28,DeepSeek-V4.1-Flash,model,abstract
+gpt-6-2-astra,GPT-6.2 Astra,2612.44284,v1,2026-12-28,GPT-6.2 Astra,model,abstract
+,Qwen3,2612.44286,v1,2026-12-28,Qwen3,family,abstract
+,Olmo-3,2612.44300,v1,2026-12-28,OLMo 3,family,abstract
+qwen3-5-4b,Qwen3.5,2612.44300,v1,2026-12-28,Qwen3.5-4B,model,abstract
+,Nemotron 3,2612.44306,v1,2026-12-28,Nemotron-3-Ultra,family,abstract
+qwen3-0-6b,Qwen3,2612.44306,v1,2026-12-28,Qwen3-0.6B,model,abstract
+,Qwen3,2612.44318,v1,2026-12-28,Qwen3,family,abstract
+qwen4-35b-a3b,Qwen4,2612.44393,v1,2026-12-28,Qwen4-35B-A3B,model,abstract
+,Ministral-3,2612.44397,v1,2026-12-28,Ministral 3,family,abstract
+,Olmo-3,2612.44397,v1,2026-12-28,OLMo 3,family,abstract
+,Qwen3,2612.44397,v1,2026-12-28,Qwen3,family,abstract
+gpt-6-2-sol,GPT-6.2 Sol,2612.44447,v1,2026-12-28,GPT- 6.2 Sol,model,abstract
+gpt-oss-20b,gpt-oss,2612.44447,v1,2026-12-28,GPT-OSS-20B,model,abstract
+kimi-k3-1-pro,Kimi K3.1,2612.44447,v1,2026-12-28,Kimi K3.1 Pro,model,abstract
+mistral-large-4-1t-a52b,Mistral-4,2612.44447,v1,2026-12-28,Mistral-Large-4-1T-A52B,model,abstract
+qwen3-8-27b,qwen3.8,2612.44447,v1,2026-12-28,Qwen3.8 27B,model,abstract
+,Qwen2.5,2612.44461,v1,2026-12-28,Qwen2.5,family,abstract
+qwen3-4b,Qwen3,2612.44477,v1,2026-12-28,Qwen3-4B,model,abstract
+,Llama-3.1,2612.44518,v1,2026-12-28,Llama-3.1,family,abstract
+deepseek-v3,DeepSeek-V3,2612.44518,v1,2026-12-28,DeepSeek-V3,model,abstract
+qwen3-5-4b,Qwen3.5,2612.44518,v1,2026-12-28,Qwen3.5-4B,model,abstract
+qwen3-5-9b,Qwen3.5,2612.44518,v1,2026-12-28,Qwen3.5-9B,model,abstract
+,Qwen3,2612.44529,v1,2026-12-28,Qwen3,family,abstract
+,Qwen3.5,2612.44529,v1,2026-12-28,Qwen3.5,family,abstract
+qwen3-8-27b,qwen3.8,2612.44541,v1,2026-12-28,Qwen3.8-27B,model,abstract
+gpt-6-2-sol,GPT-6.2 Sol,2612.44558,v1,2026-12-28,gpt-6.2-sol,model,abstract
+qwen3-5-2b,Qwen3.5,2612.44581,v1,2026-12-28,Qwen3.5-2B,model,abstract
+qwen3-8b,Qwen3,2612.44586,v1,2026-12-28,Qwen3-8B,model,abstract
+qwen3-8-max,qwen3.8,2612.44595,v1,2026-12-28,Qwen3.8-Max,model,abstract
+qwen3-0-6b,Qwen3,2612.44613,v1,2026-12-28,Qwen3-0.6B,model,abstract
+qwen3-1-7b,Qwen3,2612.44613,v1,2026-12-28,Qwen3-1.7B,model,abstract
+qwen3-4b,Qwen3,2612.44613,v1,2026-12-28,Qwen3-4B,model,abstract
+qwen3-8-flash,qwen3.8,2612.44616,v1,2026-12-28,Qwen3.8-Flash,model,abstract
+gemma-4-12b-it,Gemma 4,2612.44671,v1,2026-12-28,Gemma-4-12B,model,abstract
+qwen3-5-9b,Qwen3.5,2612.44671,v1,2026-12-28,Qwen3.5-9B,model,abstract
+gemma-2-27b-it,Gemma 2,2612.44708,v1,2026-12-28,Gemma-2-27B,model,abstract
+llama-3-3-70b-instruct,Llama 3.3,2612.44708,v1,2026-12-28,Llama-3.3-70B,model,abstract
+qwen3-32b,Qwen3,2612.44708,v1,2026-12-28,Qwen3-32B,model,abstract
+gpt-6-3-astra,GPT-6.3 Astra,2612.44715,v1,2026-12-28,GPT-6.3 Astra,model,abstract
+claude-opus-5-5,claude-5-5,2612.44719,v1,2026-12-28,Claude Opus 5.5,model,abstract
+,Llama-3.1,2612.44735,v1,2026-12-28,Llama-3.1,family,abstract
+,Qwen3,2612.44750,v1,2026-12-28,Qwen3,family,abstract
+deepseek-v4-flash,DeepSeek V4,2612.44826,v1,2026-12-28,DeepSeek-V4-Flash,model,abstract
+qwen3-5-9b,Qwen3.5,2612.44826,v1,2026-12-28,Qwen3.5-9B,model,abstract
+,Qwen3,2612.44838,v1,2026-12-28,Qwen3,family,abstract
+gemini-3-8-flash,Gemini 3.8,2612.44838,v1,2026-12-28,Gemini 3.8 Flash,model,abstract
+qwen3-5-27b,Qwen3.5,2612.44838,v1,2026-12-28,Qwen3.5-27B,model,abstract
+qwen3-5-4b,Qwen3.5,2612.44838,v1,2026-12-28,Qwen3.5-4B,model,abstract
+qwen3-vl-8b-instruct,Qwen3,2612.44838,v1,2026-12-28,Qwen3-VL-8B,model,abstract
+gpt-4o,GPT-4o,2612.44868,v1,2026-12-28,GPT-4o,model,abstract
+qwen3-5-35b-a3b,Qwen3.5,2612.44868,v1,2026-12-28,Qwen3.5-35B-A3B,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.44889,v1,2026-12-28,DeepSeek-V4.1-Flash,model,abstract
+qwen3-5-9b,Qwen3.5,2612.44889,v1,2026-12-28,Qwen3.5-9B,model,abstract
+gpt-5-mini,GPT-5,2612.44936,v1,2026-12-28,gpt-5-mini,model,abstract
+,Qwen3,2612.44976,v1,2026-12-28,Qwen3,family,abstract
+,Qwen4,2612.45009,v1,2026-12-28,Qwen4,family,abstract
+phi-4-mini,Phi-4,2612.45009,v1,2026-12-28,Phi-4-mini,model,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.45073,v1,2026-12-28,DeepSeek V4.1 Flash,model,abstract
+glm-5-3,GLM-5.3,2612.45073,v1,2026-12-28,GLM-5.3,model,abstract
+gpt-oss-120b,gpt-oss,2612.45073,v1,2026-12-28,gpt-oss-120b,model,abstract
+kimi-k3,Kimi K3,2612.45073,v1,2026-12-28,Kimi K3,model,abstract
+minimax-m3,MiniMax-M3,2612.45073,v1,2026-12-28,MiniMax M3,model,abstract
+qwen3-8-27b,qwen3.8,2612.45073,v1,2026-12-28,Qwen3.8 27B,model,abstract
+qwen3-5-4b,Qwen3.5,2612.45079,v1,2026-12-28,Qwen3.5-4B,model,abstract
+gemma-3-270m,gemma-3,2612.45098,v1,2026-12-28,Gemma 3 270M,model,abstract
+,Ministral-3,2612.45180,v1,2026-12-28,Ministral-3,family,abstract
+qwen3-14b,Qwen3,2612.45180,v1,2026-12-28,Qwen3-14B,model,abstract
+qwen3-4b,Qwen3,2612.45180,v1,2026-12-28,Qwen3-4B,model,abstract
+gemini-3-8-flash,Gemini 3.8,2612.45210,v1,2026-12-28,Gemini 3.8 Flash,model,abstract
+gpt-6-luna,GPT-6 Luna,2612.45210,v1,2026-12-28,GPT-6 Luna,model,abstract
+kimi-k3,Kimi K3,2612.45210,v1,2026-12-28,Kimi K3,model,abstract
+,Gemma 2,2612.45263,v1,2026-12-28,Gemma-2,family,abstract
+gpt-4o-mini,GPT-4o,2612.45263,v1,2026-12-28,GPT-4o-mini,model,abstract
+llama-3-8b-instruct,Llama 3,2612.45263,v1,2026-12-28,Llama-3-8B,model,abstract
+,Llama 3,2612.45276,v1,2026-12-28,Llama3,family,abstract
+,Llama-3.1,2612.45276,v1,2026-12-28,Llama 3.1,family,abstract
+,Qwen3,2612.45276,v1,2026-12-28,Qwen3,family,abstract
+deepseek-v4-1-flash,deepseek-v4.1,2612.45300,v1,2026-12-28,DeepSeek-V4.1-Flash,model,abstract
+gemma-4-e4b-it,Gemma 4 E4B,2612.45349,v1,2026-12-28,Gemma 4 E4B,model,abstract
+qwen3-5-9b,Qwen3.5,2612.45354,v1,2026-12-28,Qwen3.5-9B,model,abstract
+,Gemma 2,2612.45380,v1,2026-12-28,Gemma 2,family,abstract
