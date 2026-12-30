@@ -7,12 +7,12 @@ positive means the second event happened after the first.
 
 ## announced -> api_ga
 
-- median 0d (IQR 0-1d, n=150)
+- median 0d (IQR 0-1d, n=151)
 - range: 0d to 558d
 
 | gap | models |
 |---|---|
-| same day | 103 |
+| same day | 104 |
 | 1-7d | 15 |
 | 8-30d | 6 |
 | 31-90d | 10 |
@@ -41,10 +41,10 @@ Per-organization medians (n>=3):
 
 | gap | models |
 |---|---|
-| same day | 84 |
+| same day | 83 |
 | 1-7d | 20 |
 | 8-30d | 3 |
-| 31-90d | 6 |
+| 31-90d | 7 |
 | 91-365d | 4 |
 | >365d | 3 |
 
@@ -151,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 2263
-- models with announced + an availability event: 262
+- models with an anchor event: 2271
+- models with announced + an availability event: 263

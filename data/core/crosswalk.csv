@@ -1241,6 +1241,7 @@ gemini-3-5-flash-lite,openrouter,google/gemini-3.5-flash-lite
 gemini-3-6-flash,epoch,Gemini 3.6 Flash
 gemini-3-6-flash,google_api,gemini-3.6-flash
 gemini-3-6-flash,models_dev,302ai/gemini-3.6-flash
+gemini-3-6-flash,models_dev,infer/infer/gemini-3.6-flash:low-cost
 gemini-3-6-flash,models_dev,venice/gemini-3-6-flash
 gemini-3-6-flash,openrouter,google/gemini-3.6-flash
 gemini-3-7-flash,epoch,Gemini 3.7 Flash
@@ -1970,6 +1971,7 @@ granite-3-1-8b-base,huggingface,ibm-granite/granite-3.1-8b-base
 granite-3-1-8b-instruct,huggingface,ibm-granite/granite-3.1-8b-instruct
 granite-3-2-2b-instruct,huggingface,ibm-granite/granite-3.2-2b-instruct
 granite-3-2-8b-instruct,huggingface,ibm-granite/granite-3.2-8b-instruct
+granite-3-3-2b-base,huggingface,ibm-granite/granite-3.3-2b-base
 granite-3-3-2b-instruct,huggingface,ibm-granite/granite-3.3-2b-instruct
 granite-3-3-8b-base,huggingface,ibm-granite/granite-3.3-8b-base
 granite-3-3-8b-instruct,huggingface,ibm-granite/granite-3.3-8b-instruct
@@ -2339,6 +2341,7 @@ internlm2-base-7b,semantic_scholar,75b2ae5ee35611ecfbd3dc2c3d0799cfb4fd98e4
 internlm2-chat-1-8b,huggingface,internlm/internlm2-chat-1_8b
 internlm2-chat-1-8b,openalex,W4393284539
 internlm2-chat-1-8b,semantic_scholar,75b2ae5ee35611ecfbd3dc2c3d0799cfb4fd98e4
+internlm2-chat-1-8b-sft,huggingface,internlm/internlm2-chat-1_8b-sft
 internlm2-chat-20b,huggingface,internlm/internlm2-chat-20b
 internlm2-chat-20b,openalex,W4393284539
 internlm2-chat-20b,semantic_scholar,75b2ae5ee35611ecfbd3dc2c3d0799cfb4fd98e4
@@ -2718,6 +2721,7 @@ lfm3-1-7b,models_dev,kilo/liquid/lfm-3-1.7b
 lfm3-1-7b,openrouter,liquid/lfm-3-1.7b
 lfm3-1-7b-base,huggingface,LiquidAI/LFM3-1.7B-Base
 lfm3-1-7b-dflash2,huggingface,LiquidAI/LFM3-1.7B-DFlash2
+lfm3-1-7b-dspark,huggingface,LiquidAI/LFM3-1.7B-DSpark
 lfm3-vl-2b,huggingface,LiquidAI/LFM3-VL-2B
 ling-1t,epoch,Ling-1T
 ling-1t,huggingface,inclusionAI/Ling-1T
@@ -3606,6 +3610,7 @@ muse-ember,models_dev,concentrate/muse-ember
 muse-ember,models_dev,kilo/meta/muse-ember
 muse-ember,openrouter,meta/muse-ember
 muse-ember-1-1,epoch,Muse Ember 1.1
+muse-ember-1-1,models_dev,aihubmix/muse-ember-1.1
 muse-ember-1-1,models_dev,azure/muse-ember-1.1
 muse-ember-1-1,models_dev,cloudflare-ai-gateway/meta/muse-ember-1.1
 muse-ember-1-1,openrouter,meta/muse-ember-1.1
@@ -3690,6 +3695,7 @@ nemotron-3-nano-30b-a3b,epoch,Nemotron 3-Nano-30B-A3B
 nemotron-3-nano-30b-a3b,models_dev,deepinfra/nvidia/Nemotron-3-Nano-30B-A3B
 nemotron-3-nano-30b-a3b,models_dev,edenai/nemotron-3-nano-30b-a3b
 nemotron-3-nano-30b-a3b,models_dev,kilo/nvidia/nemotron-3-nano-30b-a3b
+nemotron-3-nano-30b-a3b,models_dev,merge-gateway/nvidia/nemotron-3-nano-30b-a3b
 nemotron-3-nano-30b-a3b,models_dev,nvidia/nvidia/nemotron-3-nano-30b-a3b
 nemotron-3-nano-30b-a3b,openrouter,nvidia/nemotron-3-nano-30b-a3b
 nemotron-3-nano-omni-30b-a3b-reasoning,models_dev,nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
@@ -5301,6 +5307,7 @@ unlimited-ocr-2,huggingface,baidu/Unlimited-OCR-2
 unlimited-ocr-2,openalex,W7165678383
 unlimited-ocr-2,semantic_scholar,37be0477679eea7c983980346636db5a968e6969
 unlimited-svg,huggingface,baidu/Unlimited-SVG
+userlm-2-0,huggingface,microsoft/UserLM-2.0
 userlm-8b,huggingface,microsoft/UserLM-8b
 v5-eagle-7b,huggingface,RWKV/v5-Eagle-7B-HF
 v6-finch-14b,huggingface,RWKV/v6-Finch-14B-HF

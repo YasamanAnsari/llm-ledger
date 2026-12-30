@@ -9,17 +9,17 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2268; events: 3493
-- Models: curated 73, corroborated 761, single-source 1434
-- Event confidence: verified 1334, inferred 2153, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 528 of 1997
+- Models: 2276; events: 3503
+- Models: curated 73, corroborated 761, single-source 1442
+- Event confidence: verified 1334, inferred 2163, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 532 of 2003
 
 ## By organization
 
 | org | models | events | curated | corroborated | single-source | events verified |
 |---|---|---|---|---|---|---|
-| Alibaba | 93 | 218 | 2 | 72 | 19 | 50% |
-| Google | 86 | 206 | 7 | 35 | 44 | 40% |
+| Alibaba | 94 | 219 | 2 | 72 | 20 | 50% |
+| Google | 89 | 209 | 7 | 35 | 47 | 39% |
 | OpenAI | 86 | 347 | 19 | 56 | 11 | 70% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 79 | 79 | 0 | 0 | 79 | 0% |
@@ -30,15 +30,15 @@ as settled.
 | Mistral | 66 | 133 | 4 | 34 | 28 | 41% |
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 62 | 62 | 0 | 1 | 61 | 2% |
-| Shanghai AI Lab | 58 | 58 | 0 | 13 | 45 | 22% |
+| Shanghai AI Lab | 59 | 59 | 0 | 13 | 46 | 22% |
 | NVIDIA | 54 | 76 | 0 | 16 | 38 | 22% |
-| IBM | 52 | 57 | 0 | 4 | 48 | 7% |
+| IBM | 53 | 58 | 0 | 4 | 49 | 7% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | Tencent | 49 | 63 | 1 | 18 | 30 | 40% |
 | DeepSeek | 48 | 110 | 3 | 28 | 17 | 52% |
 | OpenBMB | 47 | 47 | 0 | 9 | 38 | 19% |
-| Liquid AI | 45 | 49 | 0 | 27 | 18 | 59% |
-| Microsoft | 42 | 59 | 0 | 15 | 27 | 32% |
+| Liquid AI | 46 | 50 | 0 | 27 | 19 | 58% |
+| Microsoft | 43 | 60 | 0 | 15 | 28 | 32% |
 | Zhipu | 42 | 93 | 3 | 19 | 20 | 47% |
 | Salesforce | 41 | 41 | 0 | 6 | 35 | 15% |
 | Arcee | 38 | 42 | 0 | 18 | 20 | 48% |
@@ -47,7 +47,7 @@ as settled.
 | Baidu | 33 | 42 | 0 | 25 | 8 | 64% |
 | Nous | 32 | 40 | 0 | 9 | 23 | 28% |
 | M-A-P | 31 | 31 | 0 | 3 | 28 | 10% |
-| Anthropic | 30 | 181 | 25 | 5 | 0 | 73% |
+| Anthropic | 30 | 182 | 25 | 5 | 0 | 73% |
 | PFN | 26 | 26 | 0 | 2 | 24 | 8% |
 | Xiaomi | 25 | 37 | 0 | 22 | 3 | 68% |
 | Kakao | 24 | 24 | 0 | 3 | 21 | 12% |
@@ -59,7 +59,7 @@ as settled.
 | StepFun | 18 | 22 | 0 | 11 | 7 | 50% |
 | Apple | 17 | 17 | 0 | 3 | 14 | 18% |
 | MiniMax | 17 | 42 | 1 | 11 | 5 | 55% |
-| Moonshot | 17 | 45 | 0 | 16 | 1 | 60% |
+| Moonshot | 17 | 46 | 0 | 16 | 1 | 57% |
 | rinna | 17 | 17 | 0 | 7 | 10 | 41% |
 | Writer | 17 | 19 | 0 | 1 | 16 | 5% |
 | Kyutai | 16 | 16 | 0 | 1 | 15 | 6% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1979 | 461 | 1517 | 1 |
-| retired | 397 | 236 | 161 | 0 |
+| weights_released | 1985 | 460 | 1524 | 1 |
+| retired | 398 | 237 | 161 | 0 |
 | platform_availability | 396 | 386 | 8 | 2 |
-| announced | 285 | 61 | 223 | 1 |
-| api_ga | 280 | 67 | 212 | 1 |
+| announced | 287 | 61 | 225 | 1 |
+| api_ga | 281 | 67 | 213 | 1 |
 | system_card | 39 | 31 | 8 | 0 |
 | consumer_rollout | 37 | 23 | 14 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -120,12 +120,13 @@ as settled.
 
 ## Page-reading agent
 
-- Events it wrote: 77 (verified 17, single-source inferred 60)
-- Models no catalog has listed yet (withdrawn after 60 days unless one does): 13
+- Events it wrote: 81 (verified 17, single-source inferred 64)
+- Models no catalog has listed yet (withdrawn after 60 days unless one does): 17
 
-Declined in the 7 days to 2026-12-29, by reason:
+Declined in the 7 days to 2026-12-30, by reason:
 
 | reason | count |
 |---|---|
-| no_dated_event | 9 |
-| community_lead | 7 |
+| community_lead | 5 |
+| no_dated_event | 3 |
+| not_a_model | 1 |

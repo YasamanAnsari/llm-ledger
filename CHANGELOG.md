@@ -900,3 +900,14 @@ re-typed rows changed. v2026.08 remains available as a tagged release.
 - new model `gpt-6-2-cyber`
 - `gpt-6-2-cyber-announced-1` 2026-12-21 inferred (vendor_blog; evidence: "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patche)
 - `gpt-6-2-cyber-system_card-1` 2026-12-21 inferred (vendor_blog; evidence: "For full results from our capability and alignment evaluations, see the GPT‑6.2 Cyber system card")
+
+## 2026-12-30
+
+- new model `gemma-4`
+- new model `embeddinggemma-2`
+- new model `gemini-carbon`
+- new model `qwen-image-3-5`
+- `gemma-4-weights_released-1` 2026-04-01 inferred (vendor_blog; evidence: "In April, builders got Gemma 4 open models")
+- `embeddinggemma-2-weights_released-1` 2026-10-01 inferred (vendor_blog; evidence: "the introduction of Gemini Carbon and EmbeddingGemma 2 (our open, lightweight multimodal embedding model)")
+- `gemini-carbon-api_ga-1` 2026-11-01 inferred (vendor_blog; evidence: "released Gemini Carbon to developers and enterprises")
+- `qwen-image-3-5-announced-1` 2026-12-29 inferred (vendor_blog; evidence: "Today, Alibaba ATH is introducing **Qwen-Image-3.5**, our new model for image generation and editing." (read via reader))
