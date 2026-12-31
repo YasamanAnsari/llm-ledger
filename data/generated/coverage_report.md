@@ -9,10 +9,10 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2276; events: 3503
-- Models: curated 73, corroborated 761, single-source 1442
-- Event confidence: verified 1334, inferred 2163, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 532 of 2003
+- Models: 2277; events: 3504
+- Models: curated 73, corroborated 761, single-source 1443
+- Event confidence: verified 1334, inferred 2164, disputed 6
+- Open-weight models with no `license_family` (license tag missing or `other`): 532 of 2004
 
 ## By organization
 
@@ -23,7 +23,7 @@ as settled.
 | OpenAI | 86 | 347 | 19 | 56 | 11 | 70% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
 | Marin | 79 | 79 | 0 | 0 | 79 | 0% |
-| Ant Group | 75 | 92 | 0 | 35 | 40 | 43% |
+| Ant Group | 76 | 93 | 0 | 35 | 41 | 43% |
 | RWKV | 68 | 68 | 0 | 4 | 64 | 6% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Meta | 66 | 139 | 4 | 31 | 31 | 35% |
@@ -102,7 +102,7 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1985 | 460 | 1524 | 1 |
+| weights_released | 1986 | 460 | 1525 | 1 |
 | retired | 398 | 237 | 161 | 0 |
 | platform_availability | 396 | 386 | 8 | 2 |
 | announced | 287 | 61 | 225 | 1 |
