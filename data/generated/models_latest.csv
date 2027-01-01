@@ -2,6 +2,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-28,weights_released,inferred,dt-ocr-1-0,DT-OCR-1.0,ant-group,DT-1.0,vision,vlm,open_weights,osi_approved
 2026-12-24,weights_released,verified,hy4-1-flash,Hy4.1 flash,tencent,Hy4.1,mini,vlm,open_weights,
 2026-12-24,weights_released,inferred,ling-3-3-flash,Ling-3.3-flash,ant-group,Ling-3.3,mini,vlm,open_weights,osi_approved
+2026-12-24,weights_released,inferred,ling-3-3-flash-dspark,Ling-3.3-flash-dspark,ant-group,Ling-3.3-dspark,mini,vlm,open_weights,osi_approved
 2026-12-22,weights_released,inferred,agent-venus-125ba6b,Agent-Venus-125BA6B,ant-group,Agent-Venus-125BA6B,,vlm,open_weights,
 2026-12-22,weights_released,inferred,agent-venus-35ba3b,Agent-Venus-35BA3B,ant-group,Agent-Venus-35BA3B,,vlm,open_weights,osi_approved
 2026-12-22,api_ga,inferred,kimi-k3-2-flash,Kimi K3.2 Flash,moonshot,Kimi K3.2,mini,vlm,api_only,proprietary
@@ -43,7 +44,8 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-12-06,weights_released,inferred,nex-n3-266b-phase3,Nex-N3-266B-Phase3,nex-agi,Nex-N3-Phase3,,llm,open_weights,osi_approved
 2026-12-05,weights_released,inferred,lfm3-1-7b-dspark,LFM3-1.7B-DSpark,liquid-ai,LFM3-DSpark,,llm,open_weights,
 2026-12-04,weights_released,inferred,lfm3-1-7b-dflash2,LFM3-1.7B-DFlash2,liquid-ai,LFM3-DFlash2,,llm,open_weights,
-2026-12-04,weights_released,inferred,qwen4-35b-a3b,Qwen4-35B-A3B,alibaba,Qwen4,,vlm,open_weights,
+2026-12-04,weights_released,verified,qwen4-35b-a3b,Qwen4-35B-A3B,alibaba,Qwen4,,vlm,open_weights,osi_approved
+2026-12-04,weights_released,inferred,sico-gui-0-8b,Sico-GUI-0.8B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,sico-gui-2b,Sico-GUI-2B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,sico-gui-4b,Sico-GUI-4B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
 2026-12-04,weights_released,inferred,sico-gui-9b,Sico-GUI-9B,microsoft,Sico-GUI,,vlm,open_weights,osi_approved
@@ -520,6 +522,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2026-05-05,weights_released,inferred,delphi-2e19-998mparams-3btokens,delphi-2e19-998Mparams-3Btokens,marin,delphi-2e19-998Mparams-3Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-1-4bparams-21-1btokens,delphi-2e20-1.4Bparams-21.1Btokens,marin,delphi-2e20-1.4Bparams-21.1Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-1-9bparams-14-8btokens,delphi-2e20-1.9Bparams-14.8Btokens,marin,delphi-2e20-1.9Bparams-14.8Btokens,,llm,open_weights,osi_approved
+2026-05-05,weights_released,inferred,delphi-2e20-11-8bparams-2-4btokens,delphi-2e20-11.8Bparams-2.4Btokens,marin,delphi-2e20-11.8Bparams-2.4Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-273mparams-134btokens,delphi-2e20-273Mparams-134Btokens,marin,delphi-2e20-273Mparams-134Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-3-4bparams-8-3btokens,delphi-2e20-3.4Bparams-8.3Btokens,marin,delphi-2e20-3.4Bparams-8.3Btokens,,llm,open_weights,osi_approved
 2026-05-05,weights_released,inferred,delphi-2e20-4-3bparams-6-6btokens,delphi-2e20-4.3Bparams-6.6Btokens,marin,delphi-2e20-4.3Bparams-6.6Btokens,,llm,open_weights,osi_approved
@@ -833,6 +836,7 @@ first_public_availability_date,first_availability_via,first_availability_confide
 2025-12-23,weights_released,inferred,minimax-m2-1,MiniMax M2.1,minimax,MiniMax M2,base,llm,open_weights,open_weights_restricted
 2025-12-23,weights_released,inferred,nouscoder-14b,NousCoder-14B,nous-research,NousCoder,,llm,open_weights,osi_approved
 2025-12-22,weights_released,verified,glm-4-7,GLM-4.7,zhipu,GLM-4.7,,llm,open_weights,osi_approved
+2025-12-20,weights_released,inferred,tiny-gptneoxforcausallm,tiny-GPTNeoXForCausalLM,eleutherai,GPTNeoXForCausalLM,mini,llm,open_weights,
 2025-12-18,weights_released,inferred,helium1-vl-2b,Helium1-VL-2B,kyutai,Helium1,vision,vlm,open_weights,open_weights_restricted
 2025-12-18,weights_released,inferred,kanana-2-30b-a3b-base,kanana-2-30b-a3b-base,kakao,kanana-2,base,llm,open_weights,
 2025-12-18,weights_released,inferred,kanana-2-30b-a3b-instruct,kanana-2-30b-a3b-instruct,kakao,kanana-2,instruct,llm,open_weights,
