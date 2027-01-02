@@ -9,17 +9,17 @@ with, and `single-source` when no event
 reached `verified`. Filter on `events.confidence` before treating a date
 as settled.
 
-- Models: 2281; events: 3511
-- Models: curated 73, corroborated 761, single-source 1447
-- Event confidence: verified 1338, inferred 2167, disputed 6
-- Open-weight models with no `license_family` (license tag missing or `other`): 532 of 2008
+- Models: 2286; events: 3516
+- Models: curated 73, corroborated 761, single-source 1452
+- Event confidence: verified 1338, inferred 2171, disputed 7
+- Open-weight models with no `license_family` (license tag missing or `other`): 532 of 2013
 
 ## By organization
 
 | org | models | events | curated | corroborated | single-source | events verified |
 |---|---|---|---|---|---|---|
 | Alibaba | 94 | 219 | 2 | 72 | 20 | 50% |
-| Google | 89 | 209 | 7 | 35 | 47 | 39% |
+| Google | 90 | 210 | 7 | 35 | 48 | 39% |
 | OpenAI | 86 | 350 | 19 | 56 | 11 | 71% |
 | Marin | 80 | 80 | 0 | 0 | 80 | 0% |
 | MBZUAI | 80 | 80 | 0 | 6 | 74 | 8% |
@@ -27,18 +27,18 @@ as settled.
 | RWKV | 68 | 68 | 0 | 4 | 64 | 6% |
 | ByteDance | 67 | 88 | 0 | 25 | 42 | 33% |
 | Meta | 66 | 139 | 4 | 31 | 31 | 35% |
-| Mistral | 66 | 133 | 4 | 34 | 28 | 41% |
+| Mistral | 66 | 134 | 4 | 34 | 28 | 41% |
 | AI2 | 64 | 64 | 0 | 14 | 50 | 22% |
 | EleutherAI | 63 | 63 | 0 | 1 | 62 | 2% |
-| Shanghai AI Lab | 59 | 59 | 0 | 13 | 46 | 22% |
+| Shanghai AI Lab | 62 | 62 | 0 | 13 | 49 | 21% |
 | NVIDIA | 54 | 76 | 0 | 16 | 38 | 22% |
-| IBM | 53 | 58 | 0 | 4 | 49 | 7% |
+| IBM | 53 | 57 | 0 | 4 | 49 | 7% |
 | TII | 51 | 51 | 0 | 4 | 47 | 8% |
 | Tencent | 49 | 63 | 1 | 18 | 30 | 40% |
 | DeepSeek | 48 | 110 | 3 | 28 | 17 | 52% |
 | OpenBMB | 47 | 47 | 0 | 9 | 38 | 19% |
 | Liquid AI | 46 | 50 | 0 | 27 | 19 | 58% |
-| Microsoft | 44 | 61 | 0 | 15 | 29 | 31% |
+| Microsoft | 45 | 62 | 0 | 15 | 30 | 31% |
 | Zhipu | 42 | 93 | 3 | 19 | 20 | 47% |
 | Salesforce | 41 | 41 | 0 | 6 | 35 | 15% |
 | Arcee | 38 | 42 | 0 | 18 | 20 | 48% |
@@ -102,11 +102,11 @@ as settled.
 
 | event_type | rows | verified | inferred | disputed |
 |---|---|---|---|---|
-| weights_released | 1990 | 461 | 1528 | 1 |
+| weights_released | 1995 | 461 | 1532 | 2 |
 | retired | 401 | 240 | 161 | 0 |
 | platform_availability | 396 | 386 | 8 | 2 |
-| announced | 287 | 61 | 225 | 1 |
-| api_ga | 281 | 67 | 213 | 1 |
+| announced | 286 | 61 | 224 | 1 |
+| api_ga | 282 | 67 | 214 | 1 |
 | system_card | 39 | 31 | 8 | 0 |
 | consumer_rollout | 37 | 23 | 14 | 0 |
 | deprecation_announced | 19 | 18 | 1 | 0 |
@@ -123,10 +123,10 @@ as settled.
 - Events it wrote: 81 (verified 17, single-source inferred 64)
 - Models no catalog has listed yet (withdrawn after 60 days unless one does): 17
 
-Declined in the 7 days to 2027-01-01, by reason:
+Declined in the 7 days to 2027-01-02, by reason:
 
 | reason | count |
 |---|---|
 | no_dated_event | 6 |
-| community_lead | 5 |
+| community_lead | 4 |
 | not_a_model | 1 |

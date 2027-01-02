@@ -7,7 +7,7 @@ positive means the second event happened after the first.
 
 ## announced -> api_ga
 
-- median 0d (IQR 0-1d, n=151)
+- median 0d (IQR 0-1d, n=152)
 - range: 0d to 558d
 
 | gap | models |
@@ -17,13 +17,14 @@ positive means the second event happened after the first.
 | 8-30d | 6 |
 | 31-90d | 10 |
 | 91-365d | 14 |
-| >365d | 2 |
+| >365d | 3 |
 
 Per-organization medians (n>=3):
 
 - alibaba: 15d (n=9)
 - amazon: 0d (n=3)
 - anthropic: 0d (n=21)
+- mistral: 0d (n=7)
 - deepseek: 0d (n=3)
 - bytedance: 0d (n=11)
 - google: 0d (n=22)
@@ -32,16 +33,15 @@ Per-organization medians (n>=3):
 - xai: 0d (n=10)
 - meta: 0d (n=7)
 - inception-labs: 0d (n=4)
-- mistral: 0d (n=6)
 
 ## announced -> weights_released
 
-- median 0d (IQR 0-1d, n=120)
+- median 0d (IQR 0-1d, n=119)
 - range: 0d to 869d
 
 | gap | models |
 |---|---|
-| same day | 83 |
+| same day | 82 |
 | 1-7d | 20 |
 | 8-30d | 3 |
 | 31-90d | 7 |
@@ -151,5 +151,5 @@ The candidate treatment dates for the same product span **91 days**. A differenc
 
 ## Coverage
 
-- models with an anchor event: 2276
-- models with announced + an availability event: 263
+- models with an anchor event: 2281
+- models with announced + an availability event: 262
